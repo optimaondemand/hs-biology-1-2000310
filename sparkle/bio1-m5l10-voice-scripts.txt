@@ -1,0 +1,19 @@
+Biology 1 · Two Traits at Once
+Guide: Reginald Punnett, whose square this is · voice: not chosen yet
+
+[bio1-m5-l10-p0] 71 words
+HOOK: We went looking for the rule in sweet peas, and in one pair we did not find it.
+I am Reginald Punnett. People draw my square on blackboards everywhere, which is a strange monument. It is only a bookkeeping device for counting every combination once. But here is what taught me most. Bateson and I went looking for independent assortment in sweet peas, expecting to find it, and in one pair of characters we did not. Learn where a rule's edge is at the same time as the rule.
+
+[bio1-m5-l10-p1] 62 words
+HOOK: Sixty-four peas. Each one differs in two ways at once.
+Before you read, look at the tray. Work out where the sun is, given that every shadow is a small puddle with no length and all four inside walls of the tray are equally dark. Then notice that each pea differs in two separate ways at once, and ask yourself whether knowing one of those things would help you guess the other.
+
+[bio1-m5-l10-p2] 58 words
+HOOK: Nine, three, three, one. Two crosses laid over each other.
+The reading follows two genes at the same time. Hold on to one picture: a three-to-one cross laid over another three-to-one cross. Nine show both dominant traits, one shows both recessive, and the six in between are the new combinations that neither grandparent had. Those new combinations are the whole evidence that the two genes were shuffled separately.
+
+[bio1-m5-l10-p3] 61 words
+HOOK: When are you actually allowed to multiply?
+Then go and find out what the reading says in a single parenthesis and never returns to. Multiplying two probabilities is not a fact about fractions. It is what you earn when two things genuinely take no notice of each other, and when they do not, multiplying gives you a wrong answer that looks exactly as reasonable as a right one.
+

@@ -1,0 +1,19 @@
+Biology 1 · The Shape of the Code
+Guide: Rosalind Franklin, who photographed the molecule · voice: not chosen yet
+
+[bio1-m5-l01-p0] 70 words
+HOOK: A photograph can measure a thing without explaining it.
+I am Rosalind Franklin. I fired X-rays through fibres of this molecule and photographed the pattern they scattered into. From that pattern I could give you numbers: it is a helix, this wide, turning this far each repeat. Be clear about what that does not give you. A pattern will not tell you which part sits beside which, or what pairs with what. Measuring and explaining are two different jobs.
+
+[bio1-m5-l01-p1] 63 words
+HOOK: Describe the shape before anyone names it.
+Before you read, look up the stairwell and describe what you see in ordinary words. How many rails are there? What runs between them? Does the gap between the rails change as it rises? Get those three answers in your own language first. The proper names arrive in two minutes and they will stick far better onto a shape you have already seen.
+
+[bio1-m5-l01-p2] 69 words
+HOOK: Structure is the key to function. Again.
+You met that sentence with enzymes and you are about to meet it again, harder. Three parts to a nucleotide, and only one of them changes along the chain — so that is the one carrying the message. Two rails running opposite ways. And one rule, A with T and C with G, that makes each half spell out the other. Watch how much follows from that one rule.
+
+[bio1-m5-l01-p3] 57 words
+HOOK: What is a copy worth, if it says nothing new?
+Then go and ask a question the reading raises and drops. Each strand holds everything needed to rebuild the other — so the second one carries no new information at all. Find out what a copy like that is actually worth when something goes wrong, and find the point at which it stops being worth the space.
+

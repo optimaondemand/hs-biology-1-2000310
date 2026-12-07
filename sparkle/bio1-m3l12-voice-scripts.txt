@@ -1,0 +1,19 @@
+Biology 1 · Active Transport & Bulk Transport
+Guide: Jens Christian Skou, who was studying anaesthetics and found a pump instead · voice: not chosen yet
+
+[bio1-m3-l12-p0] 78 words
+HOOK: I was not looking for a pump.
+I am Jens Christian Skou. I was not looking for a pump. I was trying to understand how a local anaesthetic acts on a nerve membrane. What I kept finding was an enzyme that would break ATP, but only when both sodium and potassium were present. Either one alone, and almost nothing happened. That is a strange requirement, and it is why I stopped and looked harder. Today's reading gives you the numbers. Do not read past them.
+
+[bio1-m3-l12-p1] 70 words
+HOOK: Count what goes out. Count what comes in.
+Before you read, look. One protein, set in a membrane, caught in the middle of doing its job. Something is leaving by the top and something is arriving at the bottom. Count them. Count the ones going out, count the ones coming in, and then ask yourself whether those two numbers are the same. They are not. Decide what you think that costs the cell before you read a word.
+
+[bio1-m3-l12-p2] 61 words
+HOOK: Direction tells you the cost.
+Read for one sentence the writer has set apart from everything around it. Passive goes down the gradient and needs no ATP; active goes up the gradient and requires ATP. Direction tells you the cost. Everything else on the page hangs off that. And watch the word simply in the facilitated diffusion section. It is doing more work than it looks.
+
+[bio1-m3-l12-p3] 74 words
+HOOK: Three and two. Why not three and three?
+Then go and find out what the numbers are for. Run the real pump and watch the third counter climb by one, every cycle, without fail. Then run the pump I made up, which moves three out and three in, costs the same, and does more work. Watch its third counter do nothing at all. The difference between those two counters is the difference between a nerve that can fire and one that cannot.
+

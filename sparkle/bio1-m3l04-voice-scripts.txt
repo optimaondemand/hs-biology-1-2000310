@@ -1,0 +1,19 @@
+Biology 1 · The Lens That Opened the Cell
+Guide: Ernst Abbe, who worked out what no lens could ever do · voice: TO BE CAST (German male, distinct from Wohler in 3.04 and Fischer in 4.01) - NOT YET RECORDED, see TEACHER REVIEW 6
+
+[bio1-m3-l04-p0] 72 words
+HOOK: You can magnify a blur as much as you like. It stays a blur.
+I am Ernst Abbe. I spent my working life in Jena making lenses better, and the thing I am remembered for is a limit rather than an improvement. I worked out that no microscope using light can ever separate two points closer together than about half the wavelength of that light. Not a fault in the glass. A property of light itself. Past that line, more magnification buys you nothing at all.
+
+[bio1-m3-l04-p1] 72 words
+HOOK: How many things are in each row? Look before you answer.
+Look at the picture before you read anything. Rows of points of light, and in each row the points sit a little closer together than in the row above. Tell me how many objects are in the top row. Then the next one. Keep going down until you are no longer sure, and mark the row where your certainty ran out. That row is the only measurement in this picture that matters.
+
+[bio1-m3-l04-p2] 71 words
+HOOK: Two jobs, and almost everybody confuses them.
+Now the reading. A microscope does two separate things. It makes a thing look bigger, and it separates detail that lies close together. Those are not the same job, and only one of them has a limit you cannot argue with. Light is coarse. When the detail you want is finer than the light you are looking with, no lens ever ground will show it to you. That is why electrons.
+
+[bio1-m3-l04-p3] 79 words
+HOOK: Choosing an instrument is choosing a question.
+Then reason about the tool as carefully as you reason about the result. Every instrument buys you something and costs you something, and the honest question is never which one is best. It is what you are trying to find out, and what you are willing to give up in order to find it out. A machine that shows you more can also show you less, if what it takes from you is the thing you came to see.
+

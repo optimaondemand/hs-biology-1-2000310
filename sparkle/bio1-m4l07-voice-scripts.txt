@@ -1,0 +1,19 @@
+Biology 1 · The Krebs Cycle
+Guide: Hans Krebs, whose paper on this was turned down · voice: not chosen yet
+
+[bio1-m4-l07-p0] 64 words
+HOOK: A new idea looks exactly like a wrong one.
+I am Hans Krebs. Everyone had lists of steps, and the lists did not work: the same few compounds kept reappearing after they should have been spent. So I stopped asking what comes next and asked what shape this is. It is a ring. The last step makes the first one again. Nature declined the paper. Sixteen years later it won the Nobel Prize.
+
+[bio1-m4-l07-p1] 63 words
+HOOK: Look into the buckets.
+Before you read, look at the wheel, and look into the buckets. At the top you can see right inside them, and at the bottom you cannot see into them at all. That tells you where the light is without anyone saying so. Then ask the question the picture is really for. The water is gone downstream. What has happened to the wheel?
+
+[bio1-m4-l07-p2] 67 words
+HOOK: There are two metaphors here, and they are not the same metaphor.
+The reading calls this a waterwheel and it also calls it a loading dock. Those are doing different jobs and it is worth separating them. The waterwheel is about the shape: it comes back to where it started and can go again. The loading dock is about the purpose: this is not where the value is cashed in, it is where the cargo gets packed. Hold both.
+
+[bio1-m4-l07-p3] 71 words
+HOOK: Then race a line against a cycle.
+Then go and run two workshops side by side with the same number of handlers. For a while they match exactly. Then one of them stops, with the queue as long as ever, because it spent the one thing it could not get back. That is not in the reading. It follows from one clause in it, and it is the reason the word cycle is in the name at all.
+

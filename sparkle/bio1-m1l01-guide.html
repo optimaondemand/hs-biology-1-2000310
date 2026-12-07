@@ -1,0 +1,1865 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Biology 1 · Quick Reference Guide: What Counts as Science?</title>
+<style>
+/* =====================================================================
+   IMMERSIVE LESSON ENGINE · core stylesheet (extracted from the Optima studio engine, 2026-11-18)
+   Components: cards, kickers, figures, reveal cards, quick check, steps, sort, slider, sticky notes, sketch pad,
+   voice guide, vocabulary (scope + drawers), model shell. Themes live in themes.css.
+   ===================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400;9..144,600;9..144,700&family=Nunito:wght@400;600;700;800&display=swap');
+
+/* ---------- tokens ---------- */
+:root {
+  /* paper + ink */
+  --paper:      #FAF6EE;   /* page background: warm, not white */
+  --card:       #FFFDF8;   /* card surface */
+  --ink:        #22304A;   /* body text: soft navy, not black */
+  --ink-soft:   #5B667A;   /* secondary text */
+  --line:       #E7DFD0;   /* hairlines */
+
+  /* brand (header strip only) */
+  --brand-navy: #0E1C42;
+  --brand-sky:  #55C8E8;
+
+  /* accents: each has ONE job */
+  --learn:      #1E8C7C;   /* teal   · learning, correct, "look" */
+  --learn-soft: #E3F2EF;
+  --make:       #D96A4B;   /* terracotta · doing, making, try again */
+  --make-soft:  #FBE9E2;
+  --spark:      #E0A93A;   /* mustard · tips, highlights, big idea */
+  --spark-soft: #FBF1D6;
+
+  /* TEXT INKS. The six colours above are drawn at full strength for fills, bars, borders,
+     chart strokes and accent-color, where WCAG asks 3:1 and they all clear it. As TEXT on
+     the cream surfaces they do NOT: --learn measures 3.57:1 on its own soft tint, --make
+     2.92:1 and --spark 1.88:1, against the 4.5:1 AA needs for normal text. Each family
+     therefore has an ink, and TEXT USES THE INK WHILE EVERYTHING ELSE USES THE COLOUR.
+     These four values are not new - they were already in this file, applied to some
+     elements and not others, which is the bug. Measured on the worst surface (the matching
+     soft tint): learn 6.52, make 5.64, spark 4.77, wonder 7.26. The one deliberate
+     exception is .hero .crumb, which is --make on the DARK hero and must stay bright. */
+  --learn-ink:  #145F54;
+  --make-ink:   #9E3E24;
+  --spark-ink:  #8A6414;
+  --wonder-ink: #4E3A6B;
+  --wonder:     #7A5C9E;   /* plum · reflection, wonder, opinion */
+  --wonder-soft:#EFE9F6;
+  --caution:    #B5322A;   /* red · AI-awareness callout ONLY */
+  --caution-soft:#F9E3E1;
+
+  --radius: 16px;
+  --radius-sm: 10px;
+  --shadow: 0 4px 14px rgba(34,48,74,.07), 0 1px 2px rgba(34,48,74,.05);
+  --display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --body: 'Nunito', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* course voice: middle school gets slightly larger type and rounder corners */
+/* grade band: body.band-elem | band-middle | band-high (set by build_lesson.py) */
+.band-elem { --radius: 22px; --radius-sm: 14px; font-size: 19px; }
+.band-middle { --radius: 20px; --radius-sm: 12px; font-size: 18px; }
+.band-high { font-size: 17px; }
+
+/* ---------- base ---------- */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; color-scheme: light; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font-family: var(--body); line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--learn-ink); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+h1, h2, h3 { font-family: var(--display); font-weight: 600; line-height: 1.2; margin: 0; color: var(--ink); }
+p { margin: 0 0 1em; }
+p:last-child { margin-bottom: 0; }
+button { font-family: inherit; font-size: inherit; cursor: pointer; color: var(--ink); }
+:focus-visible { outline: 3px solid var(--brand-sky); outline-offset: 3px; border-radius: 6px; }
+
+.page { max-width: 980px; margin: 0 auto; }
+.body { padding: 8px 28px 40px; }
+@media (max-width: 600px) { .body { padding: 8px 16px 32px; } }
+
+/* ---------- brand strip (slim; brand lives here and nowhere else) ---------- */
+.brand {
+  background: var(--brand-navy); color: #fff;
+  display: flex; align-items: center; gap: 12px; padding: 10px 28px;
+  border-bottom: 4px solid var(--brand-sky);
+  font-size: 14px;
+}
+.brand img { width: 40px; height: 40px; object-fit: cover; object-position: center; background: #fff; border-radius: 50%; padding: 0; }
+.brand .brand-name { font-weight: 700; letter-spacing: .2px; }
+.brand .brand-course { margin-left: auto; color: var(--brand-sky); font-weight: 700; text-transform: uppercase; letter-spacing: 1px; font-size: 12px; }
+
+/* ---------- hero ---------- */
+.hero { padding: 34px 0 10px; }
+.hero .crumb { font-size: 13px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; color: var(--make-ink); /* The reading page overrides this with --look-crumb on its
+   dark hero (themes.css); the base value is only ever seen on the LIGHT guide page, where
+   raw --make measures 3.19:1 on --paper. */ margin-bottom: 8px; }
+.hero h1 { font-size: clamp(30px, 4.5vw, 44px); font-weight: 700; }
+.hero h1 .squiggle { display: block; width: 120px; height: 10px; margin-top: 8px; }
+.hero .lede { font-size: 1.15em; color: var(--ink-soft); max-width: 60ch; margin-top: 14px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.chip {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: var(--card); border: 1.5px solid var(--line); border-radius: 999px;
+  padding: 5px 13px; font-size: 13px; font-weight: 700; color: var(--ink-soft);
+}
+.chip svg { width: 14px; height: 14px; }
+.chip.time { border-color: var(--spark); color: var(--spark-ink); background: var(--spark-soft); }
+
+/* progress dots (where am I in this studio / module) */
+.path { display: flex; align-items: center; gap: 6px; margin: 18px 0 6px; flex-wrap: wrap; }
+.path .dot {
+  min-width: 30px; height: 30px; padding: 0 10px; border-radius: 999px; display: grid; place-items: center; white-space: nowrap;
+  font-size: 13px; font-weight: 800; background: var(--card); border: 2px solid var(--line); color: var(--ink-soft);
+  text-decoration: none;
+}
+.path .dot.done { background: var(--learn-soft); border-color: var(--learn); color: var(--learn-ink); }
+.path .dot.now  { background: var(--make); border-color: var(--make); color: #fff; transform: scale(1.1); }
+.path .seg { flex: 0 0 18px; height: 2px; background: var(--line); }
+.path .label { margin-left: 8px; font-size: 13px; color: var(--ink-soft); font-weight: 700; }
+
+/* ---------- sections + cards ---------- */
+.section { margin: 34px 0 0; }
+.kicker {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: 12px; font-weight: 800; letter-spacing: 1.4px; text-transform: uppercase;
+  padding: 4px 12px 4px 8px; border-radius: 999px; margin-bottom: 12px;
+}
+.kicker svg { width: 16px; height: 16px; }
+.kicker.learn  { background: var(--learn-soft);  color: var(--learn-ink); }
+.kicker.make   { background: var(--make-soft);   color: var(--make-ink); }
+.kicker.spark  { background: var(--spark-soft);  color: var(--spark-ink); }
+.kicker.wonder { background: var(--wonder-soft); color: var(--wonder-ink); }
+.kicker.caution{ background: var(--caution-soft);color: var(--caution); }
+
+.section h2 { font-size: clamp(24px, 3vw, 30px); margin-bottom: 10px; }
+.section h3 { font-size: 20px; margin: 18px 0 6px; }
+
+.card {
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 22px 24px; box-shadow: var(--shadow); margin: 14px 0;
+}
+.card.tint-learn  { background: var(--learn-soft);  border-color: transparent; }
+.card.tint-make   { background: var(--make-soft);   border-color: transparent; }
+.card.tint-spark  { background: var(--spark-soft);  border-color: transparent; }
+.card.tint-wonder { background: var(--wonder-soft); border-color: transparent; }
+.card.tint-caution{ background: var(--caution-soft);border-color: transparent; }
+
+/* "you'll be able to" */
+.goals { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.goals li { position: relative; padding-left: 34px; }
+.goals li::before {
+  content: ''; position: absolute; left: 0; top: 3px; width: 22px; height: 22px; border-radius: 50%;
+  background: var(--learn); mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23000' d='M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-1.2 14.4-4-4 1.4-1.4 2.6 2.6 5.6-5.6 1.4 1.4-7 7z'/%3E%3C/svg%3E") center/contain no-repeat;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23000' d='M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-1.2 14.4-4-4 1.4-1.4 2.6 2.6 5.6-5.6 1.4 1.4-7 7z'/%3E%3C/svg%3E") center/contain no-repeat;
+}
+
+/* ---------- figures with "tape" ---------- */
+.fig { position: relative; margin: 18px auto; max-width: 720px; }
+.fig .frame {
+  background: #fff; padding: 12px 12px 10px; border-radius: 6px;
+  box-shadow: 0 8px 22px rgba(34,48,74,.14); transform: rotate(-.6deg);
+}
+.fig .frame img { border-radius: 3px; width: 100%; }
+.fig .tape {
+  position: absolute; top: -12px; left: 50%; width: 110px; height: 28px; transform: translateX(-50%) rotate(-3deg);
+  background: rgba(224,169,58,.55); border-radius: 2px;
+}
+.fig .tape.l { left: 12%; transform: rotate(-9deg); } .fig .tape.r { left: auto; right: 6%; transform: rotate(7deg); }
+.fig figcaption { font-size: 13.5px; color: var(--ink-soft); margin-top: 12px; text-align: center; line-height: 1.5; }
+.fig figcaption a { color: var(--learn-ink); }
+
+/* 2-up / 4-up galleries */
+.gallery { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); margin: 16px 0; }
+.stage { background: var(--card); border: 2px solid var(--line); border-radius: var(--radius); overflow: hidden; transition: border-color .2s, transform .2s; }
+.stage.active { border-color: var(--make); transform: translateY(-3px); box-shadow: var(--shadow); }
+.stage .img { aspect-ratio: 1; overflow: hidden; background: #f1ebe0; }
+.stage .img img { width: 100%; height: 100%; object-fit: cover; }
+.stage .meta { padding: 12px 14px 14px; }
+.stage .n { font-size: 11px; font-weight: 800; letter-spacing: 1.2px; color: var(--make-ink); text-transform: uppercase; }
+.stage h3 { margin: 2px 0 6px; font-size: 19px; }
+.stage p { font-size: 14px; color: var(--ink-soft); }
+.stage .credit { font-size: 11.5px; color: var(--ink-soft); margin-top: 6px; }
+
+/* ---------- interactive: slider ---------- */
+.slider { margin: 10px 0 4px; }
+.slider input[type=range] { width: 100%; accent-color: var(--make); height: 32px; }
+.slider .ticks { display: flex; justify-content: space-between; font-size: 12.5px; font-weight: 700; color: var(--ink-soft); padding: 0 4px; }
+.slider .note { margin-top: 12px; background: var(--card); border-left: 4px solid var(--make); border-radius: var(--radius-sm); padding: 12px 16px; min-height: 60px; }
+
+/* ---------- interactive: quick check ---------- */
+.check { margin: 14px 0; }
+.check .q { display: grid; gap: 10px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; margin-bottom: 12px; }
+.check .prompt { font-weight: 700; }
+.opts { display: flex; flex-wrap: wrap; gap: 8px; }
+.opts button {
+  background: #fff; border: 2px solid var(--line); border-radius: 999px; padding: 8px 16px;
+  font-weight: 700; color: var(--ink); transition: all .15s;
+}
+.opts button:hover { border-color: var(--ink-soft); transform: translateY(-1px); }
+.opts button.selected { background: var(--ink); color: #fff; border-color: var(--ink); }
+.opts button.correct { background: var(--learn-soft); border-color: var(--learn); color: var(--learn-ink); }
+.opts button.incorrect { background: var(--make-soft); border-color: var(--make); color: var(--make-ink); animation: wiggle .3s; }
+@keyframes wiggle { 25% { transform: translateX(-3px);} 75% { transform: translateX(3px);} }
+.fb { display: none; border-radius: var(--radius-sm); padding: 10px 14px; font-size: .95em; }
+.fb.show { display: block; }
+.fb.correct { background: var(--learn-soft); color: var(--learn-ink); }
+.fb.incorrect { background: var(--make-soft); color: var(--make-ink); }
+.fb.neutral { background: var(--wonder-soft); color: var(--wonder-ink); }
+.reset { background: none; border: 1.5px solid var(--line); color: var(--ink-soft); border-radius: 999px; padding: 5px 14px; font-size: 13px; font-weight: 700; }
+.reset:hover { border-color: var(--ink-soft); }
+
+/* ---------- interactive: reveal (flip) cards ---------- */
+.reveals { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); }
+.reveal {
+  position: relative; text-align: left; background: var(--card); border: 2px dashed var(--line);
+  border-radius: var(--radius); padding: 16px 18px; min-height: 96px; transition: all .2s; color: var(--ink);
+}
+.reveal:hover { border-color: var(--wonder); }
+.reveal .front { font-family: var(--display); font-size: 1.15em; font-weight: 600; }
+.reveal .hint { font-size: 12.5px; color: var(--ink-soft); font-weight: 700; margin-top: 6px; }
+.reveal .back { display: none; font-size: .95em; margin-top: 8px; }
+.reveal.open { border-style: solid; border-color: var(--wonder); background: var(--wonder-soft); }
+.reveal.open .back { display: block; } .reveal.open .hint { display: none; }
+
+/* ---------- interactive: steps (accordion, one open at a time) ---------- */
+.steps { display: grid; gap: 8px; }
+.step { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm); overflow: hidden; }
+.step > button {
+  width: 100%; text-align: left; background: none; border: 0; padding: 14px 16px;
+  display: flex; align-items: center; gap: 12px; font-weight: 800; color: var(--ink);
+}
+.step .num { flex: 0 0 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; color: #fff; background: var(--learn); font-size: 14px; }
+.step .body { display: none; padding: 0 16px 16px 58px; color: var(--ink); }
+.step.open .body { display: block; }
+.step.open > button { background: var(--learn-soft); }
+.step .chev { margin-left: auto; transition: transform .2s; }
+.step.open .chev { transform: rotate(180deg); }
+
+/* ---------- interactive: sort into buckets (tap-to-place, keyboard OK) ---------- */
+.sort { display: grid; gap: 14px; }
+.sort .pool { display: flex; flex-wrap: wrap; gap: 8px; min-height: 44px; }
+.sort .token {
+  background: #fff; border: 2px solid var(--ink); border-radius: var(--radius-sm); padding: 8px 12px;
+  font-size: .95em; text-align: left; max-width: 100%;
+}
+.sort .token.picked { background: var(--ink); color: #fff; }
+.sort .buckets { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+.sort .bucket {
+  background: var(--card); border: 2px dashed var(--line); border-radius: var(--radius); padding: 10px; min-height: 84px;
+  text-align: left; font: inherit; display: flex; flex-direction: column; gap: 6px;
+}
+.sort .bucket:hover, .sort .bucket.target { border-color: var(--make); }
+.sort .bucket .bname { font-weight: 800; font-size: 13px; text-transform: uppercase; letter-spacing: 1px; color: var(--make-ink); }
+.sort .bucket .token { font-size: 13.5px; border-width: 1.5px; }
+.sort .token.right { border-color: var(--learn); background: var(--learn-soft); }
+.sort .token.wrong { border-color: var(--make); background: var(--make-soft); }
+.sort .actions { display: flex; gap: 8px; flex-wrap: wrap; }
+
+/* ---------- interactive: checklist with timers ---------- */
+.todo { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.todo li { display: grid; grid-template-columns: 28px 1fr auto; gap: 12px; align-items: start; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 12px 14px; }
+.todo input[type=checkbox] { width: 22px; height: 22px; accent-color: var(--learn); margin-top: 2px; }
+.todo li.done { opacity: .6; } .todo li.done .t { text-decoration: line-through; }
+.todo .t strong { display: block; }
+.todo .timer { border: 1.5px solid var(--spark); background: var(--spark-soft); color: var(--spark-ink); border-radius: 999px; padding: 4px 12px; font-weight: 800; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.todo .timer.running { background: var(--spark); color: #fff; }
+
+/* ---------- interactive: sketch pad ---------- */
+.pad { background: #fff; border: 2px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.pad canvas { width: 100%; touch-action: none; cursor: crosshair; display: block; background: #fff; }
+.pad .tools { display: flex; flex-wrap: wrap; gap: 8px; padding: 10px; border-top: 1px solid var(--line); align-items: center; background: var(--paper); }
+.pad .tools .sw { width: 26px; height: 26px; border-radius: 50%; border: 2px solid #fff; box-shadow: 0 0 0 1.5px var(--line); }
+.pad .tools .sw.on { box-shadow: 0 0 0 2.5px var(--ink); }
+.pad .tools .spacer { flex: 1; }
+.btn { border: 0; border-radius: 999px; padding: 8px 16px; font-weight: 800; background: var(--ink); color: #fff; }
+.btn.ghost { background: none; border: 1.5px solid var(--line); color: var(--ink); }
+/* The primary action button carries WHITE text, and white on --make measures 3.43:1 -
+   under the 4.5:1 AA needs. --make-ink takes the same button to 6.63:1. This is the one
+   place the contrast pass changes a colour a student actually sees: the button is a
+   deeper terracotta than it was. The outline/hover borders stay --make. */
+.btn.make { background: var(--make-ink); }
+.btn:hover { filter: brightness(1.08); }
+
+/* ---------- interactive: sticky note (saved in this browser) ---------- */
+.sticky {
+  background: #FFF4B8; border-radius: 4px; padding: 18px 20px 14px; transform: rotate(.6deg);
+  box-shadow: 0 6px 16px rgba(34,48,74,.14); position: relative; max-width: 560px;
+}
+.sticky::before { content: ''; position: absolute; top: -10px; left: 24px; width: 70px; height: 20px; background: rgba(224,169,58,.45); transform: rotate(-4deg); }
+.sticky label { font-family: var(--display); font-weight: 600; font-size: 1.1em; display: block; margin-bottom: 8px; }
+.sticky textarea { width: 100%; min-height: 96px; border: 0; background: transparent; font: inherit; resize: vertical; line-height: 1.5; }
+.sticky .saved { font-size: 12px; color: var(--spark-ink); font-weight: 700; }
+
+/* ---------- vocab ---------- */
+.vocab { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+.vocab .reveal .front { font-size: 1.05em; }
+
+/* ---------- next steps ---------- */
+.next { display: grid; gap: 10px; }
+.next a, .next div.ni { display: flex; gap: 14px; align-items: center; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 12px 16px; text-decoration: none; color: var(--ink); }
+.next a:hover { border-color: var(--make); }
+.next .tag { flex: 0 0 auto; font-size: 11px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; padding: 4px 10px; border-radius: 999px; }
+.next .tag.submit { background: var(--make-soft); color: var(--make-ink); }
+.next .tag.lesson { background: var(--learn-soft); color: var(--learn-ink); }
+.next .tag.quiz { background: var(--spark-soft); color: var(--spark-ink); }
+.next .tag.vr { background: var(--wonder-soft); color: var(--wonder-ink); }
+.next small { display: block; color: var(--ink-soft); }
+
+/* ---------- big idea + footer ---------- */
+.bigidea {
+  margin-top: 36px; background: var(--brand-navy); color: #fff; border-radius: var(--radius);
+  padding: 30px 32px; position: relative; overflow: hidden;
+}
+.bigidea::after { content: ''; position: absolute; right: -40px; top: -40px; width: 180px; height: 180px; border-radius: 50%; background: var(--spark); opacity: .18; }
+/* The big-idea panel is DARK navy, so this chip keeps the BRIGHT --spark: the ink would
+   measure 3.1:1 here. Bright on dark is correct; do not sweep this one. */
+.bigidea .kicker { background: rgba(255,255,255,.12); color: var(--spark); }
+.bigidea p { font-family: var(--display); font-size: 1.35em; line-height: 1.4; max-width: 46ch; }
+.bigidea p em { color: #FFD98A; font-style: normal; }
+.foot { text-align: center; font-size: 12.5px; color: var(--ink-soft); padding: 26px 0 8px; line-height: 1.6; }
+
+/* ---------- utilities ---------- */
+.two { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); align-items: start; }
+.muted { color: var(--ink-soft); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+/* ---------- voice guide (v1.1) · a 30-second "why" before each part ---------- */
+.voice {
+  display: grid; grid-template-columns: auto 1fr; gap: 12px 14px; align-items: center;
+  background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--wonder);
+  border-radius: var(--radius); padding: 14px 16px; margin: 0 0 18px; box-shadow: var(--shadow);
+}
+.voice .play {
+  width: 52px; height: 52px; border-radius: 50%; border: 0; background: var(--wonder); color: #fff;
+  display: grid; place-items: center; box-shadow: 0 3px 10px rgba(122,92,158,.35); transition: transform .15s;
+}
+.voice .play:hover { transform: scale(1.06); }
+.voice .play svg { width: 22px; height: 22px; fill: currentColor; }
+.voice .play .ic-pause { display: none; }
+.voice.playing .play .ic-play { display: none; }
+.voice.playing .play .ic-pause { display: block; }
+.voice .who { font-size: 13px; color: var(--ink-soft); font-weight: 700; letter-spacing: .3px; text-transform: uppercase; }
+.voice .who strong { color: var(--wonder-ink); }
+.voice .hook { font-family: var(--display); font-size: 1.12em; line-height: 1.35; margin-top: 2px; }
+.voice .bar { grid-column: 2; height: 4px; background: var(--wonder-soft); border-radius: 99px; overflow: hidden; }
+.voice .bar i { display: block; height: 100%; width: 0; background: var(--wonder); transition: width .25s linear; }
+.voice .meta { grid-column: 2; display: flex; gap: 12px; align-items: center; font-size: 12.5px; color: var(--ink-soft); font-weight: 700; }
+.voice .meta button { background: none; border: 0; color: var(--wonder-ink); font-weight: 800; padding: 0; text-decoration: underline; text-underline-offset: 3px; }
+.voice .script { grid-column: 1 / -1; display: none; font-size: .95em; color: var(--ink); border-top: 1px dashed var(--line); padding-top: 10px; }
+.voice.open .script { display: block; }
+.voice .preview { display: none; }
+.voice.synth .preview { display: inline; }
+@media (max-width: 480px) { .voice { grid-template-columns: auto 1fr; } }
+
+/* ---------- v1.2: sticky brand strip + scroll art ---------- */
+.brand { position: sticky; top: 0; z-index: 50; }
+.brand .scrollart { width: 64px; height: 64px; margin: -6px 0 -6px auto; flex: 0 0 auto; filter: drop-shadow(0 1px 2px rgba(0,0,0,.35)); }
+.brand .scrollart + .brand-course { margin-left: 12px; }
+@media (max-width: 480px) { .brand .brand-name { display: none; } }
+
+/* ---------- v1.2: sketch pad extras ---------- */
+.pad .tools .wheel { width: 30px; height: 30px; padding: 0; border: 0; border-radius: 50%; background: conic-gradient(red, yellow, lime, cyan, blue, magenta, red); overflow: hidden; cursor: pointer; box-shadow: 0 0 0 1.5px var(--line); }
+.pad .tools .wheel::-webkit-color-swatch-wrapper { padding: 0; } .pad .tools .wheel::-webkit-color-swatch { border: 0; opacity: 0; }
+.pad .tools .wheel::-moz-color-swatch { border: 0; opacity: 0; }
+
+/* ---------- v1.2: vocabulary drawers (museum cabinet) ---------- */
+.cabinet {
+  display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  background: #6B4A2B; padding: 14px; border-radius: var(--radius);
+  background-image: repeating-linear-gradient(90deg, rgba(255,255,255,.04) 0 2px, transparent 2px 9px);
+  box-shadow: inset 0 2px 8px rgba(0,0,0,.35), var(--shadow);
+}
+.drawer { position: relative; text-align: left; border: 0; padding: 0; background: none; color: var(--ink); }
+.drawer .front {
+  position: relative; z-index: 2; background: linear-gradient(180deg, #C89B6A, #A97A4B); border-radius: 8px;
+  padding: 14px 16px 16px; box-shadow: 0 3px 0 #7A5230, 0 6px 12px rgba(0,0,0,.3); transition: transform .25s;
+  display: flex; align-items: center; gap: 12px;
+}
+.drawer .plate {
+  background: #F3E3B8; border: 1.5px solid #8E6A2E; border-radius: 3px; padding: 4px 12px;
+  font-family: var(--display); font-weight: 700; font-size: 1.05em; color: #3B2A12; box-shadow: inset 0 0 0 2px #E8D39E;
+}
+.drawer .knob { margin-left: auto; width: 14px; height: 14px; border-radius: 50%; background: radial-gradient(circle at 35% 35%, #FFF1C8, #8E6A2E); box-shadow: 0 1px 2px rgba(0,0,0,.4); }
+.drawer .inside {
+  max-height: 0; overflow: hidden; background: #FFFDF8; border-radius: 0 0 8px 8px; margin: -6px 6px 0; padding: 0 14px;
+  font-size: .95em; line-height: 1.5; transition: max-height .35s ease, padding .35s ease; box-shadow: inset 0 6px 8px -6px rgba(0,0,0,.35);
+}
+.drawer.open .front { transform: translateY(-4px); }
+.drawer.open .inside { max-height: 200px; padding: 16px 14px 12px; }
+.drawer:hover .front { transform: translateY(-2px); }
+
+/* ---------- v1.3: scroll art, side placement (alternative to the banner) ---------- */
+.scrollart.side {
+  position: fixed; right: 22px; top: 50%; transform: translateY(-50%); width: 200px; height: 200px; z-index: 40;
+  filter: drop-shadow(0 6px 14px rgba(34,48,74,.18)); pointer-events: none;
+}
+.scrollart.side::after { content: none; }
+@media (max-width: 1420px) { .scrollart.side { width: 96px; height: 96px; top: auto; bottom: 18px; transform: none; right: 14px; } }
+@media (max-width: 700px)  { .scrollart.side { display: none; } }
+.scrollart.side [stroke="#fff"] { stroke: var(--ink); }
+.scrollart.side [fill="#fff"] { fill: var(--ink); }
+
+/* ---------- rubric (artwork pages) · .rubric > table ; thead = levels, tbody th = criterion, tfoot = total ---------- */
+.rubric { overflow-x: auto; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); }
+.rubric table { width: 100%; min-width: 640px; border-collapse: collapse; font-size: .88em; line-height: 1.45; }
+.rubric th, .rubric td { padding: 10px 12px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+.rubric thead th { background: var(--learn-soft); color: var(--learn-ink); font-family: var(--body); font-size: 12px; font-weight: 800; letter-spacing: .8px; text-transform: uppercase; }
+.rubric tbody th { font-family: var(--display); font-weight: 600; color: var(--ink); width: 22%; }
+.rubric tbody tr:nth-child(even) { background: rgba(250,246,238,.6); }
+.rubric tfoot th { text-align: right; font-weight: 800; }
+.rubric tfoot td { background: var(--spark-soft); color: var(--spark-ink); font-weight: 800; white-space: nowrap; }
+.rubric tfoot th, .rubric tfoot td { border-bottom: 0; }
+
+/* ---------- science models (v1.3, 2026-10-01): .model[data-model] shares the sketch pad's look ---------- */
+.model { background: #fff; border: 2px solid var(--line); border-radius: var(--radius); padding: 16px 18px; display: grid; gap: 12px; }
+.model .mtop { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.model .mlabel { font-size: 12px; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase; color: var(--ink-soft); margin-right: 4px; }
+.model .mpicks { display: flex; flex-wrap: wrap; gap: 8px; }
+.model .mpick { background: #fff; border: 2px solid var(--line); border-radius: 999px; padding: 6px 14px; font-weight: 700; font-size: 14px; }
+.model .mpick.on { background: var(--ink); color: #fff; border-color: var(--ink); }
+.model .mvars { display: grid; gap: 8px; background: var(--paper); border-radius: var(--radius-sm); padding: 12px 14px; }
+.model .mrow { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; font-size: 15px; }
+.model .mtag { font-size: 11px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; padding: 3px 10px; border-radius: 999px; flex: 0 0 auto; }
+.model .mtag.iv { background: var(--make-soft); color: var(--make-ink); }
+.model .mtag.dv { background: var(--learn-soft); color: var(--learn-ink); }
+.model .mtag.cv { background: var(--wonder-soft); color: var(--wonder-ink); }
+.model .mswitches { display: flex; flex-wrap: wrap; gap: 6px; }
+.model .msw { background: #fff; border: 2px dashed var(--line); border-radius: 999px; padding: 4px 12px; font-size: 13.5px; font-weight: 700; color: var(--ink-soft); }
+.model .msw.on { border-style: solid; border-color: var(--make); background: var(--make-soft); color: var(--make-ink); text-decoration: line-through; }
+.model .mtable { width: 100%; border-collapse: collapse; font-size: 15px; }
+.model .mtable th { text-align: left; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: var(--ink-soft); padding: 6px 8px; border-bottom: 2px solid var(--line); }
+.model .mtable td { padding: 8px; border-bottom: 1px solid var(--line); }
+.model .mtable .mnum { font-weight: 800; font-variant-numeric: tabular-nums; }
+.model .mtable .mdiff { color: var(--make-ink); font-size: 13.5px; }
+.model .mverdict { border-radius: var(--radius-sm); padding: 12px 14px; font-weight: 600; }
+.model .mverdict.good { background: var(--learn-soft); color: var(--learn-ink); }
+.model .mverdict.bad { background: var(--make-soft); color: var(--make-ink); }
+/* reference pages print clean: chrome hidden, cards flat */
+@media print { .brand, .voice, .path, .next, .foot { display: none !important; } body { background: #fff; } .card { box-shadow: none; border: 1px solid #ccc; break-inside: avoid; } }
+
+/* =====================================================================
+   SCIENCE VARIANT (v1.4, 2026-10-01) · field-notebook look, on only under body.skin-field/7/8.
+   Art pages are untouched. Same tokens, same components; these rules restyle them.
+   ===================================================================== */
+/* graph-paper page: a faint 24px grid over the paper color */
+.skin-field {
+  background-color: var(--paper);
+  background-image:
+    linear-gradient(rgba(34,48,74,.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(34,48,74,.055) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+/* pencil rule under the title instead of the paint squiggle */
+.skin-field .hero h1 .squiggle path, .skin-field .hero h1 .squiggle path, .skin-field .hero h1 .squiggle path { stroke: var(--learn); stroke-dasharray: 4 3; }
+/* ---- specimen slide: .fig becomes a glass microscope slide with a frosted label strip. No tape, no tilt. ---- */
+.skin-field .fig .tape, .skin-field .fig .tape, .skin-field .fig .tape { display: none; }
+.skin-field .fig .frame, .skin-field .fig .frame, .skin-field .fig .frame {
+  transform: none; border-radius: 6px; padding: 14px 14px 12px;
+  background: linear-gradient(135deg, #F4FAFC 0%, #E6F2F6 50%, #F7FBFC 100%);
+  border: 1.5px solid #C9DEE6; box-shadow: 0 10px 24px rgba(34,48,74,.12), inset 0 0 0 6px rgba(255,255,255,.55);
+  position: relative;
+}
+.skin-field .fig .frame::after, .skin-field .fig .frame::after, .skin-field .fig .frame::after {
+  content: ''; position: absolute; inset: 6px; border: 1px solid rgba(30,140,124,.25); border-radius: 3px; pointer-events: none;
+}
+.skin-field .fig figcaption, .skin-field .fig figcaption, .skin-field .fig figcaption {
+  text-align: left; background: #fff; border: 1px solid var(--line); border-top: 3px solid var(--learn);
+  border-radius: 0 0 6px 6px; margin: -4px 10px 0; padding: 10px 14px 10px 44px; position: relative; font-size: 13.5px;
+}
+.skin-field .fig figcaption::before, .skin-field .fig figcaption::before, .skin-field .fig figcaption::before {
+  content: 'SPECIMEN'; position: absolute; left: 10px; top: 50%; transform: translateY(-50%) rotate(-90deg); transform-origin: center;
+  font-size: 8px; font-weight: 800; letter-spacing: 1.5px; color: var(--learn-ink); width: 40px; margin-left: -8px; text-align: center;
+}
+/* ---- specimen tags: reveal cards hang from a punched hole instead of a dashed border ---- */
+.skin-field .reveal, .skin-field .reveal, .skin-field .reveal {
+  border-style: solid; border-color: var(--line); background: #FFFDF8; padding-left: 30px;
+  clip-path: polygon(0 12px, 12px 0, 100% 0, 100% 100%, 0 100%);
+}
+.skin-field .reveal::before, .skin-field .reveal::before, .skin-field .reveal::before {
+  content: ''; position: absolute; left: 11px; top: 16px; width: 8px; height: 8px; border-radius: 50%;
+  background: var(--paper); box-shadow: inset 0 0 0 1.5px var(--ink-soft);
+}
+.skin-field .reveal.open, .skin-field .reveal.open, .skin-field .reveal.open { border-color: var(--wonder); background: var(--wonder-soft); }
+/* ---- microscope vocabulary: .scope > .eyepiece + .tray > button.slide ---- */
+.scope { display: grid; grid-template-columns: 240px 1fr; gap: 18px; align-items: start; }
+@media (max-width: 680px) { .scope { grid-template-columns: 1fr; } }
+.scope .eyepiece {
+  position: sticky; top: 16px; aspect-ratio: 1; border-radius: 50%; display: grid; place-items: center; text-align: center;
+  background: radial-gradient(circle at 50% 45%, #FFFFFF 0%, #EAF4F7 55%, #CFE2E8 78%, #22304A 80%, #0E1C42 100%);
+  box-shadow: 0 10px 26px rgba(34,48,74,.18), inset 0 0 0 10px rgba(14,28,66,.9), inset 0 0 0 13px #55C8E8;
+  padding: 34px;
+}
+.scope .eyepiece .view { max-width: 170px; }
+.scope .eyepiece .term { display: block; font-family: var(--display); font-weight: 700; font-size: 18px; color: var(--ink); line-height: 1.2; }
+.scope .eyepiece .def { font-size: 13px; color: var(--ink); margin: 6px 0 0; line-height: 1.4; }
+.scope .eyepiece .mag { position: absolute; bottom: 14px; left: 50%; transform: translateX(-50%); font-size: 10px; font-weight: 800; letter-spacing: 1.5px; color: #55C8E8; }
+.scope .tray { display: grid; gap: 8px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px; }
+.scope .tray .tlabel { font-size: 11px; font-weight: 800; letter-spacing: 1.4px; text-transform: uppercase; color: var(--ink-soft); padding: 2px 4px 6px; }
+.scope .slide {
+  text-align: left; display: flex; align-items: center; gap: 12px; font: inherit; color: var(--ink);
+  background: linear-gradient(90deg, #F4FAFC 0 22%, #FFFFFF 22%); border: 1.5px solid #C9DEE6; border-radius: 4px; padding: 10px 14px 10px 12px;
+  position: relative; transition: transform .15s, border-color .15s;
+}
+.scope .slide::before { content: ''; width: 14px; height: 14px; border-radius: 50%; background: var(--wonder-soft); border: 1.5px solid var(--wonder); flex: 0 0 auto; }
+.scope .slide .def { display: none; }
+.scope .slide:hover { transform: translateX(4px); border-color: var(--learn); }
+.scope .slide.on { border-color: var(--learn); background: linear-gradient(90deg, var(--learn-soft) 0 22%, #FFFFFF 22%); font-weight: 800; }
+.scope .slide.on::before { background: var(--learn); border-color: var(--learn); }
+
+/* ---- sample trays (v1.4, science): the sort becomes a lab bench. Tokens are sample vials; buckets are tray wells. ---- */
+.skin-field .sort .pool, .skin-field .sort .pool, .skin-field .sort .pool {
+  background: repeating-linear-gradient(90deg, transparent 0 22px, rgba(34,48,74,.05) 22px 23px), var(--paper);
+  border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 12px; position: relative;
+}
+.skin-field .sort .pool::before, .skin-field .sort .pool::before, .skin-field .sort .pool::before {
+  content: 'SAMPLES'; position: absolute; top: -9px; left: 12px; font-size: 10px; font-weight: 800; letter-spacing: 1.4px; color: var(--ink-soft);
+  background: var(--paper); padding: 0 6px;
+}
+.skin-field .sort .token, .skin-field .sort .token, .skin-field .sort .token {
+  border-radius: 999px; border-width: 1.5px; border-color: #C9DEE6; background: linear-gradient(90deg, #E6F2F6 0 26px, #fff 26px);
+  padding-left: 34px; position: relative;
+}
+.skin-field .sort .token::before, .skin-field .sort .token::before, .skin-field .sort .token::before {
+  content: ''; position: absolute; left: 8px; top: 50%; width: 12px; height: 12px; margin-top: -6px; border-radius: 50%;
+  background: var(--wonder); box-shadow: inset 0 0 0 2px #fff, 0 0 0 1.5px var(--wonder);
+}
+.skin-field .sort .token.picked, .skin-field .sort .token.picked, .skin-field .sort .token.picked { background: var(--ink); color: #fff; border-color: var(--ink); }
+.skin-field .sort .token.picked::before, .skin-field .sort .token.picked::before, .skin-field .sort .token.picked::before { background: var(--brand-sky); box-shadow: inset 0 0 0 2px var(--ink), 0 0 0 1.5px var(--brand-sky); }
+.skin-field .sort .token.right, .skin-field .sort .token.right, .skin-field .sort .token.right { border-color: var(--learn); background: var(--learn-soft); }
+.skin-field .sort .token.right::before, .skin-field .sort .token.right::before, .skin-field .sort .token.right::before { background: var(--learn); box-shadow: inset 0 0 0 2px #fff, 0 0 0 1.5px var(--learn); }
+.skin-field .sort .token.wrong, .skin-field .sort .token.wrong, .skin-field .sort .token.wrong { border-color: var(--make); background: var(--make-soft); }
+.skin-field .sort .token.wrong::before, .skin-field .sort .token.wrong::before, .skin-field .sort .token.wrong::before { background: var(--make); box-shadow: inset 0 0 0 2px #fff, 0 0 0 1.5px var(--make); }
+.skin-field .sort .buckets, .skin-field .sort .buckets, .skin-field .sort .buckets {
+  background: #DCE6EA; border-radius: var(--radius); padding: 10px; gap: 10px;
+  box-shadow: inset 0 2px 6px rgba(34,48,74,.18), 0 1px 0 #fff;
+}
+.skin-field .sort .bucket, .skin-field .sort .bucket, .skin-field .sort .bucket {
+  border: 1px solid #BCCDD4; border-style: solid; border-radius: 12px; background: linear-gradient(180deg, #F2F7F9, #E9F1F4);
+  box-shadow: inset 0 3px 8px rgba(34,48,74,.14); padding: 30px 10px 10px; position: relative; min-height: 96px;
+}
+.skin-field .sort .bucket .bname, .skin-field .sort .bucket .bname, .skin-field .sort .bucket .bname {
+  position: absolute; top: 8px; left: 10px; right: 10px; background: #fff; border: 1px solid #BCCDD4; border-radius: 4px;
+  padding: 2px 8px; font-size: 11px; color: var(--ink); text-align: center; letter-spacing: .8px;
+}
+.skin-field .sort .bucket:hover, .skin-field .sort .bucket.target,
+.skin-field .sort .bucket:hover, .skin-field .sort .bucket.target,
+.skin-field .sort .bucket:hover, .skin-field .sort .bucket.target { border-color: var(--make); box-shadow: inset 0 3px 8px rgba(34,48,74,.14), 0 0 0 2px var(--make-soft); }
+
+/* model scene */
+.model .mrun { margin-left: auto; padding: 6px 16px; font-size: 14px; }
+.model .mscene { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 10px 10px 6px; }
+
+/* [data-grow] inside a .slider: a figure that inflates with the slider */
+.slider .grow { display: block; width: min(100%, 320px); margin: 0 auto 6px; }
+.slider .grow [data-grow] { transform-origin: 100px 110px; transition: transform .06s linear; }
+.slider .grow [data-fill] { transform-box: fill-box; transform-origin: 50% 100%; transition: transform .06s linear; }
+.slider .grow [data-fade] { transition: opacity .06s linear; }
+.slider .grow [data-show] { transition: opacity .25s ease; }   /* v1.8: stage-gated groups fade in and out */
+.slider .grow.photo { width: 100%; height: auto; border-radius: var(--radius-sm); }   /* v1.8: a photo scene, full width */
+/* cause-and-effect graphic (inline SVG) */
+.causefx { display: block; width: 100%; max-width: 720px; margin: 14px auto 4px; }
+
+/* v1.6 · bigger, smoother range slider: a 28px thumb on a 10px track (accent-color alone cannot size it) */
+.slider input[type=range] { -webkit-appearance: none; appearance: none; height: 44px; background: transparent; cursor: grab; margin: 4px 0 0; }
+.slider input[type=range]:active { cursor: grabbing; }
+.slider input[type=range]::-webkit-slider-runnable-track { height: 10px; border-radius: 999px; background: var(--line); border: 1px solid #DCD3C2; }
+.slider input[type=range]::-moz-range-track { height: 10px; border-radius: 999px; background: var(--line); border: 1px solid #DCD3C2; }
+.slider input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; width: 28px; height: 28px; margin-top: -10px; border-radius: 50%; background: var(--make); border: 3px solid #fff; box-shadow: 0 2px 6px rgba(34,48,74,.3); transition: transform .1s; }
+.slider input[type=range]::-moz-range-thumb { width: 22px; height: 22px; border-radius: 50%; background: var(--make); border: 3px solid #fff; box-shadow: 0 2px 6px rgba(34,48,74,.3); }
+.slider input[type=range]:hover::-webkit-slider-thumb, .slider input[type=range]:active::-webkit-slider-thumb { transform: scale(1.12); }
+.slider input[type=range]:focus-visible { outline: 3px solid var(--brand-sky); outline-offset: 2px; border-radius: 999px; }
+.slider .ticks { margin-top: 2px; font-size: 13.5px; }
+
+
+/* =====================================================================
+   IMMERSIVE LESSON ENGINE · looks + dive intro (2026-11-18)
+   body[data-look="cosmos|deep|ember|circuit|archive|canopy"]: an immersive page. The living background (.look-sky,
+   built by themes.js) sits fixed behind everything; reading sections float on frosted light panels so text keeps its
+   contrast; the hero and footer sit on the background in light text.
+   body[data-look="field"]: the light science-notebook look (graph paper, specimen slides, sample trays; core.css .skin-field).
+   body[data-look="paper"] or no look: the warm paper default.
+   Per-module color: set --look-bg1/2/3, --look-n1/n2/n3 (glows), --look-accent, --look-crumb on body to tune any look.
+   ===================================================================== */
+
+body[data-look="cosmos"]  { --look-bg1: #070b1f; --look-bg2: #0d1435; --look-bg3: #1a1442; --look-n1: rgba(122, 92, 210, .55); --look-n2: rgba(40, 120, 200, .45); --look-n3: rgba(200, 90, 160, .3);  --look-accent: #ffd76b; --look-crumb: #ffb48f; --look-lede: #cfdaf7; }
+body[data-look="deep"]    { --look-bg1: #03141c; --look-bg2: #062633; --look-bg3: #0a2f45; --look-n1: rgba(20, 150, 170, .5);  --look-n2: rgba(30, 80, 190, .45);  --look-n3: rgba(60, 200, 170, .25); --look-accent: #7ff0d8; --look-crumb: #9be7ff; --look-lede: #cdeef5; }
+body[data-look="ember"]   { --look-bg1: #160806; --look-bg2: #2a0f08; --look-bg3: #3a1a0c; --look-n1: rgba(200, 70, 30, .5);   --look-n2: rgba(230, 140, 40, .4);  --look-n3: rgba(160, 40, 80, .3);  --look-accent: #ffc65c; --look-crumb: #ffb07a; --look-lede: #f7dccb; }
+body[data-look="circuit"] { --look-bg1: #04110f; --look-bg2: #071d1b; --look-bg3: #0a1f2c; --look-n1: rgba(20, 170, 120, .45); --look-n2: rgba(30, 120, 200, .4);  --look-n3: rgba(120, 60, 200, .25); --look-accent: #7dffcf; --look-crumb: #8ce8ff; --look-lede: #cdeee4; }
+body[data-look="archive"] { --look-bg1: #140e08; --look-bg2: #22170c; --look-bg3: #2e1e12; --look-n1: rgba(170, 120, 50, .45); --look-n2: rgba(120, 70, 40, .4);   --look-n3: rgba(200, 160, 90, .25); --look-accent: #f0c96a; --look-crumb: #f0b98a; --look-lede: #efe0c6; }
+body[data-look="canopy"]  { --look-bg1: #061409; --look-bg2: #0b2412; --look-bg3: #12301a; --look-n1: rgba(50, 160, 70, .45);  --look-n2: rgba(140, 170, 40, .35); --look-n3: rgba(40, 140, 140, .25); --look-accent: #e4f57a; --look-crumb: #c9f29a; --look-lede: #dcefd2; }
+
+body[data-look="cosmos"], body[data-look="deep"], body[data-look="ember"], body[data-look="circuit"], body[data-look="archive"], body[data-look="canopy"] {
+  background: var(--look-bg1) linear-gradient(180deg, var(--look-bg1) 0%, var(--look-bg2) 45%, var(--look-bg3) 100%) fixed; background-image: linear-gradient(180deg, var(--look-bg1) 0%, var(--look-bg2) 45%, var(--look-bg3) 100%);
+}
+body[data-look] .look-sky { position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
+body[data-look] .look-sky canvas { position: absolute; inset: 0; }
+body[data-look] .look-neb { position: absolute; border-radius: 50%; filter: blur(40px); opacity: .5; animation: lookdrift 60s ease-in-out infinite alternate; }
+body[data-look] .look-neb.n1 { width: 60vw; height: 40vh; left: -15vw; top: 10vh; background: radial-gradient(closest-side, var(--look-n1), transparent); }
+body[data-look] .look-neb.n2 { width: 50vw; height: 45vh; right: -12vw; top: 45vh; background: radial-gradient(closest-side, var(--look-n2), transparent); animation-duration: 80s; }
+body[data-look] .look-neb.n3 { width: 40vw; height: 30vh; left: 30vw; bottom: -10vh; background: radial-gradient(closest-side, var(--look-n3), transparent); animation-duration: 70s; }
+@keyframes lookdrift { from { transform: translate(0, 0) scale(1); } to { transform: translate(4vw, -3vh) scale(1.12); } }
+body[data-look] .look-sky ~ .page, body[data-look] .page { position: relative; z-index: 1; }
+
+/* hero and footer on the background */
+body:has(.look-sky) .hero .crumb { color: var(--look-crumb); }
+body:has(.look-sky) .hero h1 { color: #fff; text-shadow: 0 2px 18px rgba(255, 255, 255, .18); }
+body:has(.look-sky) .hero .lede { color: var(--look-lede); }
+body:has(.look-sky) .hero .chip { background: rgba(255, 255, 255, .1); border-color: rgba(255, 255, 255, .28); color: #f0f3ff; backdrop-filter: blur(6px); }
+body:has(.look-sky) .hero .chip.time { background: rgba(224, 169, 58, .2); border-color: #e0a93a; color: #ffe2a3; }
+body:has(.look-sky) .hero h1 .squiggle path { stroke: var(--look-accent); }
+body:has(.look-sky) .foot { color: rgba(255, 255, 255, .62); }
+/* reading sections float on frosted panels */
+body:has(.look-sky) main > .section { background: rgba(255, 253, 248, .955); border: 1px solid rgba(255, 255, 255, .5); border-radius: 22px; padding: 22px 24px 24px; box-shadow: 0 18px 40px rgba(0, 0, 0, .35), 0 0 0 1px rgba(255, 255, 255, .1); backdrop-filter: blur(4px); }
+@media (max-width: 600px) { body:has(.look-sky) main > .section { padding: 16px 14px 18px; border-radius: 18px; } }
+body:has(.look-sky) main > .bigidea { box-shadow: 0 0 0 1px var(--look-accent), 0 0 40px rgba(255, 224, 102, .18), 0 18px 40px rgba(0, 0, 0, .35); }
+@media (prefers-reduced-motion: reduce) { body[data-look] .look-neb { animation: none; } }
+@media print { body[data-look] { background: #fff !important; } body[data-look] .look-sky { display: none; } body[data-look] main > .section { box-shadow: none; } }
+
+/* the vocabulary map: same .scope markup, restyled; themes.js turns the tray into linked nodes */
+body[data-look] .scope.look-vocab .eyepiece { background: radial-gradient(circle at 50% 45%, var(--look-bg3) 0%, var(--look-bg2) 62%, var(--look-bg1) 100%); border: 8px solid rgba(255, 255, 255, .14); box-shadow: 0 0 0 4px var(--look-accent), 0 0 30px rgba(255, 224, 102, .2), inset 0 0 30px rgba(0, 0, 0, .7); }
+body[data-look] .scope.look-vocab .eyepiece .term { color: #fff; }
+body[data-look] .scope.look-vocab .eyepiece .def { color: #e8eefc; }
+body[data-look] .scope.look-vocab .eyepiece .mag { color: var(--look-accent); }
+body[data-look] .scope.look-vocab .tray { background: radial-gradient(ellipse at 30% 20%, var(--look-bg3) 0%, var(--look-bg2) 60%, var(--look-bg1) 100%); border-color: rgba(255, 255, 255, .12); padding: 12px 12px 14px; position: relative; overflow: hidden; }
+body[data-look] .scope.look-vocab .tray .tlabel { color: var(--look-accent); position: relative; }
+body[data-look] .look-chart { position: relative; width: 100%; }
+body[data-look] .look-chart svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+body[data-look] .look-chart .lv-line { stroke: rgba(255, 255, 255, .2); stroke-width: 1.5; stroke-dasharray: 3 6; transition: stroke .5s, stroke-width .5s; }
+body[data-look] .look-chart .lv-line.on { stroke: var(--look-accent); stroke-width: 2.5; stroke-dasharray: none; filter: drop-shadow(0 0 4px var(--look-accent)); }
+body[data-look] .look-chart.done .lv-line.on { animation: lvglow 1.6s ease-in-out infinite alternate; }
+@keyframes lvglow { from { stroke-width: 2.5; } to { stroke-width: 4; } }
+body[data-look] .scope.look-vocab .look-chart .slide { position: absolute; transform: translate(-50%, -50%); background: none; border: 0; padding: 0; margin: 0; display: flex; flex-direction: column; align-items: center; gap: 4px; color: #eef2ff; font-weight: 800; font-size: 13.5px; line-height: 1.15; text-align: center; width: max-content; max-width: 130px; box-shadow: none; }
+body[data-look] .scope.look-vocab .look-chart .slide::before { content: ""; width: 12px; height: 12px; border-radius: 50%; border: 0; background: #fff; box-shadow: 0 0 6px 2px rgba(255, 255, 255, .7), 0 0 18px 6px rgba(255, 255, 255, .25); animation: lvtw 2.6s ease-in-out var(--d, 0s) infinite alternate; }
+body[data-look] .scope.look-vocab .look-chart .slide:hover { transform: translate(-50%, -50%) scale(1.08); color: #fff; }
+body[data-look] .scope.look-vocab .look-chart .slide.seen::before { background: var(--look-accent); box-shadow: 0 0 8px 3px var(--look-accent), 0 0 24px 8px rgba(255, 200, 80, .3); }
+body[data-look] .scope.look-vocab .look-chart .slide.on { background: none; color: var(--look-accent); }
+body[data-look] .scope.look-vocab .look-chart .slide.on::before { width: 18px; height: 18px; }
+@keyframes lvtw { from { transform: scale(.82); opacity: .8; } to { transform: scale(1.12); opacity: 1; } }
+body[data-look] .look-status { position: relative; margin-top: 6px; text-align: center; font-size: 12.5px; font-weight: 800; letter-spacing: .5px; color: rgba(255, 255, 255, .62); }
+body[data-look] .look-chart.done ~ .look-status { color: var(--look-accent); }
+@media (prefers-reduced-motion: reduce) { body[data-look] .look-chart .slide::before, body[data-look] .look-chart .lv-line { animation: none !important; } }
+
+/* ---- dive intro: .dive-intro, built by themes.js on body[data-intro="dive"] ---- */
+.dive-intro { position: fixed; inset: 0; z-index: 10000; background: var(--di-bg, #050816); color: #eef4ff; overflow: hidden; font-family: var(--body); }
+.dive-intro canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.dive-intro .di-text { position: absolute; left: 50%; top: 40%; transform: translate(-50%, -50%); width: min(92vw, 820px); text-align: center; pointer-events: none; }
+.dive-intro .di-eyebrow { margin: 0 0 .6rem; font-size: .8rem; font-weight: 900; letter-spacing: .18em; text-transform: uppercase; color: var(--di-accent); opacity: 0; transition: opacity .6s; }
+.dive-intro h1 { margin: 0; font-family: var(--display); font-weight: 700; font-size: clamp(1.9rem, 5.4vw, 3.4rem); line-height: 1.1; color: #fff; text-wrap: balance; }
+.dive-intro h1 span { display: inline-block; opacity: 0; }
+.dive-intro h1 span.sp { width: .28em; }
+.dive-intro.di-title .di-eyebrow { opacity: 1; }
+.dive-intro.di-title h1 span { animation: diletter .55s cubic-bezier(.2, 1.4, .4, 1) forwards; }
+@keyframes diletter { 0% { opacity: 0; transform: translateY(14px) scale(.6); } 55% { opacity: 1; text-shadow: 0 0 22px rgba(255, 230, 140, 1), 0 0 4px #fff; } 100% { opacity: 1; transform: none; text-shadow: 0 0 16px rgba(255, 255, 255, .45); } }
+.dive-intro .di-lines { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.dive-intro .di-lines line { stroke: var(--di-accent); stroke-width: 1.8; stroke-dasharray: 400; stroke-dashoffset: 400; opacity: 0; }
+.dive-intro.di-words .di-lines line { animation: diline .7s ease-out forwards; }
+@keyframes diline { to { stroke-dashoffset: 0; opacity: .9; } }
+.dive-intro .di-words-box { position: absolute; inset: 0; pointer-events: none; }
+.dive-intro .di-word { position: absolute; transform: translate(-50%, -50%); display: flex; flex-direction: column; align-items: center; gap: 6px; font-weight: 900; font-size: clamp(.68rem, 1.8vw, .95rem); letter-spacing: .12em; color: var(--di-accent); opacity: 0; white-space: nowrap; }
+.dive-intro .di-word::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: #fff; box-shadow: 0 0 8px 3px var(--di-accent); order: -1; }
+.dive-intro.di-words .di-word { animation: diword .6s ease-out forwards; }
+@keyframes diword { 0% { opacity: 0; transform: translate(-50%, -30%) scale(.6); } 100% { opacity: 1; transform: translate(-50%, -50%); } }
+.dive-intro.di-calm h1 span { opacity: 1; animation: none; }
+.dive-intro .di-ctl { position: absolute; left: 0; right: 0; bottom: 1.1rem; display: flex; justify-content: space-between; gap: .6rem; padding: 0 1.2rem; z-index: 2; }
+.dive-intro .di-btn { font: inherit; font-size: .8rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: #eef4ff; background: rgba(0, 0, 0, .45); border: 1px solid rgba(255, 255, 255, .45); border-radius: 10px; padding: .5rem .9rem; cursor: pointer; backdrop-filter: blur(4px); }
+.dive-intro .di-btn:hover { background: rgba(255, 255, 255, .12); }
+.dive-intro .di-btn:focus-visible { outline: 3px solid var(--di-accent); outline-offset: 2px; }
+.di-replay { font: inherit; font-size: .72rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--brand-sky); background: none; border: 1.5px solid var(--brand-sky); border-radius: 8px; padding: .3rem .65rem; cursor: pointer; margin-left: auto; }
+.di-replay:hover { background: rgba(85, 200, 232, .12); }
+body.di-lock { overflow: hidden; }
+
+/* model polish shared by custom interactives: a stage, a nav row, a done card */
+.model .mstage { width: 100%; max-width: 680px; margin: 0 auto; border-radius: var(--radius-sm); overflow: hidden; border: 1px solid var(--line); box-shadow: 0 12px 26px rgba(20, 30, 60, .2); }
+.model .mstage svg, .model .mstage canvas { display: block; width: 100%; height: auto; }
+.model .mnav { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+.model .mcount { margin-left: auto; font-size: 13px; font-weight: 800; color: var(--ink-soft); }
+.model .mdone { padding: 14px 16px; border-radius: 14px; background: var(--learn-soft); color: var(--learn-ink); font-weight: 700; animation: mdonein .5s ease-out; }
+.model .mhint { padding: 10px 14px; border-radius: 12px; background: var(--spark-soft); color: var(--spark-ink); font-weight: 600; }
+@keyframes mdonein { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+
+/* ---- adaptive layer (adaptive.js) ---- */
+.check .opts button.tried { opacity: .5; text-decoration: line-through; }
+.fb .goto { margin-left: 4px; background: none; border: 0; padding: 0; font-weight: 800; color: var(--learn-ink); text-decoration: underline; text-underline-offset: 3px; }
+.flash { animation: flashit 1.6s ease-out; border-radius: 10px; }
+@keyframes flashit { 0%, 40% { box-shadow: 0 0 0 6px rgba(224, 169, 58, .55); background: var(--spark-soft); } 100% { box-shadow: 0 0 0 0 rgba(224, 169, 58, 0); } }
+.adapt { margin-top: 14px; }
+.adapt.in { animation: mdonein .5s ease-out; }
+.predict { background: var(--card); border: 2px solid var(--line); border-radius: var(--radius); padding: 16px 18px; display: grid; gap: 10px; }
+.predict .pq { font-weight: 800; }
+.predict .popts { display: flex; flex-wrap: wrap; gap: 8px; }
+.predict .popts button { background: #fff; border: 2px solid var(--line); border-radius: 999px; padding: 8px 16px; font-weight: 700; }
+.predict .popts button.mine { border-color: var(--wonder); background: var(--wonder-soft); }
+.predict .popts button.actual { border-color: var(--learn); box-shadow: 0 0 0 3px var(--learn-soft); }
+.predict .popts button:disabled { cursor: default; }
+.predict .pout { border-top: 1px dashed var(--line); padding-top: 10px; animation: mdonein .5s ease-out; }
+.predict .pverdict { font-weight: 800; margin-bottom: 6px; }
+.predict .pverdict.match { color: var(--learn-ink); } .predict .pverdict.miss { color: var(--wonder-ink); }
+.ladder { display: grid; gap: 8px; margin-top: 10px; }
+.ladder .lstep { padding: 10px 14px; border-radius: 12px; background: var(--spark-soft); border-left: 4px solid var(--spark); }
+.ladder .lstep.in { animation: mdonein .4s ease-out; }
+.ladder .lnext { justify-self: start; }
+.confid { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 14px; font-weight: 700; color: var(--ink-soft); }
+.confid button { background: #fff; border: 2px solid var(--line); border-radius: 999px; padding: 4px 12px; font-weight: 700; }
+.confid button.on { border-color: var(--wonder); background: var(--wonder-soft); color: var(--wonder-ink); }
+
+</style>
+</head>
+<body class="band-high" data-lesson-key="bio1-m1-l01-guide" data-guide-voice="deep">
+<div class="page">
+
+  <header class="brand">
+    <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy Online" />
+    <span class="brand-name">Optima Academy Online</span>
+    <span class="brand-course">Biology 1</span>
+  </header>
+
+  <main class="body">
+
+    <section class="hero">
+      <div class="crumb">Quarter 1 · Module 1 · Week 1 · Quick Reference Guide · keep this all year</div>
+      <h1>What Counts as Science?
+        <svg class="squiggle" viewBox="0 0 120 10" aria-hidden="true"><path d="M2 6 Q 12 0, 22 6 T 42 6 T 62 6 T 82 6 T 102 6 T 118 6" fill="none" stroke="#D96A4B" stroke-width="3" stroke-linecap="round"/></svg>
+      </h1>
+      <p class="lede">Science is a method, not a pile of facts. Keep what you saw apart from what you concluded.</p>
+      <div class="chips">
+        <span class="chip">Quick Reference Guide</span>
+        <span class="chip">Print it · keep it in your notebook</span>
+      </div>
+    </section>
+
+    <section class="section">
+      <span class="kicker learn">Main idea</span>
+      <div class="card tint-learn">
+        <p><strong>Science is a method: a disciplined way of asking questions about the natural world and answering them with evidence rather than authority.</strong></p>
+        <p>A claim is scientific when it can, at least in principle, be tested against evidence &mdash; when there is some observation that could show it to be wrong. Biology is this method aimed at the living world.</p>
+        <p class="muted">Science is powerful because it is modest: it confines itself to questions that evidence can decide.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <span class="kicker learn">Four things to keep straight</span>
+      <div class="card tint-learn">
+        <span class="kicker learn">Observation</span>
+        <p>Information you gather directly with your senses or an instrument. &ldquo;The ground is wet.&rdquo;</p>
+      </div>
+      <div class="card tint-make">
+        <span class="kicker make">Inference</span>
+        <p>An explanation or conclusion built on top of an observation. &ldquo;It rained last night.&rdquo; It could be wrong.</p>
+      </div>
+      <div class="card tint-spark">
+        <span class="kicker spark">Qualitative data</span>
+        <p>Qualities in words: color, shape, texture, smell, behavior. &ldquo;The solution turned cloudy and blue.&rdquo;</p>
+      </div>
+      <div class="card tint-wonder">
+        <span class="kicker wonder">Quantitative data</span>
+        <p>Measured amounts as numbers with units. &ldquo;The temperature rose 4.2 °C in ten minutes.&rdquo;</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <span class="kicker learn">Observation or inference?</span>
+      <div class="rubric"><table><thead><tr><th>Observation (what you sense)</th><th>Inference (what you conclude)</th></tr></thead><tbody><tr><th>The ground is wet.</th><td>It rained last night.</td></tr><tr><th>The leaves of the plant on the windowsill have turned yellow.</th><td>The plant is not getting enough light.</td></tr><tr><th>The pond water under the microscope is full of moving green specks.</th><td>The specks are living organisms.</td></tr><tr><th>A patient's temperature reads 39.4 °C.</th><td>The patient has an infection.</td></tr></tbody></table></div>
+      <p class="muted" style="margin-top:10px"><strong>Remember:</strong> The left column could be checked by anyone with the same senses or instrument. The right column is a story told to explain the left.</p>
+    </section>
+
+    <section class="section">
+      <span class="kicker spark">The fast test</span>
+      <div class="card tint-spark">
+        <p><strong>Could two careful people with the same equipment disagree about this?</strong></p>
+        <ul class="goals"><li>If <strong>no</strong> &mdash; it is an observation.</li><li>If <strong>yes</strong> &mdash; you have slipped into inference, and you owe it some evidence.</li></ul>
+        <p style="margin-top:12px"><strong>Ask yourself:</strong> Did I write what I saw, or what I decided it meant?</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <span class="kicker caution">Common mistakes</span>
+      <div class="card tint-caution">
+        <ul class="goals"><li>Writing an inference in the observation column (&ldquo;the plant is thirsty&rdquo; instead of &ldquo;the soil is dry and cracked&rdquo;).</li><li>Treating a judgment word &mdash; gloomy, beautiful, healthy &mdash; as an observation.</li><li>Thinking a claim is scientific because it sounds scientific. Ask instead: what observation could show it is wrong?</li><li>Recording data as you hoped they would be, rather than as they were.</li></ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <span class="kicker wonder">Key vocabulary</span>
+      <div class="rubric"><table><thead><tr><th>Term</th><th>What it means</th></tr></thead><tbody><tr><th>Science</th><td>A method: asking questions about the natural world and answering them with evidence rather than authority.</td></tr><tr><th>Biology</th><td>That method aimed at the living world.</td></tr><tr><th>Scientific claim</th><td>A claim for which some observation could show it to be wrong.</td></tr><tr><th>Observation</th><td>Information gathered directly with your senses or an instrument.</td></tr><tr><th>Inference</th><td>An explanation or conclusion built on top of an observation.</td></tr><tr><th>Data</th><td>The observations a scientist records.</td></tr><tr><th>Qualitative data</th><td>Qualities described in words.</td></tr><tr><th>Quantitative data</th><td>Measured amounts, as numbers with units.</td></tr></tbody></table></div>
+    </section>
+
+    <section class="section">
+      <span class="kicker learn">This week</span>
+      <div class="rubric"><table><thead><tr><th>Item</th><th>What it asks</th></tr></thead><tbody><tr><th>Reading 1.01</th><td>This reading, and the Quick Reference Guide.</td></tr><tr><th>Lesson 1.01</th><td>The lesson page and its Observation or Inference practice.</td></tr><tr><th>Assignment 1.01 (10 pts)</th><td>Part A: classify ten statements. Part B: five observations of your own, labeled.</td></tr><tr><th>Week 1 Reading Quiz</th><td>Eight questions on Readings 1.01&ndash;1.04.</td></tr></tbody></table></div>
+      <p class="muted" style="margin-top:10px"><strong>Remember:</strong> Module 1's virtue is honesty &mdash; the willingness to follow the evidence even when it points somewhere you did not expect.</p>
+    </section>
+
+    <section class="section">
+      <span class="kicker make"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>How to use this guide</span>
+      <div class="next">
+        <div class="ni"><span class="tag lesson">Print</span><span><strong>Print this page and keep it in your notebook.</strong><small>Use your browser's Print command. The header and buttons will not print.</small></span></div>
+        <div class="ni"><span class="tag lesson">Read</span><span><strong>Read the lesson first.</strong><small>Reading 1.01 and Lesson 1.01, Nature of Science.</small></span></div>
+        <div class="ni"><span class="tag submit">Use it</span><span><strong>Open it while you work on this week's assignments.</strong><small>Assignment 1.01 and the Week 1 Reading Quiz.</small></span></div>
+      </div>
+    </section>
+
+    <section class="bigidea">
+      <span class="kicker">The big idea</span>
+      <p><em>Observation = what you sense. Inference = what you conclude on top of it. A claim is scientific when some observation could show it is wrong.</em></p>
+    </section>
+
+    <footer class="foot">Optima Academy Online · Biology 1 · Quarter 1 · Module 1 · Week 1 · Quick Reference Guide</footer>
+  </main>
+</div>
+<script>
+/* =====================================================================
+   IMMERSIVE LESSON ENGINE · core interactions (extracted from the Optima studio engine, 2026-11-18)
+   Everything is data-attribute driven. No per-lesson JS needed.
+   Works with mouse, touch, and keyboard. localStorage is a nicety only.
+   ===================================================================== */
+(function () {
+  'use strict';
+  var KEY = (document.body.dataset.lessonKey || location.pathname) + '::';
+  function save(k, v) { try { localStorage.setItem(KEY + k, v); } catch (e) {} }
+  function load(k) { try { return localStorage.getItem(KEY + k); } catch (e) { return null; } }
+
+  /* ---- reduced motion (v2.14, 2026-10-19): pause SMIL animations in drawn SVG scenes when the reader asks for less motion ---- */
+  try {
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.querySelectorAll('svg').forEach(function (s) { if (s.pauseAnimations) s.pauseAnimations(); });
+    }
+  } catch (e) {}
+
+  /* ---- quick check: .check [data-correct] .opts button[data-choice] ---- */
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest('.check .opts button');
+    if (!b) return;
+    var q = b.closest('.q');
+    var opts = q.querySelectorAll('.opts button');
+    opts.forEach(function (x) { x.classList.remove('selected', 'correct', 'incorrect'); });
+    var fb = q.querySelector('.fb') || q.appendChild(document.createElement('div'));
+    fb.className = 'fb show';
+    if (q.dataset.correct) {                 /* right/wrong mode */
+      var right = b.dataset.choice === q.dataset.correct;
+      b.classList.add(right ? 'correct' : 'incorrect');
+      fb.classList.add(right ? 'correct' : 'incorrect');
+      fb.innerHTML = right ? (b.dataset.fb || q.dataset.fb || 'Yes, that is it.')
+                           : (b.dataset.fb || q.dataset.hint || 'Not quite. Look again and try another.');
+    } else {                                 /* opinion mode: every answer gets a response */
+      b.classList.add('selected');
+      fb.classList.add('neutral');
+      fb.innerHTML = b.dataset.fb || '';
+    }
+  });
+  document.addEventListener('click', function (e) {
+    var r = e.target.closest('.check .reset');
+    if (!r) return;
+    var c = r.closest('.check');
+    c.querySelectorAll('.opts button').forEach(function (x) { x.classList.remove('selected', 'correct', 'incorrect'); });
+    c.querySelectorAll('.fb').forEach(function (f) { f.className = 'fb'; f.textContent = ''; });
+  });
+
+  /* ---- reveal cards: button.reveal ---- */
+  document.addEventListener('click', function (e) {
+    var r = e.target.closest('.reveal'); if (r) r.classList.toggle('open');
+  });
+
+  /* ---- steps accordion: .steps > .step > button ---- */
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest('.step > button'); if (!b) return;
+    var s = b.parentElement, all = s.parentElement.querySelectorAll('.step');
+    var open = s.classList.contains('open');
+    all.forEach(function (x) { x.classList.remove('open'); x.querySelector('button').setAttribute('aria-expanded', 'false'); });
+    if (!open) { s.classList.add('open'); b.setAttribute('aria-expanded', 'true'); }
+  });
+
+  /* ---- slider: .slider input[data-target="#id"] ; targets .stage[data-i] and .note[data-i] ---- */
+  document.querySelectorAll('.slider input[type=range]').forEach(function (r) {
+    var tgt = document.querySelector(r.dataset.target || 'body');
+    var notes = r.closest('.slider').querySelectorAll('[data-note]');
+    var note = r.closest('.slider').querySelector('.note');
+    function go() {
+      var v = String(Math.round(parseFloat(r.value)));   /* fine steps drag smoothly; the nearest stage is shown */
+      tgt.querySelectorAll('.stage').forEach(function (s) { s.classList.toggle('active', s.dataset.i === v); });
+      notes.forEach(function (n) { if (n.dataset.note === v && note) note.innerHTML = n.innerHTML; });
+      /* [data-grow] (v1.6): scales from 45% to 100% as the slider moves, e.g. a balloon that inflates */
+      var t = (r.value - r.min) / ((r.max - r.min) || 1);
+      r.closest('.slider').querySelectorAll('[data-grow]').forEach(function (g) { g.style.transform = 'scale(' + (0.45 + 0.55 * t).toFixed(3) + ')'; });
+      /* [data-fill] (v1.7): stretches upward from its base, 15% to 100%, e.g. a thermometer column or a water level */
+      r.closest('.slider').querySelectorAll('[data-fill]').forEach(function (g) { g.style.transform = 'scaleY(' + (0.15 + 0.85 * t).toFixed(3) + ')'; });
+      /* [data-fade] (v1.7): fades in from 0 to full as the slider moves, e.g. steam over a warming cup */
+      r.closest('.slider').querySelectorAll('[data-fade]').forEach(function (g) { g.style.opacity = t.toFixed(3); });
+      /* [data-show="2-4"] (v1.8): visible only while the nearest stage is within that range (a single number is one stage), e.g. snow that arrives at step 2 */
+      r.closest('.slider').querySelectorAll('[data-show]').forEach(function (g) {
+        var p = String(g.dataset.show).split('-'), a = parseInt(p[0], 10), b = parseInt(p[p.length - 1], 10), s = parseInt(v, 10);
+        g.style.opacity = (s >= a && s <= b) ? '1' : '0';
+      });
+    }
+    r.addEventListener('input', go); go();
+    r.addEventListener('change', function () { r.value = Math.round(parseFloat(r.value)); go(); });   /* snap to the stage on release */
+  });
+
+  /* ---- sort: .sort  .pool .token[data-a="bucketKey"]  .bucket[data-b="bucketKey"] ---- */
+  document.querySelectorAll('.sort').forEach(function (s) {
+    var picked = null;
+    s.addEventListener('click', function (e) {
+      var t = e.target.closest('.token');
+      var b = e.target.closest('.bucket');
+      if (t && !s.classList.contains('checked')) {
+        if (picked === t) { t.classList.remove('picked'); picked = null; s.classList.remove('picking'); return; }
+        s.querySelectorAll('.token').forEach(function (x) { x.classList.remove('picked'); });
+        t.classList.add('picked'); picked = t; s.classList.add('picking');
+        s.querySelectorAll('.bucket').forEach(function (x) { x.classList.add('target'); });
+        return;
+      }
+      if (b && picked) {
+        b.appendChild(picked); picked.classList.remove('picked'); picked = null;
+        s.querySelectorAll('.bucket').forEach(function (x) { x.classList.remove('target'); });
+        s.classList.remove('picking');
+      }
+    });
+    var chk = s.querySelector('.sort-check'), rst = s.querySelector('.sort-reset'), out = s.querySelector('.fb');
+    if (chk) chk.addEventListener('click', function () {
+      var n = 0, ok = 0;
+      s.querySelectorAll('.bucket .token').forEach(function (t) {
+        n++; var good = t.dataset.a === t.closest('.bucket').dataset.b; if (good) ok++;
+        t.classList.add(good ? 'right' : 'wrong');
+      });
+      var left = s.querySelectorAll('.pool .token').length;
+      if (out) { out.className = 'fb show ' + (ok === n && !left ? 'correct' : 'incorrect');
+        /* The counts are generated, so they go in as text; data-done is authored prose that may carry
+           <em>/<strong> like every other feedback string on the page, so it goes in as markup. Setting
+           the whole message with textContent printed the tags to the student. */
+        if (left) { out.textContent = 'Place every card first (' + left + ' left).'; }
+        else if (ok === n) {
+          out.textContent = 'All ' + n + ' sorted correctly. ';
+          var tail = document.createElement('span');
+          tail.innerHTML = s.dataset.done || 'You can tell them apart by sight.';
+          out.appendChild(tail);
+        } else { out.textContent = ok + ' of ' + n + ' right. Move the ones marked in coral, then check again.'; } }
+      if (ok === n && !left) s.classList.add('checked');
+    });
+    if (rst) rst.addEventListener('click', function () {
+      var pool = s.querySelector('.pool');
+      s.querySelectorAll('.bucket .token').forEach(function (t) { t.classList.remove('right', 'wrong'); pool.appendChild(t); });
+      s.classList.remove('checked'); if (out) { out.className = 'fb'; out.textContent = ''; }
+    });
+  });
+
+  /* ---- checklist + timers: .todo li  input[type=checkbox][data-k]  .timer[data-min] ---- */
+  document.querySelectorAll('.todo input[type=checkbox]').forEach(function (c) {
+    var k = 'todo:' + (c.dataset.k || c.id);
+    if (load(k) === '1') { c.checked = true; c.closest('li').classList.add('done'); }
+    c.addEventListener('change', function () { c.closest('li').classList.toggle('done', c.checked); save(k, c.checked ? '1' : '0'); });
+  });
+  document.querySelectorAll('.todo .timer').forEach(function (t) {
+    var total = Math.round(parseFloat(t.dataset.min || '5') * 60), left = total, id = null;
+    function show() { var m = Math.floor(left / 60), s = left % 60; t.textContent = (id ? '' : '▶ ') + m + ':' + (s < 10 ? '0' : '') + s; }
+    show();
+    t.addEventListener('click', function () {
+      if (id) { clearInterval(id); id = null; t.classList.remove('running'); show(); return; }
+      if (left <= 0) left = total;
+      t.classList.add('running');
+      id = setInterval(function () { left--; show(); if (left <= 0) { clearInterval(id); id = null; t.classList.remove('running'); t.textContent = 'Time!'; } }, 1000);
+      show();
+    });
+  });
+
+  /* ---- sticky note: .sticky textarea[data-k] ---- */
+  document.querySelectorAll('.sticky textarea').forEach(function (ta) {
+    var k = 'note:' + (ta.dataset.k || ta.id), st = ta.closest('.sticky').querySelector('.saved'), tm;
+    var v = load(k); if (v) { ta.value = v; if (st) st.textContent = 'Saved in this browser'; }
+    ta.addEventListener('input', function () {
+      clearTimeout(tm); if (st) st.textContent = 'Saving…';
+      tm = setTimeout(function () { save(k, ta.value); if (st) st.textContent = 'Saved in this browser'; }, 500);
+    });
+  });
+
+  /* ---- sketch pad: .pad canvas[data-sym="1|4|6|8"] ; .pad .tools .sw[data-c] .size .clear .dl ---- */
+  document.querySelectorAll('.pad').forEach(function (pad) {
+    var cv = pad.querySelector('canvas'), ctx = cv.getContext('2d');
+    var sym = parseInt(cv.dataset.sym || '1', 10), color = '#22304A', size = 4, drawing = false, last = null;
+    var W = cv.width, H = cv.height, cx = W / 2, cy = H / 2;
+    function reset() {
+      ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, W, H);
+      if (sym > 1) {  /* faint guide wedges + center */
+        ctx.save(); ctx.strokeStyle = '#E7DFD0'; ctx.lineWidth = 1; ctx.setLineDash([4, 6]);
+        for (var i = 0; i < sym; i++) { var a = i * 2 * Math.PI / sym; ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(cx + Math.cos(a) * W, cy + Math.sin(a) * H); ctx.stroke(); }
+        ctx.setLineDash([]); ctx.beginPath(); ctx.arc(cx, cy, Math.min(W, H) * .46, 0, Math.PI * 2); ctx.stroke(); ctx.restore();
+      }
+    }
+    function pos(e) { var r = cv.getBoundingClientRect(); var p = e.touches ? e.touches[0] : e; return { x: (p.clientX - r.left) * W / r.width, y: (p.clientY - r.top) * H / r.height }; }
+    function seg(a, b) {
+      ctx.strokeStyle = color; ctx.lineWidth = size; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+      for (var i = 0; i < sym; i++) {
+        var th = i * 2 * Math.PI / sym;
+        ctx.save(); ctx.translate(cx, cy); ctx.rotate(th); ctx.translate(-cx, -cy);
+        ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+        if (sym > 1) { /* mirror each wedge too, so one stroke becomes a true radial pattern */
+          ctx.translate(cx, cy); ctx.scale(1, -1); ctx.translate(-cx, -cy);
+          ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+        }
+        ctx.restore();
+      }
+    }
+    var history = [];
+    function snapshot() { try { history.push(ctx.getImageData(0, 0, W, H)); if (history.length > 40) history.shift(); } catch (err) {} }
+    function down(e) { snapshot(); drawing = true; last = pos(e); seg(last, last); e.preventDefault(); }
+    function move(e) { if (!drawing) return; var p = pos(e); seg(last, p); last = p; e.preventDefault(); }
+    function up() { drawing = false; last = null; }
+    var undo = pad.querySelector('.undo'); if (undo) undo.addEventListener('click', function () { var s = history.pop(); if (s) ctx.putImageData(s, 0, 0); });
+    var wheel = pad.querySelector('.wheel'); if (wheel) wheel.addEventListener('input', function () { color = wheel.value; pad.querySelectorAll('.sw').forEach(function (x) { x.classList.remove('on'); }); });
+    cv.addEventListener('mousedown', down); cv.addEventListener('mousemove', move); window.addEventListener('mouseup', up);
+    cv.addEventListener('touchstart', down, { passive: false }); cv.addEventListener('touchmove', move, { passive: false }); cv.addEventListener('touchend', up);
+    pad.querySelectorAll('.sw').forEach(function (s) {
+      s.style.background = s.dataset.c;
+      s.addEventListener('click', function () { color = s.dataset.c; pad.querySelectorAll('.sw').forEach(function (x) { x.classList.remove('on'); }); s.classList.add('on'); });
+    });
+    var sz = pad.querySelector('.size'); if (sz) sz.addEventListener('input', function () { size = parseInt(sz.value, 10); });
+    var cl = pad.querySelector('.clear'); if (cl) cl.addEventListener('click', function () { snapshot(); reset(); });
+    var dl = pad.querySelector('.dl'); if (dl) dl.addEventListener('click', function () {
+      var a = document.createElement('a'); a.download = (cv.dataset.name || 'sketch') + '.png'; a.href = cv.toDataURL('image/png'); a.click();
+    });
+    reset();
+  });
+
+  /* ---- spin button: [data-spin="#imgId"] rotates target by data-deg each click ---- */
+  document.querySelectorAll('[data-spin]').forEach(function (b) {
+    var t = document.querySelector(b.dataset.spin), deg = parseFloat(b.dataset.deg || '45'), cur = 0;
+    t.style.transition = 'transform .6s cubic-bezier(.2,.8,.2,1)';
+    b.addEventListener('click', function () { cur += deg; t.style.transform = 'rotate(' + cur + 'deg)'; var o = document.querySelector(b.dataset.out); if (o) o.textContent = (cur % 360) + '°'; });
+  });
+})();
+
+/* ---- voice guide (v1.2, per-guide placeholder voice): .voice[data-audio="audio/x.mp3"] .play  .script  .read ----
+   Plays the MP3 if it exists. If it does not (yet), reads the .script aloud with the
+   browser's own voice so the page works before the ElevenLabs file is dropped in. */
+(function () {
+  'use strict';
+  /* Placeholder browser voice, used only until the recorded MP3 exists. <body data-guide-voice="warm|deep">
+     picks an ordered list of voice-name patterns (first installed match wins). Override on one block with
+     data-voice="Guy" (a name pattern), data-rate="0.9", data-pitch="0.95". */
+  var GUIDES = {
+    warm: { prefer: [/Aria|Jenny|Sonia|Libby|Emma/i, /Samantha|Karen|Moira/i, /Google (UK|US) English Female/i, /Zira|Hazel|Susan/i, /Natural|Online|Google/i], rate: 0.95, pitch: 1 },
+    deep: { prefer: [/Guy|Ryan|Christopher|Davis|Andrew|Brian|Thomas/i, /Daniel|Alex|Fred/i, /Google (UK|US) English Male/i, /David|George|Mark/i, /Natural|Online|Google/i], rate: 0.95, pitch: 0.95 }
+  };
+  if (window.speechSynthesis) window.speechSynthesis.onvoiceschanged = function () { window.speechSynthesis.getVoices(); };
+  var current = null;
+  function stopAll() {
+    document.querySelectorAll('.voice.playing').forEach(function (v) {
+      v.classList.remove('playing'); if (v._audio) v._audio.pause();
+    });
+    if (window.speechSynthesis) window.speechSynthesis.cancel();
+    current = null;
+  }
+  document.querySelectorAll('.voice').forEach(function (v) {
+    var play = v.querySelector('.play'), bar = v.querySelector('.bar i'), read = v.querySelector('.read');
+    var script = v.querySelector('.script'), text = script ? script.textContent.trim() : '';
+    var src = v.dataset.audio, audio = null, usable = null;
+    if (src) {
+      audio = new Audio(src); v._audio = audio;
+      audio.addEventListener('canplaythrough', function () { usable = true; });
+      audio.addEventListener('error', function () { usable = false; v.classList.add('synth'); });
+      audio.addEventListener('timeupdate', function () { if (bar && audio.duration) bar.style.width = (audio.currentTime / audio.duration * 100) + '%'; });
+      audio.addEventListener('ended', function () { v.classList.remove('playing'); if (bar) bar.style.width = '0'; current = null; });
+      audio.load();
+    } else { v.classList.add('synth'); }
+    function speak() {
+      if (!window.speechSynthesis || !text) return;
+      var g = GUIDES[document.body.getAttribute('data-guide-voice')] || GUIDES.warm;
+      var u = new SpeechSynthesisUtterance(text);
+      u.rate = parseFloat(v.dataset.rate) || g.rate; u.pitch = parseFloat(v.dataset.pitch) || g.pitch;
+      var vs = window.speechSynthesis.getVoices().filter(function (x) { return /^en/i.test(x.lang); });
+      var prefs = (v.dataset.voice ? [new RegExp(v.dataset.voice, 'i')] : []).concat(g.prefer);
+      var pick = null;
+      prefs.forEach(function (re) { if (!pick) pick = vs.filter(function (x) { return re.test(x.name); })[0]; });
+      if (pick) u.voice = pick; else if (vs[0]) u.voice = vs[0];
+      var start = Date.now(), est = Math.max(4000, text.split(/\s+/).length * 420), t;
+      u.onstart = function () { t = setInterval(function () { if (bar) bar.style.width = Math.min(100, (Date.now() - start) / est * 100) + '%'; }, 200); };
+      u.onend = u.onerror = function () { clearInterval(t); v.classList.remove('playing'); if (bar) bar.style.width = '0'; current = null; };
+      window.speechSynthesis.cancel(); window.speechSynthesis.speak(u);
+    }
+    play.addEventListener('click', function () {
+      if (v.classList.contains('playing')) { stopAll(); return; }
+      stopAll(); v.classList.add('playing'); current = v;
+      if (audio && usable !== false) {
+        audio.currentTime = 0;
+        audio.play().catch(function () { v.classList.add('synth'); speak(); });
+      } else { speak(); }
+    });
+    if (read) read.addEventListener('click', function () { v.classList.toggle('open'); read.textContent = v.classList.contains('open') ? 'Hide the words' : 'Read the words'; });
+  });
+})();
+
+/* ---- scroll art (v1.2): <svg class="scrollart" data-scrollart="mandala|leaf"></svg>.
+   Draws itself as the student scrolls; scrolling up undraws it. ---- */
+(function () {
+  'use strict';
+  var NS = 'http://www.w3.org/2000/svg';
+  function el(n, a) { var e = document.createElementNS(NS, n); for (var k in a) e.setAttribute(k, a[k]); return e; }
+  function mandala(svg) {
+    svg.setAttribute('viewBox', '-50 -50 100 100');
+    var rings = [], g;
+    /* ring 0: center dot */
+    g = el('g', {}); g.appendChild(el('circle', { cx: 0, cy: 0, r: 3.2, fill: 'var(--spark)', stroke: 'none' })); rings.push(g);
+    /* ring 1: 8 petals */
+    g = el('g', {}); for (var i = 0; i < 8; i++) g.appendChild(el('path', { d: 'M0 -5 C 4 -11, 4 -19, 0 -22 C -4 -19, -4 -11, 0 -5 Z', transform: 'rotate(' + (i * 45) + ')', fill: 'var(--make)', stroke: '#fff', 'stroke-width': .8 })); rings.push(g);
+    /* ring 2: thin circle + 16 dots */
+    g = el('g', {}); g.appendChild(el('circle', { cx: 0, cy: 0, r: 26, fill: 'none', stroke: 'var(--brand-sky)', 'stroke-width': 1.2 }));
+    for (i = 0; i < 16; i++) { var a = i * Math.PI / 8; g.appendChild(el('circle', { cx: Math.cos(a) * 26, cy: Math.sin(a) * 26, r: 1.6, fill: '#fff' })); } rings.push(g);
+    /* ring 3: 8 diamonds */
+    g = el('g', {}); for (i = 0; i < 8; i++) g.appendChild(el('path', { d: 'M0 -30 L 4 -36 L 0 -42 L -4 -36 Z', transform: 'rotate(' + (i * 45 + 22.5) + ')', fill: 'var(--spark)', stroke: 'none' })); rings.push(g);
+    /* ring 4: 16 small petals */
+    g = el('g', {}); for (i = 0; i < 16; i++) g.appendChild(el('path', { d: 'M0 -32 C 2.2 -35, 2.2 -40, 0 -43 C -2.2 -40, -2.2 -35, 0 -32 Z', transform: 'rotate(' + (i * 22.5) + ')', fill: 'var(--brand-sky)', stroke: 'none' })); rings.push(g);
+    /* ring 5: scalloped outer edge */
+    g = el('g', {}); for (i = 0; i < 24; i++) { var b = i * Math.PI / 12; g.appendChild(el('circle', { cx: Math.cos(b) * 45, cy: Math.sin(b) * 45, r: 2.2, fill: 'var(--make)' })); } rings.push(g);
+    /* ring 6: outer circle */
+    g = el('g', {}); g.appendChild(el('circle', { cx: 0, cy: 0, r: 48.5, fill: 'none', stroke: '#fff', 'stroke-width': 1.2, 'stroke-dasharray': 1, pathLength: 1 })); rings.push(g);
+    rings.forEach(function (r) { r.style.transition = 'opacity .25s, transform .25s'; r.style.transformOrigin = '0 0'; svg.appendChild(r); });
+    return rings;
+  }
+  /* maple leaf, four rungs of the abstraction ladder: realistic → simplified → stylized → non-representational */
+  function leafPts(n, base, lobe, jag, jagFreq) {
+    var pts = [];
+    for (var i = 0; i < n; i++) {
+      var t = -Math.PI / 2 + i * 2 * Math.PI / n;                       /* start at top lobe */
+      var r = base * (1 + lobe * Math.cos(5 * (t + Math.PI / 2)));
+      var stemNotch = Math.exp(-Math.pow((t - Math.PI / 2) / 0.35, 2)); /* notch at the bottom, where the stem enters */
+      r *= 1 - 0.55 * stemNotch;
+      if (jag) r += jag * (Math.abs(Math.sin(jagFreq * t)) - .5);
+      pts.push([Math.cos(t) * r, Math.sin(t) * r]);
+    }
+    return pts.map(function (p, i) { return (i ? 'L' : 'M') + p[0].toFixed(1) + ' ' + p[1].toFixed(1); }).join(' ') + ' Z';
+  }
+  function veins(g, len, w, col) {
+    for (var i = 0; i < 5; i++) { var t = -Math.PI / 2 + i * 2 * Math.PI / 5; g.appendChild(el('path', { d: 'M0 6 L' + (Math.cos(t) * len).toFixed(1) + ' ' + (Math.sin(t) * len).toFixed(1), stroke: col, 'stroke-width': w, fill: 'none', 'stroke-linecap': 'round', pathLength: 1, 'stroke-dasharray': 1 })); }
+  }
+  function leaf(svg) {
+    svg.setAttribute('viewBox', '-50 -50 100 100');
+    var stages = [], g;
+    /* rung 1 · realistic: jagged outline, ink, five veins, stem */
+    g = el('g', {});
+    g.appendChild(el('path', { d: leafPts(260, 27, 0.55, 1.6, 34), fill: 'none', stroke: 'var(--ink)', 'stroke-width': 1.1, 'stroke-linejoin': 'round', pathLength: 1, 'stroke-dasharray': 1 }));
+    veins(g, 30, .7, 'var(--ink)');
+    g.appendChild(el('path', { d: 'M0 6 L0 30', stroke: 'var(--ink)', 'stroke-width': 1.2, fill: 'none', 'stroke-linecap': 'round', pathLength: 1, 'stroke-dasharray': 1 }));
+    stages.push(g);
+    /* rung 2 · simplified: smooth silhouette, main veins only, soft fill */
+    g = el('g', {});
+    g.appendChild(el('path', { d: leafPts(120, 27, 0.5, 0, 0), fill: 'var(--learn-soft)', stroke: 'var(--learn)', 'stroke-width': 1.4, 'stroke-linejoin': 'round' }));
+    veins(g, 26, .9, 'var(--learn)');
+    stages.push(g);
+    /* rung 3 · stylized: one flat color, pointed symmetrical lobes, no veins */
+    g = el('g', {});
+    g.appendChild(el('path', { d: leafPts(60, 26, 0.7, 0, 0), fill: 'var(--make)', stroke: '#fff', 'stroke-width': 1.2, 'stroke-linejoin': 'miter' }));
+    g.appendChild(el('circle', { cx: 0, cy: 4, r: 3, fill: '#fff' }));
+    stages.push(g);
+    /* rung 4 · non-representational: the lobe shapes, detached and rearranged */
+    g = el('g', {});
+    var lobe = 'M0 0 C 9 -6, 12 -20, 0 -30 C -12 -20, -9 -6, 0 0 Z';
+    g.appendChild(el('path', { d: lobe, transform: 'translate(-16 10) rotate(-40) scale(1.1)', fill: 'var(--spark)' }));
+    g.appendChild(el('path', { d: lobe, transform: 'translate(14 -2) rotate(35) scale(1.3)', fill: 'var(--brand-sky)' }));
+    g.appendChild(el('path', { d: lobe, transform: 'translate(0 26) rotate(180) scale(.9)', fill: 'var(--make)' }));
+    g.appendChild(el('circle', { cx: -22, cy: -22, r: 5, fill: 'var(--learn)' }));
+    g.appendChild(el('path', { d: 'M-30 30 Q 0 12, 30 28', stroke: 'var(--ink)', 'stroke-width': 2, fill: 'none', 'stroke-linecap': 'round', pathLength: 1, 'stroke-dasharray': 1 }));
+    stages.push(g);
+    stages.forEach(function (s) { s.style.transition = 'opacity .3s, transform .3s'; s.style.transformOrigin = '0 0'; s.style.opacity = 0; svg.appendChild(s); });
+    return stages;
+  }
+  document.querySelectorAll('.scrollart').forEach(function (svg) {
+    var type = svg.dataset.scrollart;
+    var rings = type === 'mandala' ? mandala(svg) : type === 'leaf' ? leaf(svg) : [];
+    var staged = type === 'leaf';
+    if (!rings.length) return;
+    var n = rings.length, scroller = document.scrollingElement || document.documentElement, ticking = false;
+    function paint() {
+      ticking = false;
+      var max = scroller.scrollHeight - window.innerHeight, p = max > 0 ? Math.min(1, Math.max(0, scroller.scrollTop / max)) : 1;
+      rings.forEach(function (r, i) {
+        var local = Math.min(1, Math.max(0, (p * n - i)));           /* 0..1 for this ring/stage */
+        if (staged) {
+          /* stages: rise, hold, then fade to a ghost when the next stage takes over; the last stage stays */
+          var rise = Math.min(1, local * 1.6);
+          var next = Math.min(1, Math.max(0, (p * n - (i + 1)) * 1.6));
+          var op = (i === n - 1) ? rise : rise * (1 - 0.85 * next);
+          r.style.opacity = op; r.style.transform = 'scale(' + (0.85 + 0.15 * rise) + ')';
+          r.querySelectorAll('[pathLength]').forEach(function (c) { c.setAttribute('stroke-dashoffset', 1 - rise); });
+        } else {
+          r.style.opacity = local; r.style.transform = 'scale(' + (0.6 + 0.4 * local) + ')';
+          var c = r.querySelector('[pathLength]'); if (c) c.setAttribute('stroke-dashoffset', 1 - local);
+        }
+      });
+      svg.style.setProperty('--p', p);
+    }
+    window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(paint); } }, { passive: true });
+    window.addEventListener('resize', paint); paint();
+  });
+})();
+
+/* ---- vocabulary drawers (v1.2): .cabinet > button.drawer > .front + .inside ---- */
+(function () {
+  'use strict';
+  document.addEventListener('click', function (e) {
+    var d = e.target.closest('.drawer'); if (!d) return;
+    var open = d.classList.contains('open');
+    d.closest('.cabinet').querySelectorAll('.drawer').forEach(function (x) { x.classList.remove('open'); x.setAttribute('aria-expanded', 'false'); });
+    if (!open) { d.classList.add('open'); d.setAttribute('aria-expanded', 'true'); }
+  });
+})();
+
+
+/* ---- microscope vocabulary (v1.4, 2026-10-01): .scope > .eyepiece .view (.term, .def) + .tray > button.slide (text, then .def)
+   Tap a slide in the tray and its term and definition appear in the eyepiece. One slide under the lens at a time.
+   The science course's version of the vocabulary cabinet. ---- */
+(function () {
+  'use strict';
+  document.querySelectorAll('.scope').forEach(function (sc) {
+    var term = sc.querySelector('.eyepiece .term'), def = sc.querySelector('.eyepiece .def'), slides = sc.querySelectorAll('.slide');
+    function show(s) {
+      slides.forEach(function (x) { x.classList.toggle('on', x === s); x.setAttribute('aria-pressed', x === s ? 'true' : 'false'); });
+      var d = s.querySelector('.def');
+      if (term) term.textContent = s.childNodes[0].textContent.trim();
+      if (def) def.textContent = d ? d.textContent : '';
+    }
+    slides.forEach(function (s) { s.type = 'button'; s.addEventListener('click', function () { show(s); }); });
+    if (term && !term.textContent.trim()) { term.textContent = 'Tap a slide'; if (def) def.textContent = 'Each slide in the tray holds one term. Put it under the lens.'; }
+  });
+})();
+
+
+</script>
+<script>
+/* =====================================================================
+   IMMERSIVE LESSON ENGINE · adaptive layer (2026-11-18)
+   Guide students toward answers instead of handing them over. All data-attribute driven.
+
+   1. Tiered hints on a quick check  .check .q[data-correct][data-hint][data-hint2][data-ref="#anchor"]
+      1st miss: the wrong option's data-fb (if any) followed by data-hint (points back to where the answer lives). 2nd miss: data-hint2 (a stronger nudge, still not
+      the answer) plus a "Take me there" link that scrolls to data-ref and flashes it. The answer is never revealed;
+      a correct pick shows the option's data-fb, the "why".
+   2. Adaptive path after a check  .check[data-adapt] + siblings .adapt[data-when="strong|review"]
+      When every question has been answered correctly, it counts first-try successes: all first try shows the
+      "strong" card (a stretch challenge); anything else shows the "review" card (a second look, another way in).
+   3. Predict first  .predict[data-answer="k"] > .pq + .popts button[data-k] + .pout (+ optional data-why)
+      The outcome stays locked until the student commits to a prediction; then it shows what happened and whether
+      the prediction matched, and invites them to explain the difference. Wrong predictions are celebrated as data.
+   4. Hint ladder  .ladder > .lstep (each a hint, in order) ; button.lnext
+      For open tasks and models: "Stuck? Get a hint" reveals one rung at a time; the last rung can be a worked
+      example of a DIFFERENT case, never the student's own answer.
+   5. Confidence tap  .confid[data-k]: "How sure are you?" 1-3 before a reveal; stored per lesson, shown back after.
+   ===================================================================== */
+(function () {
+  'use strict';
+  var KEY = (document.body.dataset.lessonKey || location.pathname) + '::';
+  function save(k, v) { try { localStorage.setItem(KEY + k, v); } catch (e) {} }
+
+  /* 1 + 2 · tiered hints and the adaptive path */
+  document.querySelectorAll('.check').forEach(function (c) {
+    c.querySelectorAll('.q[data-correct]').forEach(function (q) { q._miss = 0; q._done = false; q._first = null; });
+  });
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest('.check .opts button'); if (!b) return;
+    var q = b.closest('.q'); if (!q.dataset.correct) return;
+    var fb = q.querySelector('.fb'), right = b.dataset.choice === q.dataset.correct;
+    if (q._first === null) q._first = right;
+    if (right) { q._done = true; }
+    else {
+      q._miss = (q._miss || 0) + 1;
+      /* 1st miss: the option's own nudge (names the misconception), then the hint (where to look). 2nd+: hint2. */
+      var first = [b.dataset.fb, q.dataset.hint].filter(Boolean).join(' ') || 'Not quite. Look again and try another.';
+      var msg = q._miss >= 2 && q.dataset.hint2 ? q.dataset.hint2 : first;
+      fb.innerHTML = msg;          /* authored HTML, from the lesson module, as everywhere else on the page */
+      if (q._miss >= 2 && q.dataset.ref) {
+        var a = document.createElement('button'); a.type = 'button'; a.className = 'goto'; a.textContent = 'Take me there';
+        a.addEventListener('click', function () { var t = document.querySelector(q.dataset.ref); if (!t) return; t.scrollIntoView({ behavior: 'smooth', block: 'center' }); t.classList.remove('flash'); void t.offsetWidth; t.classList.add('flash'); });
+        fb.appendChild(document.createTextNode(' ')); fb.appendChild(a);
+      }
+      b.disabled = true; b.classList.add('tried');   /* cross it off: the next try is a new choice */
+    }
+    var c = q.closest('.check'); if (!c || !c.hasAttribute('data-adapt')) return;
+    var qs = [].slice.call(c.querySelectorAll('.q[data-correct]'));
+    if (!qs.every(function (x) { return x._done; })) return;
+    var firsts = qs.filter(function (x) { return x._first; }).length, strong = firsts === qs.length;
+    save('adapt', strong ? 'strong' : 'review');
+    var scope = c.closest('section') || document;
+    scope.querySelectorAll('.adapt').forEach(function (a) { a.hidden = a.dataset.when !== (strong ? 'strong' : 'review'); if (!a.hidden) a.classList.add('in'); });
+  });
+  document.addEventListener('click', function (e) {
+    var r = e.target.closest('.check .reset'); if (!r) return;
+    var c = r.closest('.check');
+    c.querySelectorAll('.q[data-correct]').forEach(function (q) { q._miss = 0; q._done = false; q._first = null; });
+    c.querySelectorAll('.opts button').forEach(function (b) { b.disabled = false; b.classList.remove('tried'); });
+    (c.closest('section') || document).querySelectorAll('.adapt').forEach(function (a) { a.hidden = true; });
+  });
+  document.querySelectorAll('.adapt').forEach(function (a) { a.hidden = true; });
+
+  /* 3 · predict first */
+  document.querySelectorAll('.predict').forEach(function (p) {
+    var out = p.querySelector('.pout'); if (out) out.hidden = true;
+    p.querySelectorAll('.popts button').forEach(function (b) {
+      b.type = 'button';
+      b.addEventListener('click', function () {
+        if (p.classList.contains('done')) return;
+        p.classList.add('done'); b.classList.add('mine');
+        p.querySelectorAll('.popts button').forEach(function (x) { x.disabled = true; if (x.dataset.k === p.dataset.answer) x.classList.add('actual'); });
+        var match = b.dataset.k === p.dataset.answer, v = p.querySelector('.pverdict') || document.createElement('div');
+        v.className = 'pverdict ' + (match ? 'match' : 'miss');
+        v.textContent = match ? 'Your prediction matched. Can you explain why it happened?' : 'Surprise! Your prediction did not match, and that is useful data. What would explain the difference?';
+        if (out) { out.hidden = false; out.insertBefore(v, out.firstChild); }
+        save('predict:' + (p.dataset.k || ''), b.dataset.k);
+      });
+    });
+  });
+
+  /* 4 · hint ladder */
+  document.querySelectorAll('.ladder').forEach(function (l) {
+    var steps = [].slice.call(l.querySelectorAll('.lstep')), n = 0, btn = l.querySelector('.lnext');
+    steps.forEach(function (s) { s.hidden = true; });
+    if (!btn) { btn = document.createElement('button'); btn.className = 'lnext btn ghost'; l.appendChild(btn); }
+    btn.type = 'button';
+    function label() { btn.textContent = n === 0 ? 'Stuck? Get a hint' : n < steps.length ? 'Another hint (' + n + ' of ' + steps.length + ' used)' : 'All hints used. You have got this.'; btn.disabled = n >= steps.length; }
+    btn.addEventListener('click', function () { if (n < steps.length) { steps[n].hidden = false; steps[n].classList.add('in'); n++; label(); } });
+    label();
+  });
+
+  /* 5 · confidence tap */
+  document.querySelectorAll('.confid').forEach(function (c) {
+    c.querySelectorAll('button').forEach(function (b) {
+      b.type = 'button';
+      b.addEventListener('click', function () {
+        c.querySelectorAll('button').forEach(function (x) { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+        save('confid:' + (c.dataset.k || ''), b.dataset.v || b.textContent);
+      });
+    });
+  });
+})();
+
+</script>
+<script>
+/* =====================================================================
+   IMMERSIVE LESSON ENGINE · looks + dive intro (2026-11-18)
+   Generalized from the SCI8 "cosmos" theme and cosmic dive intro, which students loved.
+
+   <body data-look="cosmos|deep|ember|circuit|archive|canopy">   an immersive page: a living background behind
+       frosted reading panels, and the vocabulary scope turned into a map of nodes that link as they are opened.
+       (data-look="field" or "paper" are light looks: CSS only, nothing here runs.)
+   <body data-intro="dive" data-intro-title="…" data-intro-eyebrow="…" data-intro-words="A|B|C"
+         data-intro-dest="core|emblem|<custom>" data-intro-emblem="∑" data-intro-key="…">
+       a ~10 second silent intro: the look's particles drift, a glowing vortex approaches, the camera dives through it,
+       a destination scene plays (built-in, or one the lesson draws itself), the title lights up letter by letter while
+       the lesson's words join into a constellation, and the scene opens like a portal onto the page.
+       Plays once per device (localStorage key), skippable from frame one, full-screen button, "Replay intro" in the
+       header, calm 2-second title card under reduced motion.
+
+   <body data-intro-journey="galaxy|atom|cell|helix|web">   what the camera approaches before the destination scene.
+       "galaxy" (the default, and what every page built before 2026-12-06 renders): a spiral vortex, as in SCI8.
+       "atom": a nucleus of nucleons ringed by three tilted electron shells, dived into instead -- for chemistry
+       "cell": a phospholipid membrane, organelles, and a nucleus at the centre -- the general biology journey
+       "helix": a DNA double helix seen side-on, base pairs between two twisting backbones
+       "web": a branching network of nodes -- a tree of life, or a food web
+       Every one of them grows past the frame, so the camera falls THROUGH it rather than up to it.
+       and other matter-scale courses. Same 10.6 s timeline either way; only the approaching object changes.
+
+   LIGHT LOOKS: data-look="field" and "paper" run no living background (section 1 is skipped), but the intro
+       still needs colours, so they have intro-only palettes below. Without them a light notebook page opened
+       on a dark cosmos starfield.
+
+   CUSTOM DESTINATIONS: put an inline script BEFORE this file:
+     window.LessonIntro = { dests: { volcano: function (ctx, p, t, k) { … } } };   (build_lesson.py: LESSON['intro_js'])
+   p goes 0→1 over the destination (about 1.6 s), t is seconds since the intro began, and
+   k = { W, H, U, seg, ease, rnd, look } (U = the smaller of width and height; draw in U units so it scales).
+   ===================================================================== */
+(function () {
+  'use strict';
+  var B = document.body; if (!B) return;
+  var LOOK = B.getAttribute('data-look') || '';
+  var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function rnd(i) { var x = Math.sin(i * 12.9898 + 7.3) * 43758.5453; return x - Math.floor(x); }
+  function clamp(x) { return x < 0 ? 0 : x > 1 ? 1 : x; }
+  function seg(t, a, b) { return clamp((t - a) / (b - a)); }
+  function ease(t) { return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; }
+
+  /* Each look: background, particle kind and colors, glow colors, accent, the vocabulary lens name. */
+  var LOOKS = {
+    cosmos:  { bg: '#050816', kind: 'star',   pc: ['#ffffff', '#ffe7b0', '#bcd5ff'], glow: ['rgba(90,60,170,', 'rgba(40,120,200,'], accent: '#ffd76b', streaks: true,  lens: 'TELESCOPE VIEW', map: 'Vocabulary constellation · tap every star', done: 'Constellation complete: every term is in the sky.' },
+    deep:    { bg: '#03141c', kind: 'bubble', pc: ['#bff3ff', '#7fd6e8', '#e8fbff'], glow: ['rgba(20,120,140,', 'rgba(30,70,160,'],  accent: '#7ff0d8', streaks: false, lens: 'SONAR VIEW',     map: 'Vocabulary reef · tap every light',        done: 'Reef lit: every term is glowing.' },
+    ember:   { bg: '#160806', kind: 'spark',  pc: ['#ffd27a', '#ff9b4a', '#ffe9c2'], glow: ['rgba(190,60,30,', 'rgba(220,130,40,'],  accent: '#ffc65c', streaks: true,  lens: 'HEAT LENS',      map: 'Vocabulary forge · tap every spark',       done: 'Forge lit: every term is burning bright.' },
+    circuit: { bg: '#04110f', kind: 'glyph',  pc: ['#7dffcf', '#5fd1ff', '#d6fff1'], glow: ['rgba(20,150,110,', 'rgba(30,110,190,'], accent: '#7dffcf', streaks: true,  lens: 'SCANNER',        map: 'Vocabulary circuit · power every node',    done: 'Circuit complete: every node is powered.' },
+    archive: { bg: '#140e08', kind: 'mote',   pc: ['#f3dcaa', '#e8c27a', '#fff4dc'], glow: ['rgba(150,100,40,', 'rgba(110,60,40,'],  accent: '#f0c96a', streaks: false, lens: 'MAGNIFIER',      map: 'Vocabulary trail · tap every seal',        done: 'Trail complete: every term is sealed.' },
+    canopy:  { bg: '#061409', kind: 'leaf',   pc: ['#b9f27c', '#7fd16b', '#f2f7b0'], glow: ['rgba(40,140,60,', 'rgba(120,160,40,'],  accent: '#e4f57a', streaks: false, lens: 'FIELD LENS',     map: 'Vocabulary vine · tap every bud',          done: 'Vine in bloom: every term has opened.' }
+  };
+  /* Intro-only palettes for the light looks. Deliberately NOT in LOOKS: membership there is what
+     switches the living background canvas on, and field/paper are CSS-only pages. */
+  var INTRO_ONLY = {
+    field: { bg: '#0b1420', kind: 'spark', pc: ['#dff3f8', '#9bd9ce', '#ffffff'], glow: ['rgba(30,140,124,', 'rgba(34,48,74,'], accent: '#3fbfa8', streaks: true },
+    paper: { bg: '#17120c', kind: 'mote',  pc: ['#f6e7c8', '#e2c793', '#ffffff'], glow: ['rgba(150,110,50,', 'rgba(90,70,45,'],  accent: '#e8c476', streaks: false }
+  };
+  var L = LOOKS[LOOK];
+  var GLYPHS = (B.getAttribute('data-look-glyphs') || '01{}<>/=+').split('');
+
+  /* one particle, drawn in the look's style */
+  function particle(ctx, kind, x, y, r, c, a, spin) {
+    ctx.globalAlpha = a; ctx.fillStyle = c; ctx.strokeStyle = c;
+    if (kind === 'bubble') { ctx.lineWidth = Math.max(0.8, r * 0.35); ctx.beginPath(); ctx.arc(x, y, r * 1.6, 0, 6.283); ctx.stroke(); ctx.globalAlpha = a * 0.5; ctx.beginPath(); ctx.arc(x - r * 0.5, y - r * 0.5, r * 0.45, 0, 6.283); ctx.fill(); }
+    else if (kind === 'leaf') { ctx.save(); ctx.translate(x, y); ctx.rotate(spin); ctx.beginPath(); ctx.ellipse(0, 0, r * 2.4, r * 1.1, 0, 0, 6.283); ctx.fill(); ctx.restore(); }
+    else if (kind === 'glyph') { ctx.font = '700 ' + Math.round(6 + r * 7) + 'px monospace'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(GLYPHS[Math.floor(spin * 997) % GLYPHS.length], x, y); }
+    else if (kind === 'spark') { ctx.beginPath(); ctx.arc(x, y, r, 0, 6.283); ctx.fill(); ctx.globalAlpha = a * 0.35; ctx.beginPath(); ctx.arc(x, y, r * 2.6, 0, 6.283); ctx.fill(); }
+    else if (kind === 'mote') { ctx.globalAlpha = a * 0.8; ctx.beginPath(); ctx.arc(x, y, r * 1.1, 0, 6.283); ctx.fill(); }
+    else { ctx.beginPath(); ctx.arc(x, y, r, 0, 6.283); ctx.fill(); if (r > 1.5 && a > 0.8) { ctx.globalAlpha = (a - 0.8) * 1.5; ctx.fillRect(x - r * 3, y - 0.4, r * 6, 0.8); ctx.fillRect(x - 0.4, y - r * 3, 0.8, r * 6); } }
+  }
+
+  /* ---------- 1 · the living background (immersive looks only) ---------- */
+  if (L) (function () {
+    var sky = document.createElement('div'); sky.className = 'look-sky'; sky.setAttribute('aria-hidden', 'true');
+    ['look-neb n1', 'look-neb n2', 'look-neb n3'].forEach(function (c) { var d = document.createElement('div'); d.className = c; sky.appendChild(d); });
+    var cv = document.createElement('canvas'); sky.appendChild(cv);
+    B.insertBefore(sky, B.firstChild);
+    var ctx = cv.getContext('2d'), ps = [], shots = [], W = 0, H = 0, dpr = 1, nextShot = 0, last = 0, raf = 0;
+    var rise = L.kind === 'bubble' ? -1 : L.kind === 'spark' ? -0.6 : L.kind === 'leaf' ? 0.5 : L.kind === 'mote' ? 0.15 : 0;
+    function size() {
+      dpr = Math.min(2, window.devicePixelRatio || 1); W = window.innerWidth; H = window.innerHeight;
+      cv.width = W * dpr; cv.height = H * dpr; cv.style.width = W + 'px'; cv.style.height = H + 'px';
+      var n = Math.round(W * H / (L.kind === 'star' ? 4200 : L.kind === 'glyph' ? 9000 : 7000)); ps = [];
+      for (var i = 0; i < n; i++) {
+        var d = rnd(i + 3);
+        ps.push({ x: rnd(i) * W, y: rnd(i + 51) * H * 1.6, r: d < 0.7 ? 0.5 + rnd(i + 9) * 0.6 : 0.9 + rnd(i + 9) * 1.1, depth: d < 0.55 ? 0.08 : d < 0.85 ? 0.16 : 0.28,
+          tw: 0.6 + rnd(i + 17) * 2.2, ph: rnd(i + 23) * 6.28, c: L.pc[d > 0.9 ? (rnd(i) > 0.5 ? 1 : 2) : 0], sp: rnd(i + 41) });
+      }
+    }
+    function draw(now) {
+      raf = 0;
+      if (now - last < 32 && !still) { raf = requestAnimationFrame(draw); return; }
+      last = now;
+      var sc = window.scrollY || 0, tt = now / 1000;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, W, H);
+      for (var i = 0; i < ps.length; i++) {
+        var s = ps[i], drift = still ? 0 : tt * 14 * rise * (0.5 + s.depth * 3);
+        var y = ((s.y - sc * s.depth + drift) % (H * 1.6) + H * 1.6) % (H * 1.6);
+        if (y > H + 4) continue;
+        var x = s.x + (still || !rise ? 0 : Math.sin(tt * 0.6 + s.ph) * 8);
+        var a = still ? 0.8 : 0.45 + 0.55 * (0.5 + 0.5 * Math.sin(tt * s.tw + s.ph));
+        particle(ctx, L.kind, x, y, s.r, s.c, a * (L.kind === 'glyph' ? 0.55 : 1), s.sp + (L.kind === 'leaf' && !still ? tt * 0.4 * (s.sp - 0.5) : 0));
+      }
+      if (!still && L.streaks) {
+        if (now > nextShot) {
+          var fromLeft = Math.random() > 0.5, ang = (fromLeft ? 1 : -1) * (0.25 + Math.random() * 0.35), sp = 0.7 + Math.random() * 0.5;
+          shots.push({ x: fromLeft ? Math.random() * W * 0.4 : W * 0.6 + Math.random() * W * 0.4, y: Math.random() * H * 0.55, vx: Math.cos(ang) * sp, vy: Math.abs(Math.sin(ang)) * sp + 0.25, t0: now, life: 900 + Math.random() * 500 });
+          nextShot = now + 4000 + Math.random() * 6000;
+        }
+        shots = shots.filter(function (sh) { return now - sh.t0 < sh.life; });
+        shots.forEach(function (sh) {
+          var t = (now - sh.t0) / sh.life, dist = (now - sh.t0) * 0.9, hx = sh.x + sh.vx * dist, hy = sh.y + sh.vy * dist;
+          var fade = t < 0.15 ? t / 0.15 : 1 - (t - 0.15) / 0.85, g = ctx.createLinearGradient(hx, hy, hx - sh.vx * 120, hy - sh.vy * 120);
+          g.addColorStop(0, 'rgba(255,255,255,' + fade + ')'); g.addColorStop(1, 'rgba(255,255,255,0)');
+          ctx.globalAlpha = 1; ctx.strokeStyle = g; ctx.lineWidth = 2; ctx.lineCap = 'round';
+          ctx.beginPath(); ctx.moveTo(hx, hy); ctx.lineTo(hx - sh.vx * 120, hy - sh.vy * 120); ctx.stroke();
+        });
+      }
+      ctx.globalAlpha = 1;
+      if (!still) raf = requestAnimationFrame(draw);
+    }
+    size(); nextShot = performance.now() + 1500;
+    window.addEventListener('resize', function () { size(); if (!raf) raf = requestAnimationFrame(draw); });
+    window.addEventListener('scroll', function () { if (still && !raf) raf = requestAnimationFrame(draw); }, { passive: true });
+    document.addEventListener('visibilitychange', function () { if (!document.hidden && !raf) { last = 0; raf = requestAnimationFrame(draw); } });
+    raf = requestAnimationFrame(draw);
+  })();
+
+  /* ---------- 2 · the vocabulary map (immersive looks only): .scope slides become linked nodes ---------- */
+  if (L) (function () {
+    var NS = 'http://www.w3.org/2000/svg';
+    document.querySelectorAll('.scope').forEach(function (sc) {
+      var tray = sc.querySelector('.tray'), slides = [].slice.call(sc.querySelectorAll('.slide'));
+      if (!tray || slides.length < 2) return;
+      sc.classList.add('look-vocab');
+      var mag = sc.querySelector('.eyepiece .mag'); if (mag) mag.textContent = B.getAttribute('data-vocab-lens') || L.lens;
+      var chart = document.createElement('div'); chart.className = 'look-chart';
+      var svg = document.createElementNS(NS, 'svg'); svg.setAttribute('aria-hidden', 'true'); chart.appendChild(svg);
+      var label = tray.querySelector('.tlabel'), status = document.createElement('div'); status.className = 'look-status';
+      tray.innerHTML = ''; if (label) { label.textContent = B.getAttribute('data-vocab-map') || L.map; tray.appendChild(label); }
+      tray.appendChild(chart); tray.appendChild(status);
+      slides.forEach(function (s) { chart.appendChild(s); });
+      var seen = slides.map(function () { return false; }), lines = [];
+      for (var i = 0; i < slides.length - 1; i++) { var ln = document.createElementNS(NS, 'line'); ln.setAttribute('class', 'lv-line'); svg.appendChild(ln); lines.push(ln); }
+      function place() {
+        var w = chart.clientWidth || 300, n = slides.length, pos = [];
+        if (w < 420) { var rowH = 62; chart.style.height = (n * rowH + 20) + 'px'; for (var k = 0; k < n; k++) pos.push([k % 2 ? 0.66 : 0.2, 30 + k * rowH]); }
+        else { var h = 250; chart.style.height = h + 'px'; for (var j = 0; j < n; j++) pos.push([0.08 + j * (0.84 / (n - 1)), (j % 2 ? 0.68 : 0.3) * h + (rnd(j + 4) - 0.5) * 30]); }
+        svg.setAttribute('viewBox', '0 0 ' + w + ' ' + chart.clientHeight);
+        slides.forEach(function (s, k) { s.style.left = (pos[k][0] * 100) + '%'; s.style.top = pos[k][1] + 'px'; s.style.setProperty('--d', (k * 0.35) + 's'); });
+        lines.forEach(function (ln, k) { ln.setAttribute('x1', pos[k][0] * w); ln.setAttribute('y1', pos[k][1]); ln.setAttribute('x2', pos[k + 1][0] * w); ln.setAttribute('y2', pos[k + 1][1]); });
+      }
+      function render() {
+        lines.forEach(function (ln, k) { ln.classList.toggle('on', seen[k] && seen[k + 1]); });
+        slides.forEach(function (s, k) { s.classList.toggle('seen', seen[k]); });
+        var n = seen.filter(Boolean).length;
+        chart.classList.toggle('done', n === slides.length);
+        status.textContent = n === slides.length ? L.done : 'Opened: ' + n + ' of ' + slides.length;
+      }
+      slides.forEach(function (s, k) { s.addEventListener('click', function () { seen[k] = true; render(); }); });
+      place(); render(); window.addEventListener('resize', place);
+    });
+  })();
+
+  /* ---------- 3 · the dive intro ---------- */
+  if (B.getAttribute('data-intro') !== 'dive') return;
+  var P = L || INTRO_ONLY[LOOK] || LOOKS.cosmos;
+  var JOURNEY = B.getAttribute('data-intro-journey') || 'galaxy';
+  if (!/^(galaxy|atom|cell|helix|web)$/.test(JOURNEY)) JOURNEY = 'galaxy';
+  /* Stars belong to the galaxy. On every other journey they read as matter, not as space. */
+  var PK = (JOURNEY !== 'galaxy' && P.kind === 'star') ? 'spark' : P.kind;
+  var TITLE = B.getAttribute('data-intro-title') || document.title, EYEBROW = B.getAttribute('data-intro-eyebrow') || '';
+  var WORDS = (B.getAttribute('data-intro-words') || '').split('|').map(function (s) { return s.trim(); }).filter(Boolean);
+  var DEST = B.getAttribute('data-intro-dest') || 'core', EMBLEM = B.getAttribute('data-intro-emblem') || '';
+  var KEY = B.getAttribute('data-intro-key') || ('dive-intro-' + location.pathname);
+  var CUSTOM = (window.LessonIntro && window.LessonIntro.dests) || {};
+  var T_END = 10.6, seenIt = false; try { seenIt = !!localStorage.getItem(KEY); } catch (e) {}
+  var ov = null, raf = 0, t0 = 0, cv, ctx, W, H, dpr, U, pts = [], vort = [], nucl = [], shells = [],
+      orgs = [], wnodes = [], titleEl, wordsEl, svgL, mode = 'full';
+  function el(tag, cls, txt) { var e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
+  function build() {
+    pts = []; for (var i = 0; i < 420; i++) pts.push({ x: (rnd(i) - 0.5) * 2, y: (rnd(i + 99) - 0.5) * 2, z: rnd(i + 7) + 0.02, c: P.pc[rnd(i + 3) > 0.9 ? 1 + (rnd(i) > 0.5 ? 1 : 0) : 0], sp: rnd(i + 5) });
+    vort = []; for (var arm = 0; arm < 3; arm++) for (var k = 0; k < 300; k++) { var t = k / 300; vort.push({ a: arm * 2.094 + t * 5.2 + (rnd(arm * 999 + k) - 0.5) * 0.3, r: 0.05 + t * 0.95, s: 0.6 + (1 - t) * 1.6 * rnd(k + arm), c: P.pc[k % 3], o: 0.4 + 0.6 * (1 - t) }); }
+    /* the atom: a packed nucleus, and three tilted shells each carrying one electron */
+    nucl = []; for (var i = 0; i < 46; i++) { var na = rnd(i * 3 + 1) * 6.283, nr = Math.sqrt(rnd(i * 5 + 2)) * 0.155; nucl.push({ x: Math.cos(na) * nr, y: Math.sin(na) * nr * 0.94, s: 0.026 + rnd(i + 11) * 0.015, p: rnd(i + 23) > 0.5, w: rnd(i + 31) * 6.283 }); }
+    shells = []; for (var sI = 0; sI < 3; sI++) shells.push({ tilt: sI * 1.047 + 0.25, rx: 0.52 + sI * 0.18, ry: 0.185 + sI * 0.05, sp: 1.55 - sI * 0.38, ph: sI * 2.1 });
+    /* the cell: organelles scattered through the cytoplasm, at fixed polar positions so they
+       hold still relative to the membrane while the whole cell swells toward the camera */
+    orgs = []; for (var oI = 0; oI < 30; oI++) {
+      orgs.push({ a: rnd(oI * 7 + 3) * 6.283, r: 0.40 + rnd(oI * 11 + 5) * 0.46,
+                  k: oI % 6 === 0 ? 'mito' : (oI % 3 === 0 ? 'ves' : 'ribo'),
+                  s: 0.030 + rnd(oI + 17) * 0.045, w: rnd(oI + 29) * 6.283 });
+    }
+    /* the web: a little tree, root at the vanishing point, three levels of branching */
+    wnodes = [{ lv: 0, a: 0, p: -1, s: 1 }];
+    var prev = [0], lv, pi, ci;
+    for (lv = 1; lv <= 3; lv++) {
+      var next = [];
+      for (pi = 0; pi < prev.length; pi++) {
+        var kids = lv === 1 ? 5 : 2, pa = wnodes[prev[pi]].a;
+        for (ci = 0; ci < kids; ci++) {
+          var spread = 1.5 / Math.pow(2.2, lv - 1);
+          var ang = lv === 1 ? (ci / 5) * 6.283
+                             : pa + (ci - (kids - 1) / 2) * spread + (rnd(wnodes.length * 3) - 0.5) * 0.22;
+          next.push(wnodes.length);
+          wnodes.push({ lv: lv, a: ang, p: prev[pi], s: 0.55 + rnd(wnodes.length + 5) * 0.75 });
+        }
+      }
+      prev = next;
+    }
+  }
+  function resize() { dpr = Math.min(2, window.devicePixelRatio || 1); W = ov.clientWidth; H = ov.clientHeight; U = Math.min(W, H); cv.width = W * dpr; cv.height = H * dpr; }
+  function drawField(t, speed) {
+    var cx = W / 2, cy = H / 2, f = U * 0.3;
+    for (var i = 0; i < pts.length; i++) {
+      var s = pts[i], z = ((s.z - t * speed) % 1 + 1) % 1 + 0.02, x = cx + s.x / z * f, y = cy + s.y / z * f;
+      if (x < -10 || x > W + 10 || y < -10 || y > H + 10) continue;
+      var r = Math.min(3.2, 0.5 / z), a = Math.min(1, (1 - z) * 1.4);
+      /* Warp streaks are a hyperspace jump. They belong to the galaxy and to nothing else on
+         this course: a cell, a molecule or a food web flown into at light speed is the very
+         thing we are trying to stop the intro from saying. The look keeps its streaks flag,
+         which still drives the living background behind the page. */
+      if (speed > 0.1 && JOURNEY === 'galaxy' && P.kind === 'star') { var px = cx + s.x / (z + speed * 0.08) * f, py = cy + s.y / (z + speed * 0.08) * f; ctx.globalAlpha = a; ctx.strokeStyle = s.c; ctx.lineWidth = r; ctx.beginPath(); ctx.moveTo(px, py); ctx.lineTo(x, y); ctx.stroke(); }
+      else particle(ctx, PK, x, y, r, s.c, a, s.sp + t * 0.3);
+    }
+    ctx.globalAlpha = 1;
+  }
+  function drawVortex(cx, cy, R, rot, a) {
+    if (a <= 0) return;
+    var g = ctx.createRadialGradient(cx, cy, 0, cx, cy, R * 0.35); g.addColorStop(0, 'rgba(255,250,235,' + a + ')'); g.addColorStop(1, 'rgba(255,240,200,0)');
+    ctx.fillStyle = g; ctx.beginPath(); ctx.arc(cx, cy, R * 0.35, 0, 6.283); ctx.fill();
+    for (var i = 0; i < vort.length; i++) { var v = vort[i], an = v.a + rot, x = cx + Math.cos(an) * v.r * R, y = cy + Math.sin(an) * v.r * R * 0.62; ctx.globalAlpha = a * v.o; ctx.fillStyle = v.c; ctx.fillRect(x, y, v.s, v.s); }
+    ctx.globalAlpha = 1;
+  }
+  function hexA(h, a) { var n = parseInt(h.slice(1), 16); return 'rgba(' + ((n >> 16) & 255) + ',' + ((n >> 8) & 255) + ',' + (n & 255) + ',' + a + ')'; }
+  function drawAtom(cx, cy, R, rot, a) {
+    /* Same contract as drawVortex: R grows past the frame, so the camera falls through the shells
+       into the nucleus. Shells first, then the nucleus over them. */
+    if (a <= 0) return;
+    for (var k = 0; k < shells.length; k++) {
+      var sh = shells[k];
+      ctx.save(); ctx.translate(cx, cy); ctx.rotate(sh.tilt + rot * 0.12);
+      ctx.globalAlpha = a * 0.5; ctx.strokeStyle = P.pc[k % P.pc.length]; ctx.lineWidth = Math.max(1, R * 0.011);
+      ctx.beginPath(); ctx.ellipse(0, 0, R * sh.rx, R * sh.ry, 0, 0, 6.283); ctx.stroke();
+      var an = rot * sh.sp + sh.ph, ex = Math.cos(an) * R * sh.rx, ey = Math.sin(an) * R * sh.ry;
+      ctx.globalAlpha = a; ctx.fillStyle = P.accent; ctx.shadowColor = P.accent; ctx.shadowBlur = Math.min(40, R * 0.06);
+      ctx.beginPath(); ctx.arc(ex, ey, Math.max(1.5, R * 0.024), 0, 6.283); ctx.fill(); ctx.shadowBlur = 0;
+      ctx.restore();
+    }
+    var g = ctx.createRadialGradient(cx, cy, 0, cx, cy, Math.max(1, R * 0.34));
+    g.addColorStop(0, 'rgba(255,255,255,' + a + ')'); g.addColorStop(0.35, hexA(P.accent, a * 0.7)); g.addColorStop(1, hexA(P.accent, 0));
+    ctx.fillStyle = g; ctx.beginPath(); ctx.arc(cx, cy, Math.max(1, R * 0.34), 0, 6.283); ctx.fill();
+    /* Once R outgrows the frame we are inside the nucleus: hold the nucleons at a readable size and
+       let them dissolve into the core glow, so the dive ends in light rather than in flat discs. */
+    var deep = R > U * 0.9 ? Math.max(0, 1 - (R / (U * 0.9) - 1) * 0.6) : 1;
+    for (var i = 0; i < nucl.length; i++) {
+      var n = nucl[i], j = 1 + 0.035 * Math.sin(rot * 2.2 + n.w);
+      ctx.globalAlpha = a * 0.92 * deep; ctx.fillStyle = n.p ? P.pc[0] : P.pc[1];
+      ctx.beginPath(); ctx.arc(cx + n.x * R * j, cy + n.y * R * j, Math.max(0.8, Math.min(U * 0.055, n.s * R)), 0, 6.283); ctx.fill();
+    }
+    ctx.globalAlpha = 1;
+  }
+  function drawCell(cx, cy, R, rot, a) {
+    /* Same contract as drawVortex. The camera falls through the membrane, past the organelles,
+       and ends inside the nucleus - so this is drawn outside-in: cytoplasm, bilayer, organelles,
+       nucleus last and on top. */
+    if (a <= 0) return;
+    var deep = R > U * 0.9 ? Math.max(0, 1 - (R / (U * 0.9) - 1) * 0.6) : 1;
+    var i, an, c, sn;
+
+    var cg = ctx.createRadialGradient(cx, cy, 0, cx, cy, Math.max(1, R));
+    cg.addColorStop(0, hexA(P.accent, a * 0.12 * deep));
+    cg.addColorStop(0.72, hexA(P.pc[1], a * 0.08 * deep));
+    cg.addColorStop(1, hexA(P.pc[1], 0));
+    ctx.fillStyle = cg; ctx.beginPath(); ctx.arc(cx, cy, Math.max(1, R), 0, 6.283); ctx.fill();
+
+    /* the phospholipid bilayer. The head count follows the circumference, so the spacing stays
+       readable the whole way in instead of smearing as the cell swells past the frame. */
+    var n = Math.max(30, Math.min(320, Math.round(R * 0.40)));
+    var tail = Math.max(1.4, R * 0.030), hr = Math.max(0.8, R * 0.0130);
+    for (i = 0; i < n; i++) {
+      an = (i / n) * 6.283 + rot * 0.12; c = Math.cos(an); sn = Math.sin(an) * 0.9;
+      var ox = cx + c * R, oy = cy + sn * R;
+      var ix = cx + c * (R - tail * 2), iy = cy + sn * (R - tail * 2);
+      if (ox < -40 || ox > W + 40 || oy < -40 || oy > H + 40) continue;
+      ctx.globalAlpha = a * 0.34 * deep; ctx.strokeStyle = P.pc[2];
+      ctx.lineWidth = Math.max(0.5, hr * 0.75);
+      ctx.beginPath(); ctx.moveTo(ox, oy); ctx.lineTo(ix, iy); ctx.stroke();
+      ctx.globalAlpha = a * 0.92 * deep; ctx.fillStyle = P.pc[i % 2 ? 0 : 1];
+      ctx.beginPath(); ctx.arc(ox, oy, hr, 0, 6.283); ctx.fill();
+      ctx.beginPath(); ctx.arc(ix, iy, hr, 0, 6.283); ctx.fill();
+    }
+
+    for (i = 0; i < orgs.length; i++) {
+      var o = orgs[i], orad = o.r * R;
+      an = o.a + rot * 0.12;
+      var x = cx + Math.cos(an) * orad, y = cy + Math.sin(an) * orad * 0.9;
+      if (x < -60 || x > W + 60 || y < -60 || y > H + 60) continue;
+      var sz = Math.max(0.8, o.s * R);
+      ctx.globalAlpha = a * 0.85 * deep;
+      if (o.k === 'mito') {
+        ctx.save(); ctx.translate(x, y); ctx.rotate(o.w + rot * 0.05);
+        ctx.fillStyle = hexA(P.pc[1], a * 0.75 * deep);
+        ctx.beginPath(); ctx.ellipse(0, 0, sz * 2.1, sz * 0.95, 0, 0, 6.283); ctx.fill();
+        ctx.strokeStyle = hexA(P.accent, a * 0.8 * deep); ctx.lineWidth = Math.max(0.5, sz * 0.16);
+        ctx.beginPath();
+        for (var m = -2; m <= 2; m++) { ctx.moveTo(m * sz * 0.72, -sz * 0.6); ctx.lineTo(m * sz * 0.72 + sz * 0.36, sz * 0.6); }
+        ctx.stroke(); ctx.restore();
+      } else if (o.k === 'ves') {
+        ctx.strokeStyle = hexA(P.pc[2], a * 0.7 * deep); ctx.lineWidth = Math.max(0.6, sz * 0.22);
+        ctx.beginPath(); ctx.arc(x, y, sz * 1.15, 0, 6.283); ctx.stroke();
+      } else {
+        ctx.fillStyle = P.pc[2];
+        ctx.beginPath(); ctx.arc(x, y, Math.max(0.6, sz * 0.4), 0, 6.283); ctx.fill();
+      }
+    }
+
+    /* the nucleus: envelope, chromatin, and a core that is still burning after the rest has
+       gone past - so the dive ends in light, the way the atom journey does */
+    var NR = Math.max(1, R * 0.30);
+    var ng = ctx.createRadialGradient(cx, cy, 0, cx, cy, NR);
+    ng.addColorStop(0, 'rgba(255,255,255,' + (a * 0.92) + ')');
+    ng.addColorStop(0.42, hexA(P.accent, a * 0.55));
+    ng.addColorStop(1, hexA(P.accent, 0));
+    ctx.globalAlpha = 1; ctx.fillStyle = ng;
+    ctx.beginPath(); ctx.arc(cx, cy, NR, 0, 6.283); ctx.fill();
+    ctx.globalAlpha = a * 0.75 * deep; ctx.strokeStyle = P.pc[0];
+    ctx.lineWidth = Math.max(0.8, R * 0.009);
+    ctx.beginPath(); ctx.arc(cx, cy, NR * 0.78, 0, 6.283); ctx.stroke();
+    ctx.globalAlpha = a * 0.5 * deep; ctx.lineWidth = Math.max(0.6, R * 0.006);
+    for (i = 0; i < 7; i++) {
+      var ca = i * 0.897 + rot * 0.3;
+      ctx.beginPath();
+      ctx.arc(cx + Math.cos(ca) * NR * 0.3, cy + Math.sin(ca) * NR * 0.3,
+              NR * (0.17 + 0.1 * ((i % 3) / 3)), ca, ca + 4.1);
+      ctx.stroke();
+    }
+    ctx.globalAlpha = 1;
+  }
+
+  function drawHelix(cx, cy, R, rot, a) {
+    /* A double helix seen SIDE-ON, running down the screen -- not down its axis. End-on, a
+       helix is a wheel of spokes: honest, and unreadable. The whole molecule scales with R,
+       so the camera still ends up travelling between the two strands and out the far side. */
+    if (a <= 0) return;
+    var A = R * 0.62;                            /* half the width of the molecule */
+    var pz = Math.max(10, R * 1.05);             /* one full turn of the helix, in pixels */
+    var step = Math.max(3, pz / 24);
+    var span = Math.min((W + H) * 0.5 + R * 1.3, step * 450);
+    var S = [], n = 0, i, pass, u, ph, dx;
+    for (u = -span; u <= span; u += step) {
+      ph = (u / pz) * 6.283 + rot; dx = Math.sin(ph) * A;
+      S.push({ x1: cx + dx, x2: cx - dx, y: cy + u, z: Math.cos(ph) });
+      n++;
+    }
+    ctx.lineCap = 'round';
+    /* the base pairs, behind both backbones: two segments meeting in the middle, one colour
+       each, and brightest where the strands are furthest apart and facing us */
+    for (i = 0; i < n; i += 2) {
+      var b = S[i];
+      if (b.y < -60 || b.y > H + 60) continue;
+      var sep = Math.abs(b.x1 - b.x2) / (2 * A + 0.001);
+      ctx.globalAlpha = a * (0.10 + 0.55 * sep);
+      ctx.lineWidth = Math.max(0.8, R * 0.019);
+      ctx.strokeStyle = P.pc[i % 4 ? 1 : 0];
+      ctx.beginPath(); ctx.moveTo(b.x1, b.y); ctx.lineTo(cx, b.y); ctx.stroke();
+      ctx.strokeStyle = P.pc[i % 4 ? 2 : 1];
+      ctx.beginPath(); ctx.moveTo(cx, b.y); ctx.lineTo(b.x2, b.y); ctx.stroke();
+    }
+    /* the two backbones. Two passes, so the strand that is in front of the page this half-turn
+       really is drawn on top of the one behind it. */
+    function strand(p, q, k, z, col) {
+      var near = 0.5 + 0.5 * z;
+      ctx.globalAlpha = a * (0.4 + 0.6 * near);
+      ctx.lineWidth = Math.max(1.3, R * 0.034 * (0.5 + 0.5 * near));
+      ctx.strokeStyle = col;
+      ctx.beginPath(); ctx.moveTo(p[k], p.y); ctx.lineTo(q[k], q.y); ctx.stroke();
+    }
+    for (pass = 0; pass < 2; pass++) {
+      for (i = 1; i < n; i++) {
+        var p = S[i - 1], q = S[i];
+        if (q.y < -60 || p.y > H + 60) continue;
+        var z1 = (p.z + q.z) / 2;
+        if ((z1 >= 0) === (pass === 1)) strand(p, q, 'x1', z1, P.accent);
+        if ((z1 < 0) === (pass === 1)) strand(p, q, 'x2', -z1, P.pc[0]);
+      }
+    }
+    ctx.globalAlpha = 1;
+  }
+
+  function drawWeb(cx, cy, R, rot, a) {
+    /* A branching network flown into root-first: a tree of life, or a food web. */
+    if (a <= 0) return;
+    function pos(nd) {
+      var r = R * Math.pow(nd.lv / 3, 1.55), an = nd.a + rot * 0.12;
+      return [cx + Math.cos(an) * r, cy + Math.sin(an) * r * 0.88, r];
+    }
+    var i, p, q, nd;
+    ctx.lineCap = 'round';
+    for (i = 0; i < wnodes.length; i++) {
+      nd = wnodes[i]; if (nd.p < 0) continue;
+      p = pos(nd); q = pos(wnodes[nd.p]);
+      if (p[2] > U * 2.6) continue;
+      ctx.globalAlpha = a * (0.16 + 0.52 * (nd.lv / 3));
+      ctx.strokeStyle = P.pc[nd.lv % 3];
+      ctx.lineWidth = Math.max(0.8, R * 0.016 * (1 - nd.lv * 0.18));
+      ctx.beginPath(); ctx.moveTo(q[0], q[1]); ctx.lineTo(p[0], p[1]); ctx.stroke();
+    }
+    for (i = 0; i < wnodes.length; i++) {
+      nd = wnodes[i]; p = pos(nd);
+      if (p[2] > U * 2.6) continue;
+      ctx.globalAlpha = a * (0.42 + 0.58 * (nd.lv / 3));
+      ctx.fillStyle = nd.lv === 3 ? P.accent : P.pc[nd.lv % 3];
+      ctx.beginPath();
+      ctx.arc(p[0], p[1], Math.max(1, R * 0.028 * nd.s * (1 - nd.lv * 0.13)), 0, 6.283);
+      ctx.fill();
+    }
+    var g = ctx.createRadialGradient(cx, cy, 0, cx, cy, Math.max(2, R * 0.3));
+    g.addColorStop(0, 'rgba(255,255,255,' + (a * 0.78) + ')');
+    g.addColorStop(0.45, hexA(P.accent, a * 0.42)); g.addColorStop(1, hexA(P.accent, 0));
+    ctx.globalAlpha = 1; ctx.fillStyle = g;
+    ctx.beginPath(); ctx.arc(cx, cy, Math.max(2, R * 0.3), 0, 6.283); ctx.fill();
+  }
+
+  /* Each journey and how fast it turns as the camera comes down on it. */
+  var JOURNEYS = { galaxy: drawVortex, atom: drawAtom, cell: drawCell, helix: drawHelix, web: drawWeb };
+  var JROT = { galaxy: 0.5, atom: 0.9, cell: 0.34, helix: 0.55, web: 0.3 };
+
+  function kit() { return { W: W, H: H, U: U, seg: seg, ease: ease, rnd: rnd, look: P }; }
+  /* built-in destinations */
+  function destCore(p, t) { /* the lesson's words orbit a glowing core that swells */
+    var cx = W / 2, cy = H * 0.42, R = U * (0.06 + 0.08 * ease(p));
+    var g = ctx.createRadialGradient(cx, cy, 0, cx, cy, R * 3); g.addColorStop(0, '#ffffff'); g.addColorStop(0.25, P.accent); g.addColorStop(1, 'rgba(0,0,0,0)');
+    ctx.fillStyle = g; ctx.beginPath(); ctx.arc(cx, cy, R * 3, 0, 6.283); ctx.fill();
+    for (var i = 0; i < 3; i++) { ctx.strokeStyle = P.pc[i]; ctx.globalAlpha = 0.5; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.ellipse(cx, cy, R * (2 + i * 1.1), R * (0.8 + i * 0.45), 0.3 * i - 0.3, 0, 6.283); ctx.stroke();
+      var an = t * (1.4 - i * 0.3) + i * 2; particle(ctx, PK === 'glyph' ? 'spark' : PK, cx + Math.cos(an) * R * (2 + i * 1.1), cy + Math.sin(an) * R * (0.8 + i * 0.45), 3, P.pc[i], 1, an); }
+    ctx.globalAlpha = 1;
+  }
+  function destEmblem(p) { /* a big glowing symbol, number, or short word settles into place */
+    if (!EMBLEM) return destCore(p, 0);
+    var s = U * (0.5 - 0.22 * ease(p)); ctx.font = '700 ' + Math.round(s) + 'px Fraunces, Georgia, serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.shadowColor = P.accent; ctx.shadowBlur = U * 0.05; ctx.globalAlpha = ease(p); ctx.fillStyle = '#fff'; ctx.fillText(EMBLEM, W / 2, H * 0.42); ctx.shadowBlur = 0; ctx.globalAlpha = 1;
+  }
+  function frame(now) {
+    raf = 0; if (!ov) return;
+    var t = (now - t0) / 1000;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.fillStyle = P.bg; ctx.fillRect(0, 0, W, H);
+    var neb = ctx.createRadialGradient(W * 0.3, H * 0.35, 0, W * 0.3, H * 0.35, U * 0.8); neb.addColorStop(0, P.glow[0] + '.25)'); neb.addColorStop(1, P.glow[0] + '0)'); ctx.fillStyle = neb; ctx.fillRect(0, 0, W, H);
+    var neb2 = ctx.createRadialGradient(W * 0.75, H * 0.7, 0, W * 0.75, H * 0.7, U * 0.7); neb2.addColorStop(0, P.glow[1] + '.2)'); neb2.addColorStop(1, P.glow[1] + '0)'); ctx.fillStyle = neb2; ctx.fillRect(0, 0, W, H);
+    if (mode === 'calm') { drawField(0, 0); if (t > 2.6) return finish(); raf = requestAnimationFrame(frame); return; }
+    drawField(t, 0.02 + 0.5 * ease(seg(t, 2.4, 4.0)) * (1 - seg(t, 4.1, 4.7)) + 0.02 * seg(t, 4.7, 5));
+    var vA = seg(t, 1.2, 2.0) * (1 - seg(t, 4.0, 4.5)), vS = U * 0.08 * Math.exp(2.1 * Math.max(0, t - 1.2));
+    (JOURNEYS[JOURNEY] || drawVortex)(W / 2, H / 2, Math.min(vS, U * 4), t * (JROT[JOURNEY] || 0.5), vA);
+    var fl = seg(t, 3.7, 4.2) * (1 - seg(t, 4.2, 4.9));
+    if (fl > 0) { ctx.globalAlpha = fl; ctx.fillStyle = '#fff8e8'; ctx.fillRect(0, 0, W, H); ctx.globalAlpha = 1; }
+    var dp = seg(t, 4.6, 7.6), da = seg(t, 4.4, 4.9) * (1 - 0.55 * seg(t, 7.4, 8.2));
+    if (da > 0) {
+      ctx.save(); ctx.globalAlpha = da;
+      try { if (CUSTOM[DEST]) CUSTOM[DEST](ctx, dp, t, kit()); else if (DEST === 'emblem') destEmblem(dp); else destCore(dp, t); } catch (e) { destCore(dp, t); }
+      ctx.restore();
+    }
+    if (t > 7.2 && !ov.classList.contains('di-title')) ov.classList.add('di-title');
+    if (t > 7.9 && !ov.classList.contains('di-words')) ov.classList.add('di-words');
+    if (t > 9.4) {
+      var pr = ease(seg(t, 9.4, T_END)) * Math.hypot(W, H) * 0.6, m = 'radial-gradient(circle at 50% 50%, transparent ' + pr + 'px, #000 ' + (pr + 2) + 'px)';
+      ov.style.webkitMaskImage = m; ov.style.maskImage = m;
+      ctx.strokeStyle = P.accent; ctx.lineWidth = 4; ctx.beginPath(); ctx.arc(W / 2, H / 2, pr + 3, 0, 6.283); ctx.stroke();
+    }
+    if (t >= T_END) return finish();
+    raf = requestAnimationFrame(frame);
+  }
+  function layoutWords() {
+    var n = WORDS.length; wordsEl.innerHTML = ''; while (svgL.firstChild) svgL.removeChild(svgL.firstChild); if (!n) return;
+    var w = ov.clientWidth, h = ov.clientHeight, xy = [];
+    WORDS.forEach(function (wd, i) {
+      var x = 0.12 + 0.76 * (n === 1 ? 0.5 : i / (n - 1)), y = 0.7 + (i % 2 ? 0.07 : 0) + (rnd(i + 2) - 0.5) * 0.04; xy.push([x * w, y * h]);
+      var s = el('span', 'di-word', wd); s.style.left = (x * 100) + '%'; s.style.top = (y * 100) + '%'; s.style.animationDelay = (0.15 * i) + 's'; wordsEl.appendChild(s);
+    });
+    svgL.setAttribute('viewBox', '0 0 ' + w + ' ' + h);
+    for (var i = 0; i < xy.length - 1; i++) { var ln = document.createElementNS('http://www.w3.org/2000/svg', 'line'); ln.setAttribute('x1', xy[i][0]); ln.setAttribute('y1', xy[i][1]); ln.setAttribute('x2', xy[i + 1][0]); ln.setAttribute('y2', xy[i + 1][1]); ln.style.animationDelay = (0.15 * i + 0.1) + 's'; svgL.appendChild(ln); }
+  }
+  function open() {
+    ov = el('div', 'dive-intro'); ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-label', 'Intro: ' + TITLE);
+    ov.style.setProperty('--di-bg', P.bg); ov.style.setProperty('--di-accent', P.accent);
+    cv = el('canvas'); ctx = cv.getContext('2d'); ov.appendChild(cv);
+    svgL = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); svgL.setAttribute('class', 'di-lines'); svgL.setAttribute('aria-hidden', 'true'); ov.appendChild(svgL);
+    wordsEl = el('div', 'di-words-box'); wordsEl.setAttribute('aria-hidden', 'true'); ov.appendChild(wordsEl);
+    titleEl = el('div', 'di-text'); if (EYEBROW) titleEl.appendChild(el('p', 'di-eyebrow', EYEBROW));
+    var h1 = el('h1'); h1.setAttribute('aria-label', TITLE);
+    TITLE.split('').forEach(function (ch, i) { var s = el('span', ch === ' ' ? 'sp' : null, ch); s.setAttribute('aria-hidden', 'true'); s.style.animationDelay = (0.035 * i) + 's'; h1.appendChild(s); });
+    titleEl.appendChild(h1); ov.appendChild(titleEl);
+    var ctl = el('div', 'di-ctl'), fs = el('button', 'di-btn', 'Watch full screen'), skip = el('button', 'di-btn', 'Skip intro'); fs.type = skip.type = 'button';
+    fs.addEventListener('click', function () { var r = ov.requestFullscreen || ov.webkitRequestFullscreen; if (r) { try { var q = r.call(ov); if (q && q.catch) q.catch(function () {}); } catch (e) {} } });
+    skip.addEventListener('click', function () { finish(); });
+    if (!document.fullscreenEnabled && !document.webkitFullscreenEnabled) fs.hidden = true;
+    ctl.appendChild(fs); ctl.appendChild(skip); ov.appendChild(ctl);
+    B.appendChild(ov); B.classList.add('di-lock'); resize(); build(); layoutWords(); skip.focus({ preventScroll: true });
+  }
+  function play() {
+    if (raf) cancelAnimationFrame(raf); raf = 0; if (ov && ov.parentNode) ov.parentNode.removeChild(ov);
+    open(); mode = still ? 'calm' : 'full'; if (still) ov.classList.add('di-title', 'di-calm');
+    t0 = performance.now(); raf = requestAnimationFrame(frame);
+  }
+  function finish() {
+    if (raf) cancelAnimationFrame(raf); raf = 0; if (!ov) return;
+    var o = ov; ov = null; try { localStorage.setItem(KEY, '1'); } catch (e) {}
+    if (document.fullscreenElement === o && document.exitFullscreen) { try { document.exitFullscreen(); } catch (e) {} }
+    B.classList.remove('di-lock'); o.style.transition = 'opacity .35s'; o.style.opacity = '0'; o.style.pointerEvents = 'none';
+    setTimeout(function () { if (o.parentNode) o.parentNode.removeChild(o); }, 380);
+  }
+  (function addReplay() {
+    var head = document.querySelector('header.brand') || document.querySelector('header'); if (!head || head.querySelector('.di-replay')) return;
+    var b = el('button', 'di-replay', '▸ Replay intro'); b.type = 'button'; b.addEventListener('click', function () { window.scrollTo(0, 0); play(); }); head.appendChild(b);
+  })();
+  window.addEventListener('resize', function () { if (ov) { resize(); layoutWords(); } });
+  document.addEventListener('keydown', function (e) { if (ov && e.key === 'Escape') finish(); });
+  window.LessonIntroPlayer = { replay: play, reset: function () { try { localStorage.removeItem(KEY); } catch (e) {} } };
+  if (!seenIt) play();
+})();
+
+</script>
+</body>
+</html>

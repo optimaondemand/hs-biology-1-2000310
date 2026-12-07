@@ -1,0 +1,19 @@
+Biology 1 · Reading and Building Cladograms: Monophyletic Groups
+Guide: Charles Darwin, who drew the first one and wrote I think above it · voice: ElevenLabs: George - Warm, Captivating Storyteller (JBFqnCBsd6RMkjVDRZzb), eleven_multilingual_v2
+
+[bio1-m7-l06-p0] 71 words
+HOOK: I wrote two words above the first one I ever drew. I think.
+I am Charles Darwin. There is one diagram in the whole of my book and it is a tree. The first time I put the idea on paper, in a notebook, I wrote two words above it. I think. I have never improved on them as a label for that kind of picture. A tree is not a record of what happened; it is the shape I believe the evidence has.
+
+[bio1-m7-l06-p1] 57 words
+HOOK: Nothing in this room casts a shadow. Ask why that matters.
+Before you read, look at the picture and find the light. It will take you longer than usual, and the reason it takes longer is the reason it is there. Then count the joints and the hanging shapes. Then one more thing: imagine cutting a single string, and ask yourself what would come away in your hand.
+
+[bio1-m7-l06-p2] 56 words
+HOOK: A clade. And then the one rule that stops you being fooled.
+Here is the shape of today. A monophyletic group, or clade, is a common ancestor together with all of its descendants and nothing else. Then the reading rule, which is the most important sentence of the week: relatedness comes from the lowest node two tips share, never from how close together they happen to be drawn.
+
+[bio1-m7-l06-p3] 61 words
+HOOK: Then count how many groups are actually groups.
+Then take the model, and do some arithmetic nobody usually shows you. From five taxa you can name thirty-one different groups. Nine of them are clades. Five of those nine are single animals and one of them is everything. Work out how many real ones that leaves, and then ask how often a group that sounds like a group is one.
+

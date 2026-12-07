@@ -1,0 +1,19 @@
+Biology 1 · When Nothing Changes: Hardy–Weinberg Equilibrium
+Guide: Wilhelm Weinberg, who worked this out at night, after the babies · voice: ElevenLabs: Wolfgang - Calm, Warm, Clear (VpXoNkixdNPG6XO3p7A1), eleven_multilingual_v2
+
+[bio1-m6-l10-p0] 59 words
+HOOK: You cannot call a thing unusual until you can say what usual is.
+I am Wilhelm Weinberg. I delivered babies in Stuttgart for forty years and did the genetics at night. Families asked me whether what happened to one child would happen to the next, and I could not answer honestly, because nobody had written down what a population looks like when nothing is going on. So I wrote nothing down, carefully.
+
+[bio1-m6-l10-p1] 61 words
+HOOK: One hundred beetles, and one of them is pale.
+Before you read, look at the tray and count. Find the one that is different. Then look at the light, and at the shadows, and work out where the bulb is and why the corners of the tray are so dark. Then ask the question this whole lesson turns on: how many of the other ninety-nine are carrying the same thing?
+
+[bio1-m6-l10-p2] 62 words
+HOOK: Four mechanisms switched off, plus random mating.
+Here is the shape of today. Five conditions hold a population still: no mutation, no gene flow, no selection, random mating, and a very large population. Four of those are last week's mechanisms turned off. Break any one and the frequencies shift. Then two equations: p plus q is one, and p squared plus two p q plus q squared is one.
+
+[bio1-m6-l10-p3] 56 words
+HOOK: Then find out where a rare allele hides.
+Then take the model and drag the first slider toward rare, watching the third box. It is the share of every copy of that allele that is sitting in a carrier, out of sight. Then turn selection up to the maximum, run five hundred generations, and watch the hardest selection there is fail to shift it.
+

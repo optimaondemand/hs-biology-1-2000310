@@ -1,0 +1,19 @@
+Biology 1 · Trees of Relationship: Cladograms and Phylogenetic Trees
+Guide: Willi Hennig, who asked what a shared trait is worth · voice: ElevenLabs: Otto English - German Accent (vIERrrzU4FdRcAQVRMYE), eleven_multilingual_v2
+
+[bio1-m7-l05-p0] 61 words
+HOOK: A trait that old is shared by everybody and so it separates nobody.
+I am Willi Hennig. For a long time we grouped animals by how much they resembled one another, and the arithmetic never worked. A fish, a lizard and a mouse all have a backbone. So what? Every one of their ancestors had one. Only a character that is new in a recent ancestor tells you anything about who belongs with whom.
+
+[bio1-m7-l05-p1] 67 words
+HOOK: Start with the light, and notice it is coming from the wrong place.
+Before you read, look at the picture and work out where the light is. Take your time, because it is coming from somewhere you are not used to, and every object in the room is telling you so. Then count the places where the drawn lines join, and ask yourself one more thing: which end of that diagram is the old end, and how would you know?
+
+[bio1-m7-l05-p2] 62 words
+HOOK: Tips, nodes, branch points. Then old traits and new ones.
+Here is the shape of today. The tips of a tree are the taxa being compared. A node is a point where the tree splits, and it stands for a common ancestor. Read from the base upward and you are reading forward in time. Then the hard part: which traits group things. Not the old ones everybody shares, only the new ones.
+
+[bio1-m7-l05-p3] 59 words
+HOOK: Then find out what your baseline decides for you.
+Then take the model, because the outgroup is not a detail. Four animals, four characters, and you choose the baseline. Choose the mouse and nothing comes out new and the tree has no shape at all. Choose the shark and the tree draws beautifully and quietly loses the lamprey. The method will not tell you which one you did.
+

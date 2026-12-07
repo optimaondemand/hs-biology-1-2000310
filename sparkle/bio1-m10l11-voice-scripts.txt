@@ -1,0 +1,19 @@
+Biology 1 · Water and Phosphorus: One Cycle with a Sky, One Without
+Guide: Pierre Perrault, Who settled where rivers come from by doing the arithmetic · voice: not chosen yet
+
+[bio1-m10-l11-p0] 73 words
+HOOK: Everyone was certain. Nobody had counted.
+The learned opinion of my century was that rain could not possibly supply a river — that the quantity was far too small, and that the water must be forced up out of the sea through caverns in the earth. It was a confident opinion, held by serious men, and it had never been checked. So I measured the rain for three years, measured the basin, and multiplied. Rain was six times enough.
+
+[bio1-m10-l11-p1] 72 words
+HOOK: The bright signal is the useless one.
+Look at the bottom row before you read. Three shots of the same laser into the same lake, and the first spike — the tall bright one — is identical in all three. It tells you nothing whatever about the water. What the instrument is really measuring is the distance between two signals, and I would ask you to remember that the next time something obvious is put in front of you.
+
+[bio1-m10-l11-p2] 63 words
+HOOK: And in the deepest place, nothing comes back.
+Now the third panel. Every metre of water takes a bite out of the returning pulse, and past about ten metres there is simply nothing left to time. The instrument reports no return — which is not the same statement as no bottom. Keep that distinction. Where this reading's phosphorus ends up is precisely where the instruments that look for it stop working.
+
+[bio1-m10-l11-p3] 74 words
+HOOK: Downhill is not a stage. It is a destination.
+The water cycle has a sky, so a molecule that reaches the sea is back over your head within a fortnight. Phosphorus has no sky. It goes down a hill, into a river, into a lake, and then into sediment, and the next stage of its journey is to become rock and wait. When you run the model, watch the third number. It is the only one on the page that never goes down.
+

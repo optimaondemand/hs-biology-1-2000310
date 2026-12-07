@@ -1,0 +1,19 @@
+Biology 1 · Why You Breathe: The Respiratory System and Gas Exchange
+Guide: Marie Krogh, Who proved the lung does not push the oxygen anywhere · voice: not chosen yet
+
+[bio1-m9-l08-p0] 70 words
+HOOK: Everyone thought the lung pushed.
+You will read in a moment that the exchange needs no pump and no energy, and you will nod and move on. Do not. When I began, the accepted view in my own professor's laboratory was that the lung actively secreted oxygen into the blood. I measured how fast a lung takes up a gas. The rate was exactly what plain diffusion predicts, and not one fraction more. Nothing pushes.
+
+[bio1-m9-l08-p1] 72 words
+HOOK: Almost all of a lung is nothing.
+The lamp is behind this foam, not in front of it. The air inside every bubble is perfectly clear and stops nothing whatsoever, so it does not appear at all — and what you are left looking at is the walls, and only the walls. I can think of no better picture of a lung. Hundreds of millions of sacs, and the entire substance of the thing is the film between them.
+
+[bio1-m9-l08-p2] 71 words
+HOOK: Nothing decides which way a gas goes.
+Here is what takes some swallowing. Nothing in your body chooses the direction. Oxygen goes into the blood because there is more of it in the air; carbon dioxide comes out because there is more of it in the blood. Put more carbon dioxide in the air than in the blood and it will travel inwards instead, and your lung will assist it. The rule does not know what you need.
+
+[bio1-m9-l08-p3] 67 words
+HOOK: You breathe because your cells respire.
+I want you to get the order of cause right. Breathing is not the point. Breathing is a service. Every cell in you is running a reaction that stops dead without oxygen at the end of it, and that produces carbon dioxide which has to go somewhere. The chest, the diaphragm, the whole apparatus, exists to supply a chemical reaction happening in trillions of places at once.
+

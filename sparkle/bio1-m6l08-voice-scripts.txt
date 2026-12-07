@@ -1,0 +1,19 @@
+Biology 1 · Evolution You Can Watch: Antibiotic Resistance
+Guide: Alexander Fleming, who found the drug, and gave the warning · voice: ElevenLabs: Hector (dgkKQcJqyy5AP0dqleUU), eleven_multilingual_v2
+
+[bio1-m6-l08-p0] 65 words
+HOOK: The difficulty arrived the moment the drug worked.
+I am Alexander Fleming. People tell this story as though the hard part was finding the drug. It was not. I stood up in Stockholm in 1945 and said that a man can breed microbes the drug will no longer kill, simply by taking too little of it. Nothing had to be invented for that to be true. It follows from what the drug does.
+
+[bio1-m6-l08-p1] 61 words
+HOOK: Four things growing where nothing survived.
+Before you read, look at the plate, and start by counting. There is a clear ring around the disc in the middle where everything died. Count what is growing inside that ring. Then find the shadows, and work out from them what kind of light is on this bench. Then ask the only question that matters: what happened to those four?
+
+[bio1-m6-l08-p2] 54 words
+HOOK: The same four conditions, running fast enough to measure.
+Here is the shape of today. Variation is already there, by random mutation, before any drug arrives. It is inherited when a cell divides. The drug kills the susceptible ones. The survivors reproduce. That is Lesson seventeen point oh one, word for word, in a population whose generations pass in minutes instead of centuries.
+
+[bio1-m6-l08-p3] 59 words
+HOOK: Set the resistant cells to zero and try to make some.
+Then take the model and do one thing with it before anything else. Set the first slider to zero, so there is not one resistant cell in the population. Now try to create one. Full dose, fourteen days, anything you like. You will not manage it, and when you understand why you cannot, you have the whole of today.
+

@@ -1,0 +1,19 @@
+Biology 1 · Designing a Fair Test
+Guide: James Lind, naval surgeon, HMS Salisbury · voice: ElevenLabs: Hector - Scottish (British) narrator, deep (dgkKQcJqyy5AP0dqleUU), eleven_multilingual_v2
+
+[bio1-m1-l02-p0] 72 words
+HOOK: I am James Lind. Twelve sick men, six guesses — so I held everything else still.
+I am James Lind, a naval surgeon. In seventeen forty-seven, scurvy was killing more of our sailors than enemy cannon. I had six ideas about what might cure it, and no way at all to know which one was right. So I did something simple and stubborn. I took twelve sick men, kept everything about their lives the same, and changed one single thing between them. Today you learn why that works.
+
+[bio1-m1-l02-p1] 74 words
+HOOK: Look along my table. Find what is the same for every man before you find what is not.
+Look at the berth below decks. Twelve men, all with scurvy, all at about the same stage. The same ship. The same base ration. The same air, the same hammocks, the same lantern over all of them. Now look along the table. Six pairs of cups, and in each pair something different: cider, vinegar, seawater, a spiced paste, acid, and oranges with lemons. Say what is the same before you say what is different.
+
+[bio1-m1-l02-p2] 65 words
+HOOK: Four names to learn, then one flaw to hunt for the rest of your life.
+Now the reading. It gives names to the parts of what I did. The one thing you change on purpose is the independent variable. The outcome you measure is the dependent variable. Everything you hold the same is a controlled variable. A group given no real remedy is your control. Learn the four. Then learn the flaw that ruins everything: two things changing at once.
+
+[bio1-m1-l02-p3] 71 words
+HOOK: Had I also moved the citrus pair to warmer air, I would have proved nothing at all.
+Think it through in order. Observe what you actually saw. Ask what you are trying to explain. Make your claim, show your evidence, and say why that evidence supports it. Then ask what would make it stronger. Here is my confession. Had I moved the citrus pair to a warmer, drier cabin as well, the fruit and the air would have changed together, and I could have claimed nothing at all.
+

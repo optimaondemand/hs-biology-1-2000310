@@ -1,0 +1,19 @@
+Biology 1 · The Logic of an Argument
+Guide: Ignaz Semmelweis, physician, Vienna · voice: ElevenLabs: Julian Mercer - subtle European accent, measured (xUhgmlNVtYqwebbWmCfd), eleven_multilingual_v2
+
+[bio1-m1-l04-p0] 79 words
+HOOK: I am Ignaz Semmelweis. I was right, and I was refused. Build the argument anyway.
+I am Ignaz Semmelweis. In Vienna I watched mothers die in one ward and live in another, and I counted until I knew it was no accident. I found the difference, I ordered the doctors to wash their hands, and the dying very largely stopped. My colleagues refused me for years, because I could not yet say what the invisible thing was. Learn how an argument is built. Learn also how hard it can be to have one accepted.
+
+[bio1-m1-l04-p1] 74 words
+HOOK: Two wards, one hospital. Read the columns before you decide what they mean.
+Look at the book. Two wards in the same hospital, in the same city, in the same year. One ward was run by doctors and the other by midwives. Look at the bars and say only what you see. One is far taller than the others. That is an observation. Why it is taller is not written on the page. Say the shape of it first, and then we will build the argument together.
+
+[bio1-m1-l04-p2] 69 words
+HOOK: Claim, evidence, reasoning. Most people stop after two and wonder why nobody moves.
+Now the reading. A scientist does not only report results. A scientist makes an argument, and it has three parts. The claim is a clear answer that could turn out to be wrong. The evidence is the specific data that support it. The reasoning is the logic explaining why that evidence supports that claim. Most people give the first two and stop. The third is the one that persuades.
+
+[bio1-m1-l04-p3] 68 words
+HOOK: They had my numbers and refused my claim. The missing piece was never the data.
+Think it through in order. Observe what was actually recorded. Ask what you are trying to explain. Then make your claim, set out your evidence, and give the reasoning that ties them together. Then evaluate, and answer the strongest objection against you. I was refused because I could not name the invisible thing. Name what you can, admit what you cannot, and write it down honestly either way.
+

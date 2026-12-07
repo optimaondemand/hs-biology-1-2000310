@@ -1,0 +1,19 @@
+Biology 1 · One Letter, One Disease
+Guide: Linus Pauling, who made it a molecular disease · voice: not chosen yet
+
+[bio1-m5-l08-p0] 66 words
+HOOK: I never saw a sickled cell. I watched two molecules travel different distances.
+I am Linus Pauling. We put hemoglobin from healthy people and from patients into an electric field and watched how far each travelled. They travelled differently. That looks like very little until you see what it rules out: this is not a vague weakness of the blood. It is a specific molecule with a different charge. We called the paper Sickle Cell Anemia, a Molecular Disease.
+
+[bio1-m5-l08-p1] 69 words
+HOOK: There is not a single shadow in this picture. Work out why.
+Before you read, look at the picture and satisfy yourself of something strange: nothing in it has a lit side or a dark side, and nothing casts a shadow. Work out where the light must be for that to happen. Then look at the two lanes and at how far along each one the dark band has got, and ask what you could conclude from a difference like that.
+
+[bio1-m5-l08-p2] 74 words
+HOOK: GAG becomes GUG. Glutamic acid becomes valine. Five links.
+Hold the chain in order, because the chain is the assignment. One base in the beta-globin gene is substituted. The m R N A codon reads G U G instead of G A G. G A G means glutamic acid, which is water-loving; G U G means valine, which is water-fearing. That gives the protein a sticky patch. At low oxygen the molecules stick into stiff rods, and the cell bends into a sickle.
+
+[bio1-m5-l08-p3] 67 words
+HOOK: Harmful where? That question is not decoration.
+Then go and compare three designs against a hazard. The reading tells you something in two sentences and moves on: that carriers resist malaria, which is why the gene persists where malaria is common. Find out what has to be true for that to make sense, and you will find it is not a fact about biology at all. It is a fact about the word harmful.
+

@@ -1,0 +1,19 @@
+Biology 1 · Copying the Code
+Guide: Matthew Meselson, who weighed the answer · voice: not chosen yet
+
+[bio1-m5-l02-p0] 68 words
+HOOK: The good experiments are built to kill ideas.
+I am Matthew Meselson. There were three plausible ideas about how DNA is copied, and arguing was getting nobody anywhere, so Frank Stahl and I found a way to weigh the answer. After one round of copying, every molecule sat in one band halfway between heavy and light. Two of the three ideas died in that tube. Experiments are not for collecting support. They are for killing things.
+
+[bio1-m5-l02-p1] 60 words
+HOOK: One lamp. Two sheets. Which is which?
+Before you read, find the lamp — it is not in the picture, but everything on the desk tells you where it is. Then work out which sheet is the original and which is the blank one waiting, and what in the drawing gave it away. There is a small joke built into the lighting; see if you catch it.
+
+[bio1-m5-l02-p2] 56 words
+HOOK: Keep one. Build one. That is the whole idea.
+Semiconservative is a long word for a simple and rather beautiful habit. Every new double helix keeps one old strand and pairs it with one brand new one. The old strand is never discarded, because it is the authority you check the new one against. Helicase unzips, polymerase builds, ligase seals the seams. Hold those three.
+
+[bio1-m5-l02-p3] 60 words
+HOOK: How rare is rare, over six billion letters?
+The reading says polymerase proofreads its own work and catches most of its rare mistakes. It never says how rare, and it never says what the checking buys. Go and find out, because the answer is not what your intuition says. A rate that sounds like perfection is not one, and checking is not the same move as trying harder.
+

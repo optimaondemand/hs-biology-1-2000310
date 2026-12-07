@@ -1,0 +1,19 @@
+Biology 1 · What Counts as Science?
+Guide: Ibn al-Haytham, scholar of light and vision, Cairo · voice: ElevenLabs: Fahad - warm Arabic & English Narrator (FOyke8LaC5kHLkRFE8oG), eleven_multilingual_v2
+
+[bio1-m1-l01-p0] 82 words
+HOOK: I am Ibn al-Haytham. When the world and the authority disagreed, I followed the world.
+Peace be with you. I am Ibn al-Haytham, and I studied light and vision in Cairo. In my time, the way to settle a question about nature was to quote a famous name. I could not do it. When a claim about light disagreed with what my eye and my instrument showed me, I followed the instrument. That stubborn habit is what this whole course is built on, and today you start it. First, a street at dawn. Look before you read.
+
+[bio1-m1-l01-p1] 79 words
+HOOK: A wet street at dawn. Say what you see, and nothing that you only think.
+Look closely. This is a drawing of a street early in the morning. Say what you see, nothing more. The road is dark and shining. The sidewalk is dark too, all the way across. A car is parked at the curb. The pavement underneath it is pale and dry, in a clean rectangle. Near the end of the gutter there is a puddle, and it is rippling. Nothing is falling from the sky. Then tap the cards. Guess first.
+
+[bio1-m1-l01-p2] 76 words
+HOOK: Follow one line through the whole reading: what you saw, or what you concluded?
+Now the reading. Follow one line through it: what you saw, and what you concluded. A claim earns the word scientific when some observation could show that it is wrong. An observation is what you gather with your senses or an instrument. An inference is the story you build on top of it. After the quick check, you will predict what rain leaves behind, run four causes through the model, and sort statements into two columns.
+
+[bio1-m1-l01-p3] 73 words
+HOOK: Rain, a sprinkler, a burst pipe, or fog. How would you ever tell which one?
+One more habit. Think in order. Observe. What did you actually see, with nothing added. Question. What are you trying to explain. Explain. Make a claim, give your evidence, and say why that evidence supports it. Evaluate. Ask what would make your explanation stronger, or what would show it is wrong. Here is the puzzle. The street is wet. How would you tell rain from a sprinkler, a burst pipe, or heavy fog?
+

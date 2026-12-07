@@ -1,0 +1,19 @@
+Biology 1 · One Cell Becomes Two
+Guide: Walther Flemming, who had to work out the order · voice: not chosen yet
+
+[bio1-m5-l03-p0] 69 words
+HOOK: Every slide is one frozen instant. I had to argue my way to the order.
+I am Walther Flemming. I stained cells and found something inside them took the colour; I called it chromatin. Through the lens it gathered into threads, ranked across the middle, and was hauled apart. But to stain a cell you must kill it. Every slide was one frozen instant from a different animal, in no order. Nobody handed me the sequence. I had to argue my way to it.
+
+[bio1-m5-l03-p1] 62 words
+HOOK: Count the lights. Then count the shadows.
+Before you read, count the light sources in the picture and then count the shadows under each object. If the two numbers match, ask yourself what that tells you. Then ask the question that matters more: why would somebody doing this work want a cold window on one side and a warm lamp on the other, rather than simply one bright light?
+
+[bio1-m5-l03-p2] 67 words
+HOOK: Copy first. Then split. Never the other way.
+The whole cell cycle is held together by one piece of logic, and if you have that, the order is not something you need to memorise. The DNA has to be copied in S phase before it can be divided in M phase, because you cannot share out something you have not yet made two of. Copy first, then split. Then four phases: prophase, metaphase, anaphase, telophase.
+
+[bio1-m5-l03-p3] 56 words
+HOOK: One cell. Then a trillion. Think about what rides along.
+Then go and follow a line of descent. You will find that doubling gets somewhere absurd faster than you expect, and you will find something less obvious: that one mistake can end up in nearly everything or in almost nothing, depending on nothing but when it happened. Making an error and inheriting one are different events.
+

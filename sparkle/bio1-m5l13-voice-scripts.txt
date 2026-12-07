@@ -1,0 +1,19 @@
+Biology 1 · When Control Breaks Down
+Guide: Harold Varmus, who went looking for a foreign gene and found our own · voice: not chosen yet
+
+[bio1-m5-l13-p0] 70 words
+HOOK: We went looking for the enemy outside. We found one of our own genes.
+I am Harold Varmus. A virus gave chickens cancer, and it carried a gene that did it. So we went looking for that gene in ordinary, healthy, uninfected cells, expecting nothing. It was there. A normal gene, in normal cells, doing a normal job, which the virus had picked up in a damaged form. We had been looking for the enemy outside. The danger was one of ours going wrong.
+
+[bio1-m5-l13-p1] 59 words
+HOOK: Three frames across the line. Look at what they are built out of.
+Before you read, look at the workshop. Work out first where the light is coming from, because it is not where you expect. Then watch the blocks travelling along the belt and the three frames they pass through, and ask what the frames are for. Then ask the question almost nobody asks: what are the frames themselves made of?
+
+[bio1-m5-l13-p2] 61 words
+HOOK: Brakes and an accelerator, and both of them are genes.
+The reading gives you three checkpoints and two families of genes. Hold the image: tumour suppressors are brakes, proto-oncogenes are the accelerator, and a healthy cell runs with both. Then notice the sentence that makes cancer a genetic disease. The brakes and the accelerator are built from genes, so a change in a gene is a change in the controls themselves.
+
+[bio1-m5-l13-p3] 64 words
+HOOK: Why does needing several faults change everything?
+Then try the model. The reading ends by saying that several mutations usually have to pile up before control breaks down, which is why risk rises with age and with exposure. It states that and moves on. Go and find out why it is true, because the reason is a shape, and once you have seen the shape you will not forget the sentence.
+

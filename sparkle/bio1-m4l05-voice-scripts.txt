@@ -1,0 +1,19 @@
+Biology 1 · Life Is a Slow Fire
+Guide: Antoine Lavoisier, who weighed a living animal against a candle · voice: not chosen yet
+
+[bio1-m4-l05-p0] 70 words
+HOOK: I put the question on a scale.
+I am Antoine Lavoisier. Everyone said a living body is warm because life has a warmth of its own. That explained everything and predicted nothing, so I sealed a small animal in an apparatus and measured what went in and what came out, and I did the same for a candle. They came out the same. Both took oxygen. Both gave off carbon dioxide and heat. Respiration is a combustion.
+
+[bio1-m4-l05-p1] 73 words
+HOOK: Nothing else is lighting this.
+Before you read, look at the picture, and notice something about it. There is no lamp, no window, no sun. The only light in that whole scene is coming out of the gap where the log burnt through. Follow it outward. The cracks nearest the fire glow; the far ends of the log are almost black. A fire is a thing that makes its own light, and that is the point of today.
+
+[bio1-m4-l05-p2] 69 words
+HOOK: Read the equation as a sentence.
+When you reach the equation, do not memorise it as a string of symbols. Read it left to right as a sentence: glucose and oxygen go in, carbon dioxide and water and usable energy come out. Then look at what you wrote last week for photosynthesis and notice that it is the same sentence backwards. The reading says almost exactly backwards. Mark that word almost. It is doing work.
+
+[bio1-m4-l05-p3] 67 words
+HOOK: Then go and change the step size.
+Then go and run the model. One lot of fuel, and all of it comes out whatever you do. The only thing you get to change is how many steps the release is broken into. Start at one and watch almost everything escape. Work upward until nothing is lost. The fuel never changed. The chemistry never changed. That is the whole difference between a fire and you.
+

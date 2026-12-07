@@ -1,0 +1,19 @@
+Biology 1 · Descent with Modification: How Natural Selection Works
+Guide: Nikolai Vavilov, who spent twenty years collecting differences · voice: ElevenLabs: Ivan Nazarov (lxY8Pn0yWs1Ve9rBceah), eleven_multilingual_v2
+
+[bio1-m6-l05-p0] 62 words
+HOOK: Differences are the only raw material there is.
+I am Nikolai Vavilov. People asked why a man would spend twenty years collecting seed when you can buy wheat anywhere. Because when something comes for your crop, and something always comes, the answer either already exists in some farmer's field or it does not exist at all. Nobody can make it to order. Differences are the only raw material there is.
+
+[bio1-m6-l05-p1] 63 words
+HOOK: A room full of important things, nearly all of it dark.
+Before you read, look at the picture. Work out first why a room this full is drawn almost entirely in the dark, because that is a decision somebody made. Then look at the jars that are lit. Look at what is inside them, and at how one differs from the next. Then look around the whole room and ask what is not there.
+
+[bio1-m6-l05-p2] 64 words
+HOOK: Four plain observations, and you cannot refuse the conclusion.
+Here is the shape of today. Individuals differ. Much of that difference is passed on. Far more are born than can survive. Grant those three and the fourth follows whether you like it or not: it will not be random which ones leave the most offspring. That is the whole engine, and every part of it is something you could check in an afternoon.
+
+[bio1-m6-l05-p3] 57 words
+HOOK: What happens when there is nothing left to select from?
+Then try the model. Your reading says in one sentence that selection cannot create a trait on demand, and then moves on. It is worth more than a sentence. A population of numbers, culled hard, generation after generation. Watch the average climb. Then watch the spread shrink, and work out why those two are the same event.
+

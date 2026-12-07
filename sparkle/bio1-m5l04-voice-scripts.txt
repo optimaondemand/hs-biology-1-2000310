@@ -1,0 +1,19 @@
+Biology 1 · Shuffling the Deck
+Guide: August Weismann, who argued it before anyone saw it · voice: not chosen yet
+
+[bio1-m5-l04-p0] 75 words
+HOOK: I never saw it. I worked it out, which is a different thing.
+I am August Weismann. Begin with something nobody disputed: a child gets material from both parents. Now follow it. If each parent hands over a full set, the child has two, and the next has four, and within a few dozen generations you have an absurdity. So somewhere there must be a division that halves the material first. Not because I had seen one. Because without one the world could not be as it is.
+
+[bio1-m5-l04-p1] 68 words
+HOOK: Find the light. It is not where you expect it to be.
+Before you read, look at the picture and work out where the light is coming from. Do not guess from the brightness; guess from the shadows, and then check it against which edge of each card is lit. When you have an answer, ask yourself a harder question: why would anyone light a table this way, and what does it let you see that ordinary light would hide?
+
+[bio1-m5-l04-p2] 61 words
+HOOK: Two rounds of division, but the copying happens only once.
+Hold one detail as you read, because it is the detail that makes the halving work. Meiosis takes two rounds of division, but the DNA is copied only once, at the start. Two divisions, one copying. That is what turns one cell into four, each with half the chromosome number. And then two shuffles on top: crossing over, and independent assortment.
+
+[bio1-m5-l04-p3] 60 words
+HOOK: A handful of two-way choices. Then try to count them.
+Then go and flip some switches. Each one is independent and has two settings, which is the most modest thing a choice can be. Find out how many switches it takes before nobody could list the possibilities, and watch how small that number is. Independent choices multiply. That is why the word astronomical in today's reading is arithmetic, not decoration.
+

@@ -1,0 +1,19 @@
+Biology 1 · From Hunch to Hypothesis
+Guide: Johannes Kepler, astronomer, Prague · voice: ElevenLabs: George - German-accented English, mature and resonant (oylComjHJMHCmqidJk2u), eleven_multilingual_v2
+
+[bio1-m1-l03-p0] 66 words
+HOOK: I am Johannes Kepler. Eight minutes of arc destroyed my favourite idea. I let them.
+I am Johannes Kepler. I inherited the finest measurements of the heavens ever made, and I had a beautiful idea about the orbit of Mars: that it must be a perfect circle. My prediction missed those measurements by eight minutes of arc. A tiny amount. I could have blamed the instrument, or simply looked away. Instead I threw away the circle. Those eight minutes rebuilt astronomy.
+
+[bio1-m1-l03-p1] 76 words
+HOOK: A plant with yellow leaves. Before you explain it, say only what you can see.
+Look at the plant. Say only what you can see. Some of the lower leaves have turned yellow while the upper ones are still green. The soil is pale and has cracked away from the side of the pot. The saucer underneath is dry. The table stands in the dim half of the room, and the window is across on the other side. Now notice what you want to say next. That urge is a hunch.
+
+[bio1-m1-l03-p2] 65 words
+HOOK: A hunch proposes nothing you can check. A hypothesis proposes a cause, and risks it.
+Now the reading. A hunch is a feeling that something is going on. A hypothesis is that feeling sharpened into a proposed explanation you can actually test, written as: if, then, because. The hypothesis says why. The prediction says what you will see when you test it. And the best ones can be proven wrong, which is not a weakness. It is the entire point.
+
+[bio1-m1-l03-p3] 67 words
+HOOK: What result would prove you wrong? Answer that, and you are doing science.
+Think it through in order. Observe what you actually saw. Ask what you are trying to explain. Make your claim, give your evidence, and say why that evidence supports it. Then evaluate, and ask the hardest question there is. What result would prove me wrong? Name it before you test, not after. I named mine, and the sky gave it to me, and I believed the sky.
+

@@ -1,0 +1,19 @@
+Biology 1 · How One Species Becomes Two: Speciation
+Guide: Ernst Mayr, who asked what a species actually is · voice: ElevenLabs: Otto English - German Accent (vIERrrzU4FdRcAQVRMYE), eleven_multilingual_v2
+
+[bio1-m6-l09-p0] 64 words
+HOOK: Two lists, made separately, that very nearly matched.
+I am Ernst Mayr. I spent two years in New Guinea asking where one kind of bird stops and the next begins. I sorted them as a museum would. The people living on those mountains had been sorting the same birds far longer, by their own names. The two lists very nearly matched, and that is what convinced me the boundaries were not ours.
+
+[bio1-m6-l09-p1] 62 words
+HOOK: Ten animals, two rims, and a gap of air.
+Before you read, look at the picture, and count. Five on this side, five on the far side. Look hard at the two groups and find what is different about them. Then find the shadows and work out where the sun is, because the shadows are going to let you measure something. Then ask what is actually keeping those two groups apart.
+
+[bio1-m6-l09-p2] 63 words
+HOOK: A species is held together by gene flow, and nothing else.
+Here is the shape of today. A species is a group whose members can interbreed and produce fertile offspring, and what holds it together is gene flow. Cut the flow and the two halves are on separate paths. A geographic barrier does the cutting in one road, and in the other the cut happens with no barrier at all, in the same field.
+
+[bio1-m6-l09-p3] 57 words
+HOOK: Find out how small a leak has to be.
+Then take the model and do the thing it was built for. Divide the population, make the two places as different as they go, run it four hundred generations, and then let two individuals in a hundred cross each generation. Watch what that one individual does. It is the whole reason gene flow is in the definition.
+

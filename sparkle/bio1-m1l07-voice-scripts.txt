@@ -1,0 +1,19 @@
+Biology 1 · Models, and How to Spot Pseudoscience
+Guide: Karl Popper, philosopher of science · voice: ElevenLabs: Adam - Classic English Narrator, suited to philosophy (Gsndh0O5AnuI2Hj3YUlA), eleven_multilingual_v2
+
+[bio1-m1-l07-p0] 67 words
+HOOK: I am Karl Popper. Ask of any claim: what result would prove it wrong?
+I am Karl Popper. I spent my life on one question. What separates a claim that science can work with from one that merely sounds like it? Not the vocabulary, not the confidence, not the number of experts who nod along. One thing only. Does it stick its neck out and tell you what evidence would prove it wrong? Today you turn that question into a tool.
+
+[bio1-m1-l07-p1] 60 words
+HOOK: Two pictures of the same eight places. One is wrong about everything and far more useful.
+Look at the two pictures. On the left, the place itself: a winding river, crooked streets, eight markers scattered unevenly. On the right, the same eight markers, redrawn. Straight lines. Even spacing. Right angles. Now compare any two markers across the pair. The distances do not match, and they were never meant to. Say which one you would rather hold.
+
+[bio1-m1-l07-p2] 72 words
+HOOK: Every model leaves something out. That is not the flaw; it is the method.
+Now the reading. A model is a simplified representation of something too large, too small, too slow or too complex to grasp directly. Each one strips away detail on purpose so that the part you care about becomes clear. So every model is wrong about something. The honest question is never whether it is true. It is whether it is useful for what you are asking, and where it will break down.
+
+[bio1-m1-l07-p3] 73 words
+HOOK: Pseudoscience wears the costume. Ask it the one question and watch it change the subject.
+Think it through in order. Observe what the claim actually says. Ask what you are trying to decide. Make your judgement, give your evidence, and say why it follows. Then evaluate. And be careful here, because this is where people go wrong. A claim is not pseudoscience for being new, or unpopular, or made by one person. Wegener was all three. The test is never popularity. It is whether it can be tested.
+

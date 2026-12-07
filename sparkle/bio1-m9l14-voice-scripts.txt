@@ -1,0 +1,19 @@
+Biology 1 · The Specific Defense: B Cells, T Cells, and the Memory That Lasts
+Guide: Susumu Tonegawa, Who found that the cell cuts up its own genome to make the library · voice: not chosen yet
+
+[bio1-m9-l14-p0] 67 words
+HOOK: The DNA was not the same.
+The textbook rule was one gene, one protein, and a human being has only about twenty thousand genes. So billions of antibody shapes was not a large number — it was an impossible one. I compared the antibody DNA in an embryo with the antibody DNA in a cell that was making antibodies, expecting them to match. They did not. The cell had rearranged its own genome.
+
+[bio1-m9-l14-p1] 70 words
+HOOK: Nine of them answer, and they are not the big ones.
+Look at that field before you read. Every facet there is the same material, the same lamp, the same distance. The nine that blaze are not larger and they are not nearer — look for a tiny one burning beside a big one that is dark. They are pointed back at the lamp, and the others are two or three degrees off. That is the whole of what matching means.
+
+[bio1-m9-l14-p2] 57 words
+HOOK: The library is searched by the invader, not by you.
+Students picture the body hunting through its cells for the right one. Nothing of the kind happens. The antigen drifts, and it meets lymphocyte after lymphocyte, and nearly all of them it does not fit. Eventually it meets one it does. Nobody chose that cell. The shape chose it, and then the body multiplies whatever was chosen.
+
+[bio1-m9-l14-p3] 68 words
+HOOK: Memory is cells, not leftover antibodies.
+Here is the mistake almost everyone makes, and your exam will ask it. People imagine antibodies floating in the blood for forty years, standing guard. They do not. They fade within months. What stays is a population of memory cells that already know the shape — and on the second meeting they make fresh antibodies in a day instead of a week. The record is in the cells.
+

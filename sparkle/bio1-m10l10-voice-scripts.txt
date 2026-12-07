@@ -1,0 +1,19 @@
+Biology 1 · The Nitrogen Cycle: Surrounded by It, Unable to Use It
+Guide: Martinus Beijerinck, Who went looking for the workers and found them everywhere · voice: not chosen yet
+
+[bio1-m10-l10-p0] 72 words
+HOOK: Everything is everywhere; the environment selects.
+I spent my working life on a simple suspicion: that if a chemical job needs doing somewhere on this planet, there is already an organism doing it, and my task is only to make a bottle it likes better than its neighbours do. Give the bottle no nitrogen but air, and something grows. It had been there all along. I did not invent it. I made the conditions that let it win.
+
+[bio1-m10-l10-p1] 69 words
+HOOK: Three strips. Your eye says they are the same.
+Look at the top row before you read a word. One field, three strips, and the middle one was given half the nitrogen of the right-hand one and the left one was given none at all. The numbers under them are what the camera measured in the green channel, and they very nearly coincide. Your eye is not being fooled here. It is being given nothing to work with.
+
+[bio1-m10-l10-p2] 75 words
+HOOK: The fourth number was there the whole time.
+Now the bottom row. Nothing has been added. The camera was recording a fourth number all along, out past red where you have no receptor, and all that has happened is that each channel slid down a slot to make room for it. Twelve times the contrast, from a band that was being thrown away. I would like you to be suspicious, forever, of the idea that what you can see is what there is.
+
+[bio1-m10-l10-p3] 67 words
+HOOK: The sky gets the credit. The ground does the work.
+A thunderstorm fixes nitrogen, and it is magnificent, and people have always wanted it to be the answer. Run the model and watch what happens to the two numbers. Move the storms and only the sky's figure moves. Move the ground and only the ground's figure moves. Then kill the microbes and see what is left. That is the whole argument of this reading in one dial.
+

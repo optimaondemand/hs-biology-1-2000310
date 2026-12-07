@@ -1,0 +1,19 @@
+Biology 1 · The Question That Took 2,000 Years
+Guide: Louis Pasteur, chemist, Paris · voice: ElevenLabs: Benji - Calm historian, French-accented English (XvE13Da9dSLvpuCLoEBV), eleven_multilingual_v2
+
+[bio1-m1-l08-p0] 75 words
+HOOK: I am Louis Pasteur. They said sealing the flask ruined the air. So I left mine open.
+I am Louis Pasteur. For two thousand years people believed that living things could arise from dead matter, and every experiment against it met the same reply: you sealed the vessel, you ruined the air. So I did not seal mine. I heated the neck of the flask and drew it out into a long curve, and I left it open. The air went in. The dust did not. Today you see why that mattered.
+
+[bio1-m1-l08-p1] 73 words
+HOOK: Three jars, three coverings. Ask what can reach the meat in each one.
+Look at the three jars. In each of them, the same piece of meat. The first stands open, and there are flies inside it already. The second is sealed with a tied cloth, and nothing is near it. The third has fine gauze stretched across the mouth, and look carefully: the flies are sitting on top of the gauze. Not inside. Say what can reach the meat in each jar, and what cannot.
+
+[bio1-m1-l08-p2] 68 words
+HOOK: Maggots, then microbes. The idea retreated to the last place we could not see.
+Now the reading. Leave meat out and maggots appear. To Aristotle and to almost everyone after him that settled it, and it was not a foolish conclusion, because it fitted what anybody could see. Redi showed the maggots came from flies. Then the microscope revealed an invisible world, and the question came back. Surely these, at least, arise from the broth itself. That was the last hiding place.
+
+[bio1-m1-l08-p3] 71 words
+HOOK: All life comes from life. Not a slogan - a wall the rest of biology stands on.
+Think it through in order. Observe what was actually seen. Ask what you are trying to explain. Make your claim, give your evidence, and say why that evidence supports it. Then evaluate, and answer the strongest objection against you. Mine was the air, and the curve in the glass answered it. What you are left with is this. All life comes from life. Everything you study this year rests on it.
+

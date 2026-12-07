@@ -1,0 +1,19 @@
+Biology 1 · Constructing a Dichotomous Key
+Guide: Roger Tory Peterson, who drew the arrows · voice: ElevenLabs: Magellan - Deep Documentary Narrator (CJlEMfhTiz6ruIfdcWB8), eleven_multilingual_v2
+
+[bio1-m7-l04-p0] 71 words
+HOOK: I did not draw what the bird has. I drew what it has that the others do not.
+I am Roger Tory Peterson. Every bird book I had as a boy described a bird the way you would describe it dead in your hand, every feather, in Latin. In the field you get a grey shape at forty yards for two seconds. So I drew them in rows and put little arrows on the two or three marks that tell one from the next. That is the whole trick.
+
+[bio1-m7-l04-p1] 65 words
+HOOK: A door just asked a perfect question.
+Before you read, look at the room and start with the light. There is one wedge of it, with two straight edges, and a row of jars across the floor. Count how many jars are in the light. Then ask yourself what kind of question the door has just asked about every object in that room, and whether anybody could possibly disagree with the answer.
+
+[bio1-m7-l04-p2] 61 words
+HOOK: Observable, binary, contrasting. Then split.
+Here is the shape of today. A trait is worth splitting on if it is observable, binary, and contrasting: you can see it, it has exactly two answers, and every organism fits one side and only one. Start with a trait that divides the group roughly in half, then split each half again, and keep going until every organism stands alone.
+
+[bio1-m7-l04-p3] 60 words
+HOOK: Then find out what the checklist does not catch.
+Then take the model, because the three tests are tests on one trait at a time, and whether a key works depends on all of them together. Switch on three perfectly good traits and watch a housefly and a honeybee end up in the same box. Nothing was phrased badly. You simply never asked about anything those two disagree on.
+

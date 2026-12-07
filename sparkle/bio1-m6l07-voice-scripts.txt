@@ -1,0 +1,19 @@
+Biology 1 · Chance and Migration: Drift, Gene Flow, and the Source of Variation
+Guide: Motoo Kimura, who argued that most of it is luck · voice: ElevenLabs: Taro - Calm Japanese Narrator (ytNLoGZJqcxJdw5TwXea), eleven_multilingual_v2
+
+[bio1-m6-l07-p0] 70 words
+HOOK: Some of it is there because somebody got lucky.
+I am Motoo Kimura. You have been taught to look at a living thing and ask what each part is for. It is a magnificent question and it is not one nature has promised to answer. Some of what you see is there because it was useful. Some is there because whoever carried it happened to survive a winter, and that kind leaves no evidence that it is that kind.
+
+[bio1-m6-l07-p1] 66 words
+HOOK: Twelve you can count. Thousands you cannot.
+Before you read, look at the picture, and start by counting. Count the birds in the front. Then try to count the ones on the far side of the water, and notice exactly what stops you. Then look at the colours in front of you, and ask what you would need to know before you could say whether those twelve are a fair sample of anything.
+
+[bio1-m6-l07-p2] 63 words
+HOOK: Four mechanisms, and only one of them is picky.
+Here is the shape of today. Allele frequencies can change for reasons that have nothing to do with fitness. Chance moves them, and it moves them hardest when the population is small. Migration moves them, and it makes separated populations more alike rather than less. And mutation is the only one of the four that puts anything new on the table at all.
+
+[bio1-m6-l07-p3] 64 words
+HOOK: Watch something disappear that nothing was wrong with.
+Then try the model, and give it six versions of a gene with nothing to choose between them. Watch them vanish one at a time anyway. Then do the thing the model is actually for: change only the last slider, run the identical population again, and get a different answer. Then ask yourself how you would ever tell which run you were looking at.
+

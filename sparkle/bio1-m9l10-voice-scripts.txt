@@ -1,0 +1,19 @@
+Biology 1 · The Neuron: How a Cell Sends a Signal Down Its Length
+Guide: Santiago Ramón y Cajal, Who proved a nerve is made of separate cells · voice: not chosen yet
+
+[bio1-m9-l10-p0] 73 words
+HOOK: Everyone told me it was one continuous web.
+You will read that a neuron is a cell with a shape built for a job, and it will sound like the plainest sentence in the lesson. It was not plain. The accepted view when I started was that nervous tissue was a single fused net with no separate cells in it anywhere. I spent forty years drawing what the stain showed me. They are separate cells, and each one points a direction.
+
+[bio1-m9-l10-p1] 62 words
+HOOK: The bright parts are where it was slow.
+The shutter stayed open for the whole journey, so a signal that hurried past a stretch of film barely marked it, and one that stopped burned a bead into it. Look at the insulated fibres. Almost all the light is at the little bare gaps, and almost none is under the insulation. That photograph is telling you exactly where the time went.
+
+[bio1-m9-l10-p2] 67 words
+HOOK: Nothing is actually travelling.
+Here is the part I want you to resist believing too easily. The signal moves at a hundred metres a second, and no sodium ion goes anywhere near that fast — or anywhere at all, really. Each one crosses the membrane sideways and stops. What runs down the axon is an event setting off the next event. Your reading calls them dominoes. A domino never travels either.
+
+[bio1-m9-l10-p3] 61 words
+HOOK: A cell that does nothing is still working hard.
+The resting potential is not rest. That pump is spending ATP every second of your life to hold sodium out and potassium in, and it does that so the cell is loaded — so that when the moment comes, opening a gate is enough. The work is done in advance. That is why firing costs so little and happens so fast.
+

@@ -1,0 +1,19 @@
+Biology 1 · Written in the Molecules
+Guide: Margaret Dayhoff, who first read descent out of a protein sequence · voice: ElevenLabs: Jennica (GrGZY9w6IXhm3DAtiPXT), eleven_multilingual_v2
+
+[bio1-m6-l04-p0] 70 words
+HOOK: Everyone wanted the shapes. I wanted the order.
+I am Margaret Dayhoff. Everyone wanted to look at the shapes of proteins. I wanted to look at the order. By the early sixties there were just enough sequences published that somebody could line them up and see whether they agreed, so I collected them, gave the amino acids single letters, and counted the differences between species. I did not have to go anywhere. The evidence was already written down.
+
+[bio1-m6-l04-p1] 62 words
+HOOK: Four strands, lit by nothing but themselves.
+Before you read, look at the picture. Work out first why nothing outside those strands is lighting them, because that is a decision and it tells you where the record is kept. Then look along all four and notice what they are built from. Then compare the second strand with the top one, and the bottom strand with the top one. Count.
+
+[bio1-m6-l04-p2] 76 words
+HOOK: A fish and a fern did not have to share a code.
+Here is the fact to sit with. Every living thing we know of stores its instructions in the same kind of molecule and reads them with very nearly the same code. The same three letters mean the same amino acid in a bacterium and in you. There is no chemical reason that had to be true. A fish and a fern did not have to share a coding scheme. They share it because they inherited it.
+
+[bio1-m6-l04-p3] 51 words
+HOOK: How much is agreement actually worth?
+Then try the model. Your assignment asks you to say, in one sentence, why molecular evidence agreeing with fossils and bones makes the case stronger. Everyone can say it. Almost nobody has checked how much stronger, and the answer is larger than you expect, because independent lines multiply rather than add.
+

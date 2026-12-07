@@ -1,0 +1,19 @@
+Biology 1 · Hypothesis, Theory, and Law
+Guide: Alfred Wegener, meteorologist and polar scientist · voice: ElevenLabs: Gerrit - German-accented English, warm and resonant (k9IoIFgHU1p8OEu6LGem), eleven_multilingual_v2
+
+[bio1-m1-l05-p0] 73 words
+HOOK: I am Alfred Wegener. I was right for fifty years before anybody agreed with me.
+I am Alfred Wegener. In nineteen twelve I said that the continents had once been joined, and had slowly drifted apart. I had matching coastlines. I had the same fossils on shores an ocean apart. I had rock layers that continued on the far side. The geologists rejected all of it, because I could not tell them what force could move a continent. Today you learn what kind of statement I was making.
+
+[bio1-m1-l05-p1] 69 words
+HOOK: Two shores, three bands of fossils, one block of rock. Say what you see.
+Look at the chart. Two coastlines, facing each other across an ocean. Look at the shapes of them, and at the places where they bulge and bite in. Now follow the three bands of fossil marks inland from one shore, and find where they begin again on the other. Then the block of rock layers, doing the same. Say what you see. Do not yet say what it means.
+
+[bio1-m1-l05-p2] 62 words
+HOOK: Hypothesis, theory, law. Three words, and only one of them is a guess.
+Now the reading. Three words that people use loosely and science uses precisely. A hypothesis is a specific testable explanation, waiting to be checked. A theory is a broad explanation built from many tested hypotheses, supported by a large body of independent evidence. A law describes a pattern. It tells you what happens. A theory tells you why. Neither outranks the other.
+
+[bio1-m1-l05-p3] 63 words
+HOOK: A theory is held firmly and never gripped. That is the whole trick.
+Think it through in order. Observe what you actually saw. Ask what you are trying to explain. Make your claim, give your evidence, and say why that evidence supports it. Then evaluate. Ask what would change your mind. Science left a door open for me, and fifty years later the evidence walked through it. Hold your strongest ideas firmly. Never close your hand.
+

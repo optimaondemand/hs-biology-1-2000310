@@ -1,0 +1,19 @@
+Biology 1 · Reading the Code
+Guide: Marshall Nirenberg, who read the first word of it · voice: not chosen yet
+
+[bio1-m5-l06-p0] 69 words
+HOOK: We could not read it. So we wrote the stupidest possible message instead.
+I am Marshall Nirenberg. Nobody could read the genetic dictionary, so we wrote a word and watched what came out. An artificial strand of nothing but U. What came back was a chain of one amino acid repeated: phenylalanine. U U U means phenylalanine. That was the first word anyone read. Notice the trick: we stopped trying to read, and let the system tell us what it had understood.
+
+[bio1-m5-l06-p1] 66 words
+HOOK: Count the windows. Then ask what the tape does not tell you.
+Before you read, count the windows in that plate, and notice that you can see three marks and only three. Then look at the tape itself and ask a question that sounds simple and is not: is there anything printed on it that says where one group of three ends and the next one begins? Look carefully. The answer decides what the plate is actually for.
+
+[bio1-m5-l06-p2] 74 words
+HOOK: A U G to start. U A A, U A G, U G A to stop.
+Four things to hold. Reading starts at A U G, which also means methionine, and that is what sets the reading frame. It ends at one of three stops: U A A, U A G, U G A, and they code for no amino acid at all. The reading happens at the ribosome, in the cytoplasm, not in the nucleus. And each transfer R N A carries an anticodon that pairs with one codon.
+
+[bio1-m5-l06-p3] 61 words
+HOOK: Sixty-four codes, twenty meanings. What is the spare capacity for?
+Then go and build some alphabets. The reading mentions that sixty-four codons cover twenty amino acids with some redundancy to spare, and moves straight on. Find out what spare capacity can be made to do, and the surprising part: that the same amount of spare can be worth a great deal or almost nothing, depending only on where somebody put it.
+

@@ -1,0 +1,19 @@
+Biology 1 · When the Code Changes
+Guide: Hermann Muller, who made mutations happen on purpose · voice: not chosen yet
+
+[bio1-m5-l07-p0] 72 words
+HOOK: Before me, a mutation was something you waited for.
+I am Hermann Muller. Before my work, a mutation was something you waited for: you kept flies, you looked, and now and then one came out different. I put flies in front of an X-ray tube and afterwards there were mutations everywhere, a hundred times the usual rate. That moved mutation out of the category of things that simply occur and into the category of things with a cause and a rate.
+
+[bio1-m5-l07-p1] 71 words
+HOOK: The stripes are not painted on anything. Work out what they are.
+Before you read, look at the stripes crossing that picture and satisfy yourself about one thing: whether they belong to the objects or to the light. Look at where a stripe meets the edge of a block. Then look at the line of metal letters packed into the tray, and the loose ones lying beside it, and ask where you would put one of those loose blocks if you had to.
+
+[bio1-m5-l07-p2] 61 words
+HOOK: Substitution changes one word. A frameshift garbles the sentence.
+Three words for a swapped letter, and you need all three. Silent: the new codon still means the same amino acid, so nothing changes. Missense: it means a different amino acid. Nonsense: it becomes a stop, and the protein ends early. Then the fourth case, which is different in kind: add or remove a letter and every codon after it shifts.
+
+[bio1-m5-l07-p3] 61 words
+HOOK: Rare and certain are not opposites. Go and see.
+Then go and do a piece of arithmetic the reading leaves out. It tells you copying is astonishingly faithful, and it tells you mistakes are the source of all variation in living things, and it never explains how both can be true at once. Find the setting where something is almost never going to happen and is also certain to happen.
+

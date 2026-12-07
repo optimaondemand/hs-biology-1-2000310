@@ -1,0 +1,19 @@
+Biology 1 · Cutting and Pasting DNA
+Guide: Paul Berg, who made the first recombinant DNA and then stopped · voice: not chosen yet
+
+[bio1-m5-l14-p0] 78 words
+HOOK: We had built something we did not understand. So we stopped.
+I am Paul Berg. We joined DNA from two sources into one molecule, and the obvious next experiment was to put it into bacteria that live in the human gut. I did not do it. Colleagues raised a worry I could not answer, so I held it back, and asked the whole field to hold back too. The responsible thing was not to be careful while using it. It was to stop until we knew what careful meant.
+
+[bio1-m5-l14-p1] 67 words
+HOOK: Six slabs on a bench. Two pairs fit. One does not.
+Before you read, look at the bench. Work out first why the light is so low, because it was put there on purpose and it is the reason you can see anything at all. Then look at the toothed edges. Two pairs of slabs fit each other exactly and one pair cannot be pushed together, and what decides it is not what the slabs are made of.
+
+[bio1-m5-l14-p2] 63 words
+HOOK: Sticky, because any two pieces cut by the same tool have matching edges.
+The reading gives you four moves: cut, combine, paste, sort. Hold on to the word sticky. An enzyme cuts the two strands unevenly and leaves a short single-stranded overhang, and any two pieces cut by that same enzyme have overhangs that pair with each other. That is the whole trick, and it is just base pairing from Week 11 doing a new job.
+
+[bio1-m5-l14-p3] 64 words
+HOOK: How long should the pattern be?
+Then try the model, which asks something the reading quietly skips. It tells you an enzyme cuts wherever its sequence appears and gives you a six-letter one. Go and find out how often a six-letter sequence turns up, and what happens to the size of your pieces if you ask for five letters instead, or seven. The answer decides which tool anybody reaches for.
+

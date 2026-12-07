@@ -1,0 +1,19 @@
+Biology 1 · The Three-Domain System
+Guide: Otto Kandler, who worked on the dull part, where the evidence was · voice: ElevenLabs: Flo - Warm and Fun European Narrator (zOiHgIXvyjLWTu0bYz48), eleven_multilingual_v2
+
+[bio1-m7-l09-p0] 62 words
+HOOK: I spent twenty years in the dull corner. That is where the evidence was.
+I am Otto Kandler. I worked on cell walls, which everybody agreed was the plumbing of the subject rather than the architecture. Then Carl Woese said his molecules had split the bacteria in two, and people asked whether anything else agreed. The walls of his second group were not made of peptidoglycan at all. Different chemistry entirely. Two independent lines, one answer.
+
+[bio1-m7-l09-p1] 57 words
+HOOK: Three things on a sill. Decide which two go together.
+Before you read, look at the sill and do one thing: group them. Two of those three go together and you can see it in a second. Then hold that answer, because the picture is going to ask you a second question about the same three objects, and your first answer is not going to survive it.
+
+[bio1-m7-l09-p2] 63 words
+HOOK: The two that look most alike are not the closest kin.
+Here is the shape of today. All the cells without a nucleus looked alike, so biologists put them in one bin. Then somebody read their molecules and found two groups as different from each other as either was from a plant. And the stranger half of it: the ones that look like bacteria are actually closer to you than they are to bacteria.
+
+[bio1-m7-l09-p3] 55 words
+HOOK: Then work out why a sequence gets to settle it.
+Then take the model, because your reading says the molecular evidence won without ever saying why it gets to. The answer is not that molecules are deeper or more modern. It is counting. Set the model going and find the number of sequence positions where the correction stops being a guess and starts being arithmetic.
+

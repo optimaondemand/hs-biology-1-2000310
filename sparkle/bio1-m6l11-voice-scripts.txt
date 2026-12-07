@@ -1,0 +1,19 @@
+Biology 1 · The Hardest Question: The Origin of Life
+Guide: Stanley Miller, who was twenty-three when he ran it · voice: ElevenLabs: Ryan - American Documentary Narrator (GQQpeRnV5mCWTgxKhGo5), eleven_multilingual_v2
+
+[bio1-m6-l11-p0] 67 words
+HOOK: I was twenty-three, and my advisor tried to talk me out of it.
+I am Stanley Miller. I was twenty-three and a graduate student when I asked Harold Urey to let me spark a flask of gas and see what came out. He tried to talk me out of it. He thought it would take years and find nothing. It took about a week. And then I spent the rest of my life telling people what it did not show.
+
+[bio1-m6-l11-p1] 71 words
+HOOK: Everything you can see is lit by one spark.
+Before you read, look at the glass. There is no lamp in that room. Every edge you can make out is lit by the spark in the upper flask, which is why the flask at the bottom is almost lost and why the shadows are bigger than the things casting them. Then trace the tubing the whole way round and find out whether it ever opens. And look in the trap.
+
+[bio1-m6-l11-p2] 61 words
+HOOK: Amino acids. Not a cell.
+Here is the shape of today. Simple gases, water, and sparks standing in for lightning, and after days the trap held amino acids, the building blocks of proteins. That is what it showed. There was no cell, no membrane, nothing copying itself. Then keep two questions apart. Pasteur disproved life arising easily every day. How it arose once is still open.
+
+[bio1-m6-l11-p3] 60 words
+HOOK: Then find out why the gap is so wide.
+Then take the model and give yourself the thing my flask did not have: a molecule that copies itself. Set how accurately it copies, then make it longer, and watch the original sequence vanish from the population entirely. Then work out the trap that leaves you in, because copying accurately needs a catalyst, and a catalyst is a long molecule.
+

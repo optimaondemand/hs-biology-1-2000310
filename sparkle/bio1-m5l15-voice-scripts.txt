@@ -1,0 +1,19 @@
+Biology 1 · Copying DNA by the Billions
+Guide: Kary Mullis, who worked it out driving through the redwoods at night · voice: not chosen yet
+
+[bio1-m5-l15-p0] 70 words
+HOOK: Not one piece of it was new. What was new was the order.
+I am Kary Mullis. I was driving through the redwoods at night, not working on anything, and the whole thing assembled itself between one bend and the next. Pull the strands apart. Let primers land on the edges. Let a polymerase copy. Then do it again, and this time copy the copies. Not one piece of that was new. What was new was the order I had put it in.
+
+[bio1-m5-l15-p1] 59 words
+HOOK: Ten tubes. Count the beads, for as long as you can.
+Before you read, look at the rack. Ten tubes in a row with beads in them. Work out first why one end is so much brighter than the other, because it is not about the tubes. Then count the beads, starting at the left, and find the rule. Then keep counting, and notice exactly where counting stops being possible.
+
+[bio1-m5-l15-p2] 63 words
+HOOK: Three temperatures, and the machine does nothing else.
+The reading gives you three steps and a machine that only changes temperature. Hold that. Ninety-five degrees pulls the strands apart. Around fifty to sixty lets the primers land. Seventy-two is where the polymerase builds. The reason this needs a special enzyme is in the first number: an ordinary polymerase would be destroyed at ninety-five and could not survive its own first cycle.
+
+[bio1-m5-l15-p3] 62 words
+HOOK: What if the doubling is not quite doubling?
+Then try the model. The reading says the copies double every cycle and that twenty to thirty-five cycles give you billions. Go and find out what happens when a cycle does not quite manage to double, because the answer is far larger than you will guess, and it is the reason the reading gives a range of cycles instead of a number.
+

@@ -1,0 +1,19 @@
+Biology 1 · Nucleic Acids
+Guide: Rosalind Franklin, whose photograph held the dimensions of the helix · voice: TO BE CAST (British female, NOT the same voice as Hodgkin in 4.03) - NOT YET RECORDED, see TEACHER REVIEW 7
+
+[bio1-m2-l08-p0] 64 words
+HOOK: I am Rosalind Franklin. I photographed a shadow, and the shadow had the answer in it.
+I am Rosalind Franklin. At King's College London I used X-ray crystallography to photograph DNA. Understand what that means. You do not see the molecule. You see the pattern it throws when you shine X-rays through it, and then you reason backwards to the only arrangement that could have cast such a pattern. My image, Photo 51, held the precise dimensions of the helix.
+
+[bio1-m2-l08-p1] 68 words
+HOOK: There is no molecule in this picture. That is the point.
+Look at the picture. Say honestly what is there. Smudges on a dark field, arranged in a cross, in layers, growing fainter outward. A blank disc at the centre where the beam was stopped. Now notice what is not there. There is no molecule. Nobody has ever seen one this way. Everything that was ever learned from an image like this had to be argued out of it.
+
+[bio1-m2-l08-p2] 64 words
+HOOK: A always pairs with T. No exceptions. That is what makes copying possible.
+Now the reading. Two strands, wound together, running in opposite directions. The letters on one face the letters on the other, and the rule never varies. A with T. C with G. And because it never varies, one strand completely specifies the other. Know one side and you can write the other without being told. That one fact is what inheritance is built on.
+
+[bio1-m2-l08-p3] 72 words
+HOOK: The model was right. The way it was obtained was not.
+Think it through in order. Observe what the evidence actually shows. Ask what needs explaining. Make your claim, give your evidence, say why the evidence supports it. Then evaluate it. And hold two things at once, because this story asks you to. The double helix is a triumph of reasoning from evidence. It is also a reminder that honesty about whose work made a discovery possible is part of doing science well.
+

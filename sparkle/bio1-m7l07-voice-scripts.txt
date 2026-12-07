@@ -1,0 +1,19 @@
+Biology 1 · Molecular Phylogenetics and Molecular Clocks
+Guide: Emile Zuckerkandl, who named the clock and never trusted it · voice: ElevenLabs: Cyril - French-Accented Narrator (kiw9hkUW1gcPQwsQSs4e), eleven_multilingual_v2
+
+[bio1-m7-l07-p0] 74 words
+HOOK: The word doing all the work in that sentence is rough.
+I am Emile Zuckerkandl. We lined up the same protein from a man, a horse, a pig and a fish, and counted the places where they disagreed. The numbers came out in the order the bones had already told us. So we said you can read time off them, and we gave it a name. I have spent fifty years since telling people that the word doing the work in that sentence is rough.
+
+[bio1-m7-l07-p1] 62 words
+HOOK: One red lamp. Count what you can, and notice what you cannot.
+Before you read, look at the room and work out what the light is. Then find the film hanging on the wire. There are four lanes of bands on it, one lane for each of four species. Count how many positions any two lanes disagree at. Then ask yourself what else you would need before you could put a date on anything.
+
+[bio1-m7-l07-p2] 67 words
+HOOK: Same logic as the bones. Different characters.
+Here is the shape of today. Modern trees are built largely from DNA and protein sequences. The logic is the one you used with bones, but the characters are letters of the code. Two species that split long ago have had more time to pile up differences. Then the clock: if mutations accumulate at a roughly steady rate, the amount of difference can estimate how long ago.
+
+[bio1-m7-l07-p3] 56 words
+HOOK: Then find out what a confident wrong answer looks like.
+Then take the model, and watch for one thing in particular. Turn the calibration off, leave the rate a little wrong, and add genes. The error bars get tighter and tighter and the answer never gets any closer to the truth, because every gene inherited the same bad assumption. Narrow is not the same as correct.
+

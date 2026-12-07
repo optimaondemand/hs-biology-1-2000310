@@ -1,0 +1,19 @@
+Biology 1 · Reading the Evidence: A Changing Climate
+Guide: Eunice Newton Foote, Who put carbon dioxide in a jar, in the sun, in 1856 · voice: not chosen yet
+
+[bio1-m10-l16-p0] 67 words
+HOOK: Two jars, two thermometers, and the sun.
+It was not a difficult experiment. One cylinder of ordinary air, one of carbonic acid gas, both in the sunshine, and a thermometer in each. The gas cylinder went hotter and it stayed hot longer in the shade. Anybody could have done it, and the only thing I did that was unusual was write down what it would mean for a whole atmosphere. That was eighteen fifty-six.
+
+[bio1-m10-l16-p1] 61 words
+HOOK: Look at the first panel. There is nothing in it.
+Six photographs of the same faint object, all printed to the same scale of brightness. In the first one you can see nothing, and you are right to see nothing: there is nothing there to see. By the last one it is obvious. The object did not change. Nobody improved the instrument. Somebody simply kept looking, and added the pictures together.
+
+[bio1-m10-l16-p2] 69 words
+HOOK: A thousand frames, thirty-two times less noise.
+Here is the arithmetic that makes it work, and it is worth knowing because it decides what can be known at all. Add a thousand frames and the thing you are after adds up a thousand times. The random speckle only adds up thirty-two times, because it is random and it partly cancels itself. Patience is a kind of aperture. It is also what a century of thermometers is.
+
+[bio1-m10-l16-p3] 75 words
+HOOK: Ask the hard question, not the easy one.
+When you reach the model, do not ask whether the line goes up. Ask the question the serious argument is actually about: how long a record do you need before you may quote a rate from it? Then try starting your record on one unusual year and watch what happens to the number you get. On a short record it is a catastrophe. On a long one it is nothing. That is not an opinion.
+

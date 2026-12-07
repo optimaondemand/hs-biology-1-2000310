@@ -1,0 +1,19 @@
+Biology 1 · Editing the Code
+Guide: Jennifer Doudna, who showed a bacterial defence could be aimed · voice: not chosen yet
+
+[bio1-m5-l16-p0] 74 words
+HOOK: We did not invent it. Bacteria did, for their own reasons.
+I am Jennifer Doudna. People find it hard to believe we did not invent this. Bacteria did, as an immune memory, so they could recognise and cut the DNA of viruses that attacked them before. What Emmanuelle Charpentier and I published in 2012 was that a short written guide decides where it cuts. Write a different guide and it cuts somewhere else. A defence became a tool because somebody noticed it could be aimed.
+
+[bio1-m5-l16-p1] 73 words
+HOOK: Thirty-one pieces. Find the notches, and count what they touch.
+Before you read, look at the window. A branching chain hangs against it, each piece traced from the one above. Work out first why you can see every outline so sharply and nothing of what any of it is made of. Then find the two notches. They are the same notch, cut by the same tool. Count how many pieces each one reaches, and then ask yourself why those numbers are so different.
+
+[bio1-m5-l16-p2] 66 words
+HOOK: One edit stops with you. One does not stop at all.
+The reading has a mechanism and a question, and the question is the harder half. Hold one distinction while you read. Editing the body cells of one patient affects that patient. Editing eggs, sperm or early embryos changes every cell of a future person and is passed to their descendants. Same tool, same cut. Everything that is contested lives in the difference between those two sentences.
+
+[bio1-m5-l16-p3] 74 words
+HOOK: What is being able to undo something actually worth?
+Then try the model. The reading says a germline change is passed on, and leaves the weight of that to you. The model puts a number on one piece of it: how much of your error rate an undo window quietly absorbs, and what happens to the arithmetic when the window closes. It is not about genes at all, which is rather the point. Find out how careful you would have to be instead.
+

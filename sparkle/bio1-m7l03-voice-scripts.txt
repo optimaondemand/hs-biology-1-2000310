@@ -1,0 +1,19 @@
+Biology 1 · Using a Dichotomous Key
+Guide: Jean-Baptiste Lamarck, who is remembered for the wrong thing · voice: ElevenLabs: BENJI - Calm & Historian French English (XvE13Da9dSLvpuCLoEBV), eleven_multilingual_v2
+
+[bio1-m7-l03-p0] 64 words
+HOOK: I was not trying to be clever. I was trying to be followable.
+I am Jean-Baptiste Lamarck. You will have heard my name attached to a theory that was wrong. Here is the other thing I made. In seventeen seventy-eight I published a flora of France arranged not by families but by a chain of paired questions, so that a person who was not a botanist could walk into a field and come out with a name.
+
+[bio1-m7-l03-p1] 63 words
+HOOK: Hold it up to the light and watch the opinions go.
+Before you read, look at the picture and start with the light. The sun is behind every one of those leaves, which means you are being shown less, not more. Ask yourself what it has taken away from them. Then ask what you can still tell about each leaf in spite of that, and notice how short the list is, and how useful.
+
+[bio1-m7-l03-p2] 58 words
+HOOK: Divided in two, and then again, and then again.
+Here is the shape of today. A dichotomous key identifies an organism through paired either-or choices. Dichotomous means divided into two. At each step you are given two contrasting statements and you pick the one that fits, and your choice sends you onward or hands you a name. It works because it rests on what anyone can see.
+
+[bio1-m7-l03-p3] 63 words
+HOOK: Then test the sentence nobody tests.
+Then take the model, because your reading says one thing it does not check. It says each decision rules out half of what is left. That is true of a good key. Build a bad one, where every question is still honest and still two-way, and watch sixteen organisms go from four steps to fifteen. The questions are fine. The shape is not.
+

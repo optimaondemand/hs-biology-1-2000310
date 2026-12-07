@@ -1,0 +1,19 @@
+Biology 1 · How Science Checks Itself
+Guide: Barry Marshall, physician, Perth · voice: ElevenLabs: Bruce - Mature Australian Narrator (8HOgpuH7Mid4fwQK1Jln), eleven_multilingual_v2
+
+[bio1-m1-l06-p0] 72 words
+HOOK: I am Barry Marshall. Nobody believed me, so in 1984 I drank the bacteria myself.
+I am Barry Marshall. Robin Warren and I said that stomach ulcers were caused by a bacterium, and not by stress and acid as everybody knew. Hardly anyone believed that bacteria could survive in stomach acid. So in nineteen eighty-four I drank a culture of them. I became ill exactly as I had predicted, and then I cured myself with antibiotics. Today you learn why that was not enough on its own.
+
+[bio1-m1-l06-p1] 67 words
+HOOK: Look at the red marks. Somebody has already tried to find what is wrong with this.
+Look at the page. It is a scientific paper, and somebody has been through it in red. A passage circled. A sentence struck out. Arrows into the margin, and four questions written there. Where is the control group. Nine subjects, can that carry the claim. Has anyone else reproduced this. And a stamp: major revision. Say what you see. Then ask who wrote in red, and why.
+
+[bio1-m1-l06-p2] 62 words
+HOOK: Three safeguards: hand it to your critics, repeat it, and wait for convergence.
+Now the reading. Three things stand between a claim and your belief. Peer review hands your work to the people best placed to destroy it. Reproducibility asks whether anybody else, in another laboratory, can get the same thing to happen. And consensus is what is left standing after years of people trying to knock an explanation down. Not a vote. A convergence.
+
+[bio1-m1-l06-p3] 70 words
+HOOK: We found out some results do not hold up because we went looking. That is the system.
+Think it through in order. Observe what was actually reported. Ask what you are trying to decide. Make your claim, give your evidence, and say why that evidence supports it. Then evaluate. Here is the honest part of today. We know that many published results do not hold up, because scientists went looking for that, and published what they found. That is not the system failing. That is the system.
+

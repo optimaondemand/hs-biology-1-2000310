@@ -1,0 +1,19 @@
+Biology 1 · Splitting Sugar: Glycolysis
+Guide: Eduard Buchner, who got sugar to ferment after the cells were dead · voice: not chosen yet
+
+[bio1-m4-l06-p0] 61 words
+HOOK: The juice was dead, and it fermented anyway.
+I am Eduard Buchner. Everyone knew that yeast turns sugar into alcohol because yeast is alive. I ground yeast with sand until nothing in it was living, pressed out the juice, and added sugar to preserve it. The juice began to ferment. Dead juice, bubbling away. The chemistry had never needed the life. It needed the machinery the life had built.
+
+[bio1-m4-l06-p1] 62 words
+HOOK: Six in, three and three out.
+Before you read, look at the picture. One sugar cube, broken clean through into two halves of the same size. Count what you can see. One thing became two, nothing was added, and nothing was thrown away. Then notice the broken faces, rough and sparkling, where the smooth outside faces are not. A break shows you an inside that was always there.
+
+[bio1-m4-l06-p2] 69 words
+HOOK: Read the ledger as a ledger.
+When you reach the table, do not skim it. It is a ledger with three lines that matter: two paid out, four taken in, two kept. Students lose marks here every year by remembering the four and reporting it as the yield. Four is the takings. Two is the profit. The question always asks for the profit, and the difference is the whole reason the table is a table.
+
+[bio1-m4-l06-p3] 67 words
+HOOK: Then try to start it with nothing.
+Then go and run the model, and begin with a cell holding no ATP at all. There is sugar everywhere and it will not start, because it has to pay before it earns. Put two in and it runs forever. That is not in the reading, but it follows from the reading's own numbers, and it tells you something about living things that is easy to miss.
+

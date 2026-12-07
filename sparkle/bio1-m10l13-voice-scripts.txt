@@ -1,0 +1,19 @@
+Biology 1 · How Populations Grow: The J-Curve and the S-Curve
+Guide: Pierre-François Verhulst, Who read Malthus, agreed with him, and then wrote down the bend · voice: not chosen yet
+
+[bio1-m10-l13-p0] 71 words
+HOOK: Malthus was right. He simply stopped too early.
+The argument was that population multiplies geometrically while the means of feeding it does not, and I had no quarrel with that. My quarrel was that people then drew the curve going up forever, which is not a prediction, it is a refusal to finish the sentence. If the resource is finite the curve has to bend. So I wrote down the bend. It took seventy years for anyone to look.
+
+[bio1-m10-l13-p1] 73 words
+HOOK: Nothing in that photograph is alive.
+Look at the two tracks before you read a word. Two objects let go at the same instant in a dark room, with a lamp flashing ten times a second, and the photograph records only where each one was at each flash. One of them had air in its way and the other did not. That is the entire difference between them, and you are about to see it produce two famous shapes.
+
+[bio1-m10-l13-p2] 66 words
+HOOK: At the first flash: four per cent apart.
+Now the chart, and I want you to look at the dashed box first. For the first three flashes these two gap sequences are within about a tenth of each other. No measurement anybody could make from that photograph would separate them. By the twenty-seventh flash one gap is three times the other. The difference was always there. It simply had not had time to show.
+
+[bio1-m10-l13-p3] 60 words
+HOOK: Ask what sets the exponent, not what sets the size.
+When you reach the model, resist the obvious guess. Everyone supposes that the animal with the enormous litter runs away fastest, and the arithmetic does not agree. Try changing how many young, and watch the doubling time. Then change when the animal starts breeding, and watch it again. One of those dials is doing far more work than the other.
+

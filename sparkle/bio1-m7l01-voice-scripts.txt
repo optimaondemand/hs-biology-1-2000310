@@ -1,0 +1,19 @@
+Biology 1 · Why We Classify: The Linnaean Hierarchy
+Guide: Carl Linnaeus, who could not remember a long name · voice: ElevenLabs: CJ - Young Swedish Male (9n6dGtreZHvmNb14Y1VO), eleven_multilingual_v2
+
+[bio1-m7-l01-p0] 66 words
+HOOK: I could never remember a long name. That is the whole system.
+I am Carl Linnaeus. My father kept a garden and had given every plant in it a Latin name of his own, most of them a sentence long, and I could not remember a single one. A name nobody can carry is not a name. So I cut them to two words and put every name inside a box, and every box inside a larger one.
+
+[bio1-m7-l01-p1] 72 words
+HOOK: Two collections. The same things in both.
+Before you read, count what is in front of you. There is a wall of small drawers, and there is a table with a heap on it, and they hold about the same number of specimens of the same kinds. Then start with the light, because it has a shape, and you can work out what shape the window is without once looking at it. Then ask which collection you could search.
+
+[bio1-m7-l01-p2] 67 words
+HOOK: Boxes inside boxes, eight deep.
+Here is the shape of today. Taxonomy is the naming and sorting of living things, and the system is a hierarchy: ranked groups nested inside one another. Domain, kingdom, phylum, class, order, family, genus, species. Dear King Philip Came Over For Good Soup. And the one rule that matters: the further down you go, the fewer organisms a group holds and the more they have in common.
+
+[bio1-m7-l01-p3] 65 words
+HOOK: Then measure what the shelving is worth.
+Then take the model and settle the question your reading opens with. Set a million species, ten groups in each box, eight ranks. Read the two numbers next to each other: eight questions to reach any one species, against half a million looks through an unsorted pile. Then take away one rank and watch what it costs you. Depth is worth far more than width.
+
