@@ -711,6 +711,39 @@ body.di-lock { overflow: hidden; }
 .confid button { background: #fff; border: 2px solid var(--line); border-radius: 999px; padding: 4px 12px; font-weight: 700; }
 .confid button.on { border-color: var(--wonder); background: var(--wonder-soft); color: var(--wonder-ink); }
 
+/* =====================================================================
+   WHOLE-LESSON READ-ALOUD PLAYER (see readaloud.js)
+   Drawn from the page's own tokens, so it sits on a dark look as well as on paper.
+   ===================================================================== */
+#optima-read-aloud {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px;
+  margin: 18px 0 0; padding: 12px 16px;
+  background: var(--card); color: var(--ink);
+  border: 1px solid var(--line); border-left: 5px solid var(--brand-sky); border-radius: var(--radius-sm, 10px);
+  font-size: 14px;
+}
+#optima-read-aloud .ora-kicker { font-size: 12px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; color: var(--ink-soft); margin-right: 4px; }
+#optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+#optima-read-aloud button {
+  font: inherit; font-weight: 700; min-height: 40px; padding: 8px 16px; border-radius: 999px; cursor: pointer;
+  border: 1.5px solid var(--brand-navy); transition: transform .12s ease, background .15s ease;
+}
+#optima-read-aloud .ora-play { background: var(--brand-navy); color: #fff; }
+#optima-read-aloud .ora-stop { background: #fff; color: var(--brand-navy); }
+#optima-read-aloud button:hover:enabled { transform: translateY(-1px); }
+#optima-read-aloud button:disabled { opacity: .5; cursor: default; }
+#optima-read-aloud button:focus-visible, #optima-read-aloud select:focus-visible { outline: 3px solid var(--brand-sky); outline-offset: 2px; }
+#optima-read-aloud .ora-speed { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--ink-soft); }
+#optima-read-aloud .ora-rate { font: inherit; font-size: 13px; min-height: 36px; padding: 4px 8px; border-radius: 8px; border: 1.5px solid var(--line); background: #fff; color: #0E1C42; }
+#optima-read-aloud .ora-status { font-size: 13px; color: var(--ink-soft); min-width: 9ch; }
+
+/* The block being read. A wash and a bar rather than a paper-coloured fill: it has to show
+   on a night sky and on cream alike, without changing the colour of the words inside it. */
+.ora-highlight { box-shadow: inset 4px 0 0 #E0A93A, 0 0 0 4px rgba(224, 169, 58, .22); background-color: rgba(224, 169, 58, .16) !important; border-radius: 6px; transition: background-color .2s ease; }
+
+@media print { #optima-read-aloud { display: none !important; } }
+@media (max-width: 480px) { #optima-read-aloud { padding: 10px 12px; } #optima-read-aloud .ora-kicker { flex-basis: 100%; } }
+
 </style>
 <style>
 /* Biology 1 · M4 L03 (Reading 8.03) · styles for the "build a pigment" model (data-model="reject").
@@ -914,6 +947,16 @@ header.brand { border-bottom-width: 5px; }
 
   <main class="body">
 
+    <div id="optima-read-aloud" role="region" aria-label="Read aloud">
+      <span class="ora-kicker">Read aloud</span>
+      <div class="ora-controls">
+        <button class="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button class="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed <select class="ora-rate" aria-label="Reading speed"><option value="0.8">Slower</option><option value="1" selected>Normal</option><option value="1.25">Faster</option></select></label>
+        <span class="ora-status" role="status" aria-live="polite"></span>
+      </div>
+    </div>
+
     <section class="hero">
       <div class="crumb">Quarter 1 &middot; Module 4 &middot; Week 8 · Cell Energy &middot; Service · Anchor Reading</div>
       <h1>The Light Reactions
@@ -929,7 +972,7 @@ header.brand { border-bottom-width: 5px; }
         <button class="play" aria-label="Play your guide"><svg class="ic-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg><svg class="ic-pause" viewBox="0 0 24 24"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></button>
         <div><div class="who">Your guide · <strong>Jan Ingenhousz</strong>, who found that the trick only works in the light</div><div class="hook">Several hundred jars, and three findings.</div></div>
         <div class="bar"><i></i></div>
-        <div class="meta"><span>27 sec</span><button class="read">Read the words</button><span class="preview">Preview voice until the recording is added</span></div>
+        <div class="meta"><span>24 sec</span><button class="read">Read the words</button><span class="preview">Preview voice until the recording is added</span></div>
         <div class="script">I am Jan Ingenhousz. Priestley showed that a sprig of mint could mend bad air and nobody knew what to make of it. So I repeated it. Several hundred times, every plant I could get, by day and by night. Three findings. Only in sunlight. Only in the green parts. And in the dark the plant does the opposite. I could not tell you what the gas was. Today's reading can.</div>
       </div>
     </section>
@@ -1009,7 +1052,7 @@ header.brand { border-bottom-width: 5px; }
         <button class="play" aria-label="Play your guide"><svg class="ic-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg><svg class="ic-pause" viewBox="0 0 24 24"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></button>
         <div><div class="who">Your guide · <strong>Jan Ingenhousz</strong>, who found that the trick only works in the light</div><div class="hook">One sentence worth stopping at.</div></div>
         <div class="bar"><i></i></div>
-        <div class="meta"><span>25 sec</span><button class="read">Read the words</button><span class="preview">Preview voice until the recording is added</span></div>
+        <div class="meta"><span>24 sec</span><button class="read">Read the words</button><span class="preview">Preview voice until the recording is added</span></div>
         <div class="script">There is one sentence in this reading that most students skim and then lose marks on for years. The oxygen comes from split water, not from carbon dioxide. Read it twice and ask why it is even true. The chlorophyll gave its electrons away to the light and had to steal replacements from somewhere. Water was what was to hand. The oxygen is the wreckage.</div>
       </div>
       <p>A photon of sunlight has traveled ninety-three million miles to strike a leaf. In the next fraction of a second a green cell will catch that light and lock its energy into chemistry. This is the anchor reading for Lesson 8.03, the first stage of photosynthesis &mdash; the <strong>light-dependent reactions</strong>. By the end you should be able to locate where they happen, trace light to the energy carriers ATP and NADPH, and explain why the oxygen you breathe comes from splitting water.</p>
@@ -1761,6 +1804,165 @@ window.LessonIntro.dests.split = function (ctx, p, t, k) {
 
 </script>
 <script>
+/* =====================================================================
+   WHOLE-LESSON READ-ALOUD PLAYER (added 2026-12-15)
+   The Optima "Listen" player, fitted to these pages: it reads the lesson top to bottom with the
+   browser's own Web Speech voice, highlights the block being read and scrolls it into view.
+   It is NOT the guide: the guide's clips are the four voice cards. This is the accessibility
+   reader every Optima lesson page carries, and the course-kit store checks for its markup
+   (id="optima-read-aloud", near the top of <body>), which build_lesson.py writes into the page.
+
+   What it must never do on these pages is spoil them. A lesson asks the student to guess before
+   a card is turned, so the reader speaks only what is on screen right now: an unturned reveal, a
+   closed step, a shut drawer, feedback not yet earned and the guide's hidden script are skipped.
+   Whatever the student has opened by the time the reader gets there is read.
+   ===================================================================== */
+(function () {
+  'use strict';
+  var box = document.getElementById('optima-read-aloud');
+  if (!box) return;
+  var playBtn = box.querySelector('.ora-play'), stopBtn = box.querySelector('.ora-stop');
+  var rateSel = box.querySelector('.ora-rate'), statusEl = box.querySelector('.ora-status');
+  var synth = window.speechSynthesis;
+
+  if (!synth || !window.SpeechSynthesisUtterance) {
+    playBtn.disabled = true; rateSel.disabled = true;
+    statusEl.textContent = 'Read-aloud is not supported in this browser.';
+    return;
+  }
+
+  var PLAY = playBtn.innerHTML, PAUSE = '⏸️ Pause', RESUME = '▶️ Resume';
+  var BLOCK = 'p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, summary, div, section';
+  // Never read: the player itself, controls, drawings, the guide's cards (they have their own
+  // player), the intro overlay, the page footer, and anything a builder marks data-ra-skip.
+  var SKIP = '#optima-read-aloud, [data-ra-skip], script, style, noscript, iframe, svg, canvas, select, input, textarea, ' +
+             '.voice, .dive-intro, .look-sky, .foot, .brand, [aria-hidden="true"], ' +
+             // command buttons (Check, Reset, Start over). Answer choices and card faces are content and are read.
+             'button.btn, button.reset';
+
+  var queue = [], idx = 0, playing = false, paused = false, stopping = false, block = null, held = null;
+
+  function voice() {
+    var en = synth.getVoices().filter(function (v) { return /^en/i.test(v.lang); });
+    return en.filter(function (v) { return /natural/i.test(v.name); })[0] ||
+           en.filter(function (v) { return /google us english/i.test(v.name); })[0] ||
+           en.filter(function (v) { return v.default; })[0] || en[0] || null;
+  }
+
+  // On screen right now? display:none and visibility:hidden, plus the engine's other way of
+  // hiding things: a clipped box collapsed to no height (the vocabulary drawers).
+  function shown(el, root, seen) {
+    for (var a = el; a && a !== root.parentNode; a = a.parentElement) {
+      var ok = seen.get(a);
+      if (ok === undefined) {
+        var cs = window.getComputedStyle(a);
+        ok = !(cs.display === 'none' || cs.visibility === 'hidden' ||
+               (cs.overflow !== 'visible' && a.clientHeight === 0 && a.getClientRects().length > 0));
+        seen.set(a, ok);
+      }
+      if (!ok) return false;
+    }
+    return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+  }
+
+  function collect() {
+    var root = document.querySelector('[data-readaloud-root]') || document.querySelector('main.body') || document.body;
+    var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+    var items = [], seen = new WeakMap(), node;
+    while ((node = walker.nextNode())) {
+      if (!/\S/.test(node.textContent)) continue;
+      var el = node.parentElement;
+      if (!el || el.closest(SKIP) || !shown(el, root, seen)) continue;
+      // A button is read when it is something to read (an answer choice, the face of a card),
+      // and its own block, so two choices never run together into one sentence.
+      var b = el.closest('button') || el.closest(BLOCK) || root;
+      var last = items[items.length - 1];
+      // Pieces of one block are joined with a space, except before closing punctuation, so that
+      // "<strong>stable</strong>." is not read as "stable ." and cut into a sentence of its own.
+      if (last && last.el === b) last.text += (/^[.,;:!?)\]%”’]/.test(node.textContent) ? '' : ' ') + node.textContent;
+      else items.push({ el: b, text: node.textContent });
+    }
+    var q = [];
+    items.forEach(function (it) {
+      var clean = it.text.replace(/\s+/g, ' ').trim();
+      if (!clean) return;
+      // A sentence ends at . ! or ? FOLLOWED BY A SPACE. A bare full stop is not an ending:
+      // "about 1.5" and "Lesson 2.02" must stay in one piece.
+      var re = /[.!?]+["'”’)\]]*\s+/g, from = 0, m;
+      while ((m = re.exec(clean))) { q.push({ el: it.el, text: clean.slice(from, re.lastIndex).trim() }); from = re.lastIndex; }
+      if (from < clean.length) q.push({ el: it.el, text: clean.slice(from).trim() });
+    });
+    return q;
+  }
+
+  function mark(el) {
+    if (el === block) return;
+    unmark(); block = el;
+    if (el && el !== document.body) {
+      el.classList.add('ora-highlight');
+      try { el.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); } catch (e) {}
+    }
+  }
+  function unmark() { if (block) block.classList.remove('ora-highlight'); block = null; }
+
+  function next() {
+    // Skip anything that was hidden again after the queue was made (a card turned back over).
+    while (idx < queue.length && !queue[idx].el.isConnected) idx++;
+    if (idx >= queue.length) { finish('Finished reading this page.'); return; }
+    var it = queue[idx], u = new SpeechSynthesisUtterance(it.text);
+    mark(it.el);
+    u.rate = parseFloat(rateSel.value) || 1;
+    var v = voice(); if (v) u.voice = v;
+    u.onend = function () { if (stopping || held !== u) return; idx++; next(); };
+    u.onerror = function (e) {
+      if (stopping || held !== u || e.error === 'canceled' || e.error === 'interrupted') return;
+      idx++; next();
+    };
+    held = u;   // kept in reach: Chrome drops the callbacks of an utterance nothing refers to
+    synth.speak(u);
+    statusEl.textContent = 'Reading… ' + (idx + 1) + ' / ' + queue.length;
+  }
+
+  function finish(msg) {
+    playing = paused = false; held = null; unmark();
+    playBtn.innerHTML = PLAY; stopBtn.disabled = true; statusEl.textContent = msg || '';
+    box.classList.remove('ora-on');
+  }
+  function stop(msg) { if (!playing) return; stopping = true; synth.cancel(); finish(msg || ''); }
+
+  playBtn.addEventListener('click', function () {
+    if (playing && !paused) { synth.pause(); paused = true; playBtn.textContent = RESUME; statusEl.textContent = 'Paused'; return; }
+    if (playing && paused) { synth.resume(); paused = false; playBtn.textContent = PAUSE; statusEl.textContent = 'Reading… ' + (idx + 1) + ' / ' + queue.length; return; }
+    // One voice at a time: a guide clip that is playing is stopped by its own button.
+    document.querySelectorAll('.voice.playing .play').forEach(function (b) { b.click(); });
+    queue = collect();
+    if (!queue.length) { statusEl.textContent = 'Nothing to read on this page.'; return; }
+    idx = 0; stopping = false; playing = true; paused = false;
+    synth.cancel();
+    playBtn.textContent = PAUSE; stopBtn.disabled = false; box.classList.add('ora-on');
+    next();
+  });
+  stopBtn.addEventListener('click', function () { stop(''); });
+
+  // A new speed restarts the current sentence at that speed.
+  rateSel.addEventListener('change', function () {
+    if (!playing || paused) return;
+    stopping = true; synth.cancel();
+    setTimeout(function () { stopping = false; if (playing) next(); }, 60);
+  });
+
+  // The guide speaks through the same browser voice when a clip is missing, and starting one
+  // cancels whatever is being said. Stand down first, so the reader is not left "reading" in silence.
+  document.addEventListener('click', function (e) {
+    if (playing && e.target.closest && e.target.closest('.voice .play')) stop('');
+  }, true);
+
+  window.addEventListener('pagehide', function () { synth.cancel(); });
+  if ('onvoiceschanged' in synth && !synth.onvoiceschanged) synth.onvoiceschanged = function () { synth.getVoices(); };
+})();
+
+</script>
+<script>
 /* ---- Biology 1 · M4 L03 (Reading 8.03) model · "Build a pigment" (reject)
    <div class="model" data-model="reject" data-label data-intro data-swatchword data-meterword
         data-absorbword data-reflectword data-bands='[…]' data-targets='[…]' data-done></div>
@@ -2159,6 +2361,23 @@ window.LessonIntro.dests.split = function (ctx, p, t, k) {
     }
   }
   function resize() { dpr = Math.min(2, window.devicePixelRatio || 1); W = ov.clientWidth; H = ov.clientHeight; U = Math.min(W, H); cv.width = W * dpr; cv.height = H * dpr; }
+  /* Inside an LMS the page sits in an iframe as tall as the whole lesson (Canvas: 4000px), so the
+     frame's "viewport" is thousands of pixels high and a fixed, inset:0 overlay puts the title and
+     the Skip button far below the fold. Fit the overlay to the slice of the frame that is on screen:
+     a screen-height guess at once, then the exact slice from an IntersectionObserver, which reports
+     against the top-level viewport even across origins. An ordinary window is left alone. */
+  function place(top, h) { ov.style.top = Math.round(top) + 'px'; ov.style.bottom = 'auto'; ov.style.height = Math.round(h) + 'px'; resize(); layoutWords(); }
+  function fit() {
+    var vh = window.innerHeight, scr = Math.max(320, (window.screen && window.screen.availHeight) || 800);
+    if (vh <= scr * 1.15 || document.fullscreenElement === ov) { ov.style.top = ov.style.bottom = ov.style.height = ''; return; }
+    place(0, Math.min(vh, scr * 0.78));
+    if (!window.IntersectionObserver) return;
+    var me = ov, io = new IntersectionObserver(function (es) {
+      io.disconnect(); if (ov !== me || document.fullscreenElement === me) return;
+      var r = es[0] && es[0].intersectionRect; if (r && r.height >= 240) place(r.top, r.height);
+    });
+    io.observe(document.documentElement);
+  }
   function drawField(t, speed) {
     var cx = W / 2, cy = H / 2, f = U * 0.3;
     for (var i = 0; i < pts.length; i++) {
@@ -2443,7 +2662,7 @@ window.LessonIntro.dests.split = function (ctx, p, t, k) {
     skip.addEventListener('click', function () { finish(); });
     if (!document.fullscreenEnabled && !document.webkitFullscreenEnabled) fs.hidden = true;
     ctl.appendChild(fs); ctl.appendChild(skip); ov.appendChild(ctl);
-    B.appendChild(ov); B.classList.add('di-lock'); resize(); build(); layoutWords(); skip.focus({ preventScroll: true });
+    B.appendChild(ov); B.classList.add('di-lock'); fit(); resize(); build(); layoutWords(); skip.focus({ preventScroll: true });
   }
   function play() {
     if (raf) cancelAnimationFrame(raf); raf = 0; if (ov && ov.parentNode) ov.parentNode.removeChild(ov);
@@ -2461,7 +2680,7 @@ window.LessonIntro.dests.split = function (ctx, p, t, k) {
     var head = document.querySelector('header.brand') || document.querySelector('header'); if (!head || head.querySelector('.di-replay')) return;
     var b = el('button', 'di-replay', '▸ Replay intro'); b.type = 'button'; b.addEventListener('click', function () { window.scrollTo(0, 0); play(); }); head.appendChild(b);
   })();
-  window.addEventListener('resize', function () { if (ov) { resize(); layoutWords(); } });
+  window.addEventListener('resize', function () { if (ov) { fit(); resize(); layoutWords(); } });
   document.addEventListener('keydown', function (e) { if (ov && e.key === 'Escape') finish(); });
   window.LessonIntroPlayer = { replay: play, reset: function () { try { localStorage.removeItem(KEY); } catch (e) {} } };
   if (!seenIt) play();

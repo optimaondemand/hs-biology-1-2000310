@@ -1,0 +1,19 @@
+Biology 1 · The First Half of One Long Argument
+Guide: Erwin Schr&ouml;dinger, Physicist · voice: ElevenLabs: Atlas - Warm Austrian German Male (x1DwQcxVl9qhKrzLr9zG), eleven_multilingual_v2
+
+[bio1-w15-midterm-p0] 61 words
+HOOK: I was a physicist. I had no business asking what life is.
+I asked anyway, in three lectures in Dublin, in the winter of nineteen forty-three. I started where a physicist always starts, with atoms, and I went upward: what holds a living thing together, what could carry an instruction without smudging it. I did not know the answer. I knew the order of the questions. That order is your first five modules.
+
+[bio1-w15-midterm-p1] 68 words
+HOOK: Look down the hall before you read a single label.
+One lamp at the near end. Five upright panes of glass, each with a small figure cut into it. On the far wall, one shadow. Say what you see and nothing more. How many panes. Whether the light reaches the end. Whether the shadow belongs to any single pane you could point at. And look past the wall, at the right, where the hall keeps going. Guess first.
+
+[bio1-w15-midterm-p2] 71 words
+HOOK: Five stops, and four crossings between them.
+Now the tour. Each stop gives the big idea, the facts you must know, and then the bridge, which is the part students skip and the exam rewards. Follow the bridges. Chemistry lets a cell exist. The cell is where energy is captured and released. And the information a cell copies is what makes the next generation possible at all. After the quick check you can pull the panes out yourself.
+
+[bio1-w15-midterm-p3] 72 words
+HOOK: Two short answers on this exam, and both want a mechanism.
+One more habit before you go. Think in order. What do you observe. What question does it raise. What is your claim, what evidence supports it, and what reasoning ties the two together. Then ask what would change your mind. Here is the puzzle you can now answer. Why does the shadow go badly wrong when a pane near the lamp is pulled, and barely change when one near the wall is?
+

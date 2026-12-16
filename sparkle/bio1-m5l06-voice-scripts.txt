@@ -1,5 +1,5 @@
 Biology 1 · Reading the Code
-Guide: Marshall Nirenberg, who read the first word of it · voice: not chosen yet
+Guide: Marshall Nirenberg, who read the first word of it · voice: ElevenLabs: Brian - Warm Clear Narrator (dxYv57kZn9HoZi5Xcslm), eleven_multilingual_v2
 
 [bio1-m5-l06-p0] 69 words
 HOOK: We could not read it. So we wrote the stupidest possible message instead.
